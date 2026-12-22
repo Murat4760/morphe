@@ -2,6 +2,8 @@
 
 Morphe is an open source library of interface components for restaurant and small-business demo sites. Browse the components running in their own frames, pick the ones you want, and copy one **master ID** that an agent or the bundled resolver turns into placed code. The name is Greek for "form" or "shape": every component is a form with a permanent number.
 
+**Docs: https://murat4760.github.io/morphe/**
+
 409 components from 27 kits, each with its upstream licence and a record of where it came from and what was changed.
 
 ## Run it

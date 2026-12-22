@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morphe docs</title>
+<meta name="description" content="Morphe is an open source library of UI components for restaurant and small-business demo sites. How to run it, pick components and copy them into a project.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="side" aria-label="Contents">
+  <a class="brand" href="#top">Morphe</a>
+  <ol>
+    <li><a href="#what">What it is</a></li>
+    <li><a href="#start">Quick start</a></li>
+    <li><a href="#pick">Pick and copy a master ID</a></li>
+    <li><a href="#resolve">Put it in a project</a></li>
+    <li><a href="#check">Check commands</a></li>
+    <li><a href="#items">Item folders</a></li>
+    <li><a href="#add">Add an item</a></li>
+    <li><a href="#licences">Licences</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</nav>
+<main id="top">
+
+<section id="what">
+  <h1>Morphe</h1>
+  <p class="lead">A library of 409 interface components for restaurant and small-business demo sites, each running in its own frame.</p>
+  <p class="lead">You pick the ones you want and copy one short code, the master ID.</p>
+  <p class="lead">A command, or an AI agent, turns that code into files in your project, with the licence notices.</p>
+  <p><a href="https://github.com/Murat4760/morphe">Source on GitHub</a>. MIT licence.</p>
+</section>
+
+<section id="start">
+  <h2>Quick start</h2>
+  <p>You need <strong>Node.js 20 or later</strong> and git.</p>
+  <div class="code"><span class="cap">terminal</span><pre><code>git clone https://github.com/Murat4760/morphe.git
+cd morphe/apps/web
+npm ci
+npm run dev</code></pre></div>
+  <p>Open <a href="http://localhost:3000">http://localhost:3000</a>. The first page load takes a few seconds while the dev server compiles.</p>
+  <p>For a production build instead of the dev server:</p>
+  <div class="code"><span class="cap">from apps/web</span><pre><code>npm run build
+npm start</code></pre></div>
+</section>
+
+<section id="pick">
+  <h2>Pick components and copy a master ID</h2>
+  <ol class="steps">
+    <li>Open <code>/library</code>. Every card is a live component. Filter by category, slot, trigger, weight or kit, or search by name.</li>
+    <li>Press <strong>Add to cart</strong> on the ones you like. Open the cart from the top bar.</li>
+    <li>Press <strong>Copy master ID</strong>. You get text like this:</li>
+  </ol>
+  <div class="code"><span class="cap">what the cart copies</span><pre><code>Morphe master ID: MO-0400G040000000000000045A
+UI-01-001 Text effect (text)
+UI-11-005 Flickering grid (background)
+UI-11-018 Marquee (reviews)
+Use the morphe skill to place these.</code></pre></div>
+  <p>The <code>MO-</code> code packs the item numbers and a checksum. The lines under it are a cross-check: if code and list disagree, the resolver stops. Every item has a permanent ID like <code>UI-01-001</code> (kit <code>UI-01</code>, item 1) that is never reused.</p>
+  <p>The cart is saved in your browser only. Nothing is sent anywhere.</p>
+</section>
+
+<section id="resolve">
+  <h2>Put components into a project</h2>
+  <p>Run the resolver from the repository root (the <code>morphe</code> folder). Give it the master ID, the whole copied cart text, or plain item IDs. <strong>Use an absolute <code>--out</code> path inside your own project.</strong> A relative path writes into the Morphe folder.</p>
+  <div class="code"><span class="cap">from the repository root</span><pre><code>node tools/morphe.mjs resolve 'MO-0400G040000000000000045A' --out 'C:/work/my-site/src/morphe'</code></pre></div>
+  <p>Output of that command:</p>
+  <div class="code"><pre><code class="out">Copied 3 items to C:\work\my-site\src\morphe
+UI-01-001 Text effect
+  slots: text, hero
+  licence: MIT
+  deps: motion@^14.14.0
+UI-11-005 Flickering grid
+  slots: background, hero
+  licence: MIT
+  deps: none
+UI-11-018 Marquee
+  slots: reviews, wrapper
+  licence: MIT
+  deps: none</code></pre></div>
+  <p>Plain IDs work too, and <code>--json</code> prints the details instead of copying:</p>
+  <div class="code"><pre><code>node tools/morphe.mjs resolve UI-01-001 UI-11-018 --out /home/me/my-site/src/morphe
+node tools/morphe.mjs resolve UI-01-001 --json</code></pre></div>
+  <h3>What you get</h3>
+  <div class="code"><pre><code>src/morphe/
+  UI-01-001/component.tsx
+  UI-11-005/component.tsx
+  UI-11-018/component.tsx, marquee.css
+  lib/utils.ts        the cn() helper the components import
+  morphe.json         item details and the npm packages to install
+  THIRD-PARTY.md      licence texts, sources and changes. Keep it.</code></pre></div>
+  <p>Then, in your project:</p>
+  <ol class="steps">
+    <li>Install the packages listed under <code>deps</code> in <code>morphe.json</code> (here, <code>npm install motion</code>).</li>
+    <li>Make <code>@/lib/utils</code> resolve to <code>src/morphe/lib/utils.ts</code>, or reuse your own <code>cn</code> helper. It needs <code>clsx</code> and <code>tailwind-merge</code>.</li>
+    <li>Add the output folder to your Tailwind sources, then import, for example, <code>import { TextEffect } from "./morphe/UI-01-001/component"</code>.</li>
+  </ol>
+  <p>With an AI agent, paste the copied cart text. The bundled skill in <code>skill/morphe/SKILL.md</code> tells the agent to run the resolver, wire the imports and restyle the components to your project.</p>
+</section>
+
+<section id="check">
+  <h2>Check commands</h2>
+  <p>Run these from <code>apps/web</code> after <code>npm ci</code>.</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Command</th><th>What it checks</th></tr></thead>
+    <tbody>
+      <tr><td><code>node scripts/library.mjs check</code></td><td>Every item folder against the manifest, kits and licences</td></tr>
+      <tr><td><code>npm run typecheck</code></td><td>Rebuilds the library index, then runs TypeScript</td></tr>
+      <tr><td><code>npm run lint</code></td><td>ESLint. Warnings in items are expected, errors are not</td></tr>
+      <tr><td><code>npm test</code></td><td>Unit and contract tests</td></tr>
+      <tr><td><code>npm run build</code></td><td>Production build of the whole site</td></tr>
+    </tbody>
+  </table></div>
+  <p>Browser checks need a running production server and Playwright's browser:</p>
+  <div class="code"><span class="cap">from apps/web</span><pre><code>npx playwright install chromium
+npm run build
+npm start -- -p 3123
+node scripts/library-qa.mjs http://localhost:3123</code></pre></div>
+  <p>Run the browser checks on their own. They are slow and read the live page.</p>
+</section>
+
+<section id="items">
+  <h2>Item folders</h2>
+  <p>Each component is a folder, <code>apps/web/library/items/&lt;id&gt;/</code>, with the ID in lower case.</p>
+  <div class="code"><pre><code>apps/web/library/items/ui-11-018/
+  component.tsx   the component, copied from upstream
+  marquee.css     helper files, if any
+  demo.tsx        the example the library shows
+  item.json       facts about the item</code></pre></div>
+  <p><code>item.json</code> has exactly these keys:</p>
+  <div class="scroll"><table>
+    <thead><tr><th>Key</th><th>Meaning</th></tr></thead>
+    <tbody>
+      <tr><td><code>id</code>, <code>n</code>, <code>name</code>, <code>kit</code>, <code>category</code></td><td>Copied from <code>catalog/library-manifest.json</code>. <code>id</code> and <code>n</code> are permanent</td></tr>
+      <tr><td><code>slots</code></td><td>Where it goes on a page, main one first: hero, menu, gallery, reviews, booking, location, nav, footer, button, background, text, wrapper</td></tr>
+      <tr><td><code>trigger</code></td><td>loop, load, scroll, hover or click</td></tr>
+      <tr><td><code>weight</code></td><td>light, medium or webgl</td></tr>
+      <tr><td><code>heroEffect</code></td><td>true if it should be the one big effect on a page</td></tr>
+      <tr><td><code>deps</code></td><td>npm packages it needs, with versions</td></tr>
+      <tr><td><code>files</code></td><td>Every file the resolver copies (not <code>demo.tsx</code> or <code>item.json</code>)</td></tr>
+      <tr><td><code>source</code></td><td>Upstream <code>repo</code>, full 40-character <code>commit</code> and <code>path</code>. Originals use <code>kind: "original"</code> and <code>inspiredBy</code></td></tr>
+      <tr><td><code>licence</code></td><td>The kit's licence</td></tr>
+      <tr><td><code>goodFor</code></td><td>One sentence on where to use it</td></tr>
+      <tr><td><code>changes</code></td><td>Every edit made to the upstream copy</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="add">
+  <h2>Add an item</h2>
+  <ol class="steps">
+    <li>Pick code under MIT, ISC, Apache-2.0 or CC0, or write it yourself. Do not add Commons Clause, source-available or unclear terms.</li>
+    <li>Add the kit to <code>catalog/kits.json</code> and its licence text to <code>catalog/licences/&lt;kit&gt;.md</code> if it is new.</li>
+    <li>Add a row to <code>catalog/library-manifest.json</code>. Append only: never change an existing <code>id</code> or <code>n</code>.</li>
+    <li>Create the item folder with <code>component.tsx</code>, <code>demo.tsx</code> and <code>item.json</code>. Copy upstream code as it is, changing only imports, <code>"use client"</code>, types and bugs, and write each change in <code>changes</code>.</li>
+    <li>Run <code>node scripts/library.mjs check UI-01-001</code> with your ID, then the other check commands above.</li>
+  </ol>
+  <p>The full rules, including demo content and reduced-motion, are in <a href="https://github.com/Murat4760/morphe/blob/main/docs/library-items.md">docs/library-items.md</a>.</p>
+</section>
+
+<section id="licences">
+  <h2>Licences</h2>
+  <ul>
+    <li>Morphe's own code is <strong>MIT</strong>, copyright Morphe contributors.</li>
+    <li>Every third-party component keeps its own licence. The licence text of each kit is in <code>catalog/licences/</code>, and each <code>item.json</code> records the upstream repo and commit.</li>
+    <li><a href="https://github.com/Murat4760/morphe/blob/main/NOTICE.md">NOTICE.md</a> lists every kit with its licence and commit.</li>
+    <li>Kits under MIT with a Commons Clause (React Bits, Animate UI) are <strong>not included</strong>. Neither are kits with custom or site-only terms.</li>
+    <li>Some icons come from Font Awesome Free, which is CC BY 4.0 and needs attribution. NOTICE.md has it.</li>
+    <li>When you copy components into a project, keep the <code>THIRD-PARTY.md</code> the resolver writes.</li>
+  </ul>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <dl class="faq">
+    <dt>Is there an npm package?</dt>
+    <dd>No. Clone the repository and use <code>tools/morphe.mjs</code>.</dd>
+    <dt>Can I use the components in client work?</dt>
+    <dd>Yes, under each component's licence. Keep <code>THIRD-PARTY.md</code> with them. Do not republish them as a component library.</dd>
+    <dt>Why are item numbers not in a straight run?</dt>
+    <dd>Numbers are permanent. Forms that are not part of this repository leave gaps.</dd>
+    <dt>The cart is empty after I reopen the page.</dt>
+    <dd>It is stored in that browser. Another browser or a private window has its own cart.</dd>
+    <dt>The resolver says the code and list disagree.</dt>
+    <dd>Copy the cart again and paste it whole.</dd>
+    <dt>Which Node version?</dt>
+    <dd>Node 20 or later.</dd>
+    <dt>Can I turn off the search engine block?</dt>
+    <dd>The site tells search engines to skip it by default. Remove the header in <code>apps/web/next.config.ts</code> and <code>apps/web/app/robots.ts</code>.</dd>
+  </dl>
+</section>
+
+<footer>Morphe is MIT licensed. <a href="https://github.com/Murat4760/morphe">github.com/Murat4760/morphe</a></footer>
+</main>
+</div>
+<script>
+document.querySelectorAll(".code").forEach(function (box) {
+  var pre = box.querySelector("pre");
+  if (!pre || pre.querySelector(".out")) return;
+  var b = document.createElement("button");
+  b.type = "button"; b.textContent = "Copy";
+  b.addEventListener("click", function () {
+    var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500); };
+    if (navigator.clipboard) navigator.clipboard.writeText(pre.innerText).then(done, function () {});
+  });
+  box.appendChild(b);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "id": "UI-07-015",
+  "n": 269,
+  "name": "Tooltip icon bar",
+  "kit": "UI-07",
+  "category": "nav",
+  "slots": ["nav", "footer"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/tooltip-navbar/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant action bar for menu, booking, phone and directions with named hover labels.",
+  "changes": [
+    "Added an optional controlled activeIndex prop so the preview can demonstrate the moving tooltip without synthetic pointer events.",
+    "Wrapped the upstream motion in MotionConfig, using user reduced motion outside the library preview and preserving explicit preview playback.",
+    "Added keyboard focus and blur activation, visible focus outlines, button types and 44px minimum targets.",
+    "Guarded zero-width measurement, recalculated positions on resize and cleared the pending tooltip timeout on unmount.",
+    "Kept the upstream measurement and clip-path technique, including the hidden measuring row."
+  ]
+}

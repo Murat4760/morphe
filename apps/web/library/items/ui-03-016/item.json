@@ -1,0 +1,32 @@
+{
+  "id": "UI-03-016",
+  "n": 156,
+  "name": "Add to cart button",
+  "kit": "UI-03",
+  "category": "menu",
+  "slots": [
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/cart-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Ordering a dish or drink where repeat taps should quickly adjust quantity without leaving the menu.",
+  "changes": [
+    "Kept component motion running in explicit library previews when reduced motion is requested, while standalone reduced-motion use remains still."
+  ]
+}

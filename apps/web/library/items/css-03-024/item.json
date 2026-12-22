@@ -1,0 +1,26 @@
+{
+  "id": "CSS-03-024",
+  "n": 376,
+  "name": "Crumpled request note",
+  "kit": "CSS-03",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "paper-crumple.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/paper-crumple/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A playful kitchen request board where finished supplier or booking notes can be discarded and restored without losing the board layout.",
+  "changes": [
+    "Port the document-scanning upstream JavaScript engine into a React effect scoped to the component board, preserving the seeded clip-path crumple, projectile arc, reverse restore, events and instant reduced-motion final state.",
+    "Copy the upstream pattern stylesheet and scope the upstream page presentation rules to the component; the demo uses two notes and larger fixed-stage type so the small library card remains readable.",
+    "Move the demo-only count, restore button, live status and focus handling into React state and event listeners, and clean up note APIs, generated balls and animations on unmount.",
+    "Apply the library preview rule so standalone reduced-motion frames jump to the final state while an explicit preview Play still animates, including a preview-scoped exemption that keeps the thrown ball visible."
+  ]
+}

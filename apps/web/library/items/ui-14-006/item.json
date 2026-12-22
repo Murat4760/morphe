@@ -1,0 +1,21 @@
+{
+  "id": "UI-14-006",
+  "n": 211,
+  "name": "Kitchen note widget",
+  "kit": "UI-14",
+  "category": "info",
+  "slots": ["wrapper", "location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/widget/notes.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Short collection, delivery or counter instructions beside a location or ordering section.",
+  "changes": []
+}

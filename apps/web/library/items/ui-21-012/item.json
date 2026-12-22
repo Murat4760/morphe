@@ -1,0 +1,27 @@
+{
+  "id": "UI-21-012",
+  "n": 351,
+  "name": "Decoding special",
+  "kit": "UI-21",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "scramble-text.css"],
+  "source": {
+    "repo": "https://github.com/tammo1007/freedesignmd-library",
+    "commit": "ac4258d5449a3c280aed4b1ac737684ce7646ede",
+    "path": "library/text/ScrambleText.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short menu special that can decode once, then replay when a guest points at or focuses it.",
+  "changes": [
+    "Added the \"use client\" directive required for the client-only React copy.",
+    "Copied only the reusable component and left out the upstream demo section.",
+    "Moved the component stylesheet from an inline style tag into a co-located CSS file imported by the component.",
+    "Added a tabIndex prop so keyboard focus can replay the effect as the upstream documentation describes.",
+    "Made the reduced-motion stop preview-aware so an explicit preview Play can run while standalone reduced motion stays as resolved text."
+  ]
+}

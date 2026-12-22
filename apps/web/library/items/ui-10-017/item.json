@@ -1,0 +1,30 @@
+{
+  "id": "UI-10-017",
+  "n": 320,
+  "name": "Moving column guides",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": [
+    "background",
+    "wrapper"
+  ],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/stripe-bg-guides.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet column-grid background behind a short services or restaurant introduction.",
+  "changes": [
+    "Replace the viewport-dependent horizontal padding inside the contained guide grid with uniform compact padding so embedded previews do not depend on the page viewport."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "UI-06-005",
+  "n": 293,
+  "name": "Photo collage",
+  "kit": "UI-06",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "framer-motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+    "commit": "bef59e3bc95ee6f4bc17376152e7ff9a567e567b",
+    "path": "src/components/ui/image-collage.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A playful row of dish or dining room photos that snaps between a scattered pile and a tidy row when tapped.",
+  "changes": [
+    "Made the click-only root keyboard operable as an accessibility fix: role button, tab stop, an aria-label matching the visible hint, and Enter or Space toggling the layout with the scroll default prevented.",
+    "Added an animateEntrance prop, defaulting to the upstream behaviour, so reduced-motion embeddings can render the collage already settled instead of playing the opacity and scale entrance."
+  ]
+}

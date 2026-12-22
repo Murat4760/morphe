@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-001",
+  "n": 445,
+  "name": "Connection notice",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "navigator.onLine",
+      "online and offline events",
+      "ARIA live region"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A connection warning for booking or order forms that must reassure guests their entries are kept.",
+  "changes": []
+}

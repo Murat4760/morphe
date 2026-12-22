@@ -1,0 +1,26 @@
+{
+  "id": "UI-14-001",
+  "n": 20,
+  "name": "Mask reveal up",
+  "kit": "UI-14",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "text-animator.tsx", "text-animator.css"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/text/mask-reveal-up.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short headline that rises line by line and cycles through a few lines of copy.",
+  "changes": [
+    "Import the text animator from ./text-animator instead of the animata package path.",
+    "Copy text-animator.tsx and text-animator.css beside the component, because the component cannot run without them.",
+    "Move the sample ref updates into an effect and key the failed state to the current content instead of resetting it during render, so the copied animator passes the react-hooks lint rules. Behaviour is unchanged.",
+    "Render the first sample as a still and do not start the animator loop when prefers-reduced-motion is set."
+  ]
+}

@@ -1,0 +1,22 @@
+@media (prefers-reduced-motion: reduce) {
+  [data-photo-booth] {
+    --photo-booth-rest-scale: 1;
+  }
+
+  [data-photo-booth] img {
+    transition-property: none !important;
+  }
+
+  [data-photo-booth] img:hover {
+    scale: var(--photo-booth-rest-scale) !important;
+    transform: none !important;
+  }
+
+  [data-preview-item] [data-photo-booth] img {
+    transition-property: transform, translate, scale, rotate !important;
+  }
+
+  [data-preview-item] [data-photo-booth] img:hover {
+    scale: 1.25 !important;
+  }
+}

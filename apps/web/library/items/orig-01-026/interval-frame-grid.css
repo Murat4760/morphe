@@ -1,0 +1,256 @@
+.interval-frame-grid,
+.interval-frame-grid * {
+  box-sizing: border-box;
+}
+
+.interval-frame-grid {
+  width: 100%;
+  min-width: 0;
+  padding: 0.22em;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 4px;
+  border-radius: 0.58em;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.2;
+}
+
+.interval-frame-grid__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: max(44px, 1.8em);
+  gap: 0.5em;
+}
+
+.interval-frame-grid__heading {
+  min-width: 0;
+}
+
+.interval-frame-grid__heading h2 {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, system-ui, sans-serif));
+  font-size: 0.98em;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.interval-frame-grid__heading p {
+  margin: 0.12em 0 0;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.66em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.interval-frame-grid__intervals {
+  flex: none;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.interval-frame-grid__intervals legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+
+.interval-frame-grid__interval-options {
+  display: flex;
+  gap: 2px;
+}
+
+.interval-frame-grid__interval-option {
+  position: relative;
+  display: block;
+  width: max(44px, 1.8em);
+  height: max(44px, 1.8em);
+  cursor: pointer;
+}
+
+.interval-frame-grid__choice {
+  position: relative;
+  display: block;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.interval-frame-grid__interval-option input,
+.interval-frame-grid__choice input {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+}
+
+.interval-frame-grid__interval-option span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-radius: 0.36em;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: max(0.58em, 9px);
+  font-weight: 750;
+  line-height: 1;
+  transition: background-color 150ms ease-out, color 150ms ease-out, border-color 150ms ease-out;
+}
+
+.interval-frame-grid__interval-option input:checked + span {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.interval-frame-grid__interval-option input:focus-visible + span {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.interval-frame-grid__interval-option:hover span {
+  background: var(--color-plate, #f2c200);
+  color: var(--color-ink, #14181a);
+}
+
+.interval-frame-grid__interval-option input:checked:hover span {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.interval-frame-grid__grid {
+  display: grid;
+  grid-template-columns: repeat(var(--interval-columns), minmax(0, 1fr));
+  gap: 0.22em;
+  margin-top: 0.25em;
+}
+
+.interval-frame-grid__thumb {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 2px solid var(--color-rail, #c9cec8);
+  border-radius: 0.34em;
+  background: var(--color-paper, #eef0ec);
+  transition: border-color 150ms ease-out, box-shadow 150ms ease-out;
+}
+
+.interval-frame-grid__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.interval-frame-grid__choice input:checked + .interval-frame-grid__thumb {
+  border-color: var(--color-ink, #14181a);
+  box-shadow: inset 0 0 0 2px var(--color-plate, #f2c200);
+}
+
+.interval-frame-grid__choice input:focus-visible + .interval-frame-grid__thumb {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.interval-frame-grid__time,
+.interval-frame-grid__cover {
+  position: absolute;
+  z-index: 1;
+  border: 1px solid rgba(20, 24, 26, 0.55);
+  border-radius: 0.28em;
+  background: rgba(20, 24, 26, 0.78);
+  color: var(--color-paper, #eef0ec);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.interval-frame-grid__time {
+  bottom: 0.18em;
+  left: 0.18em;
+  padding: 0.18em 0.26em;
+  font-size: max(0.55em, 8px);
+}
+
+.interval-frame-grid__cover {
+  top: 0.18em;
+  right: 0.18em;
+  padding: 0.2em 0.28em;
+  background: var(--color-plate, #f2c200);
+  color: var(--color-ink, #14181a);
+  font-size: max(0.52em, 8px);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+
+.interval-frame-grid__empty {
+  margin: 0.5em 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.8em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .interval-frame-grid__choice {
+    animation-name: interval-frame-grid-enter;
+    animation-duration: 180ms;
+    animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-delay: calc(var(--frame-order) * 18ms);
+  }
+}
+
+@keyframes interval-frame-grid-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .interval-frame-grid__thumb,
+  .interval-frame-grid__interval-option span {
+    transition: none;
+  }
+
+  [data-preview-item] .interval-frame-grid__choice {
+    animation-name: interval-frame-grid-enter;
+    animation-duration: 180ms;
+    animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    animation-delay: calc(var(--frame-order) * 18ms);
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "UI-03-032",
+  "n": 377,
+  "name": "Status island",
+  "kit": "UI-03",
+  "category": "nav",
+  "slots": ["nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "motion": "^14.14.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/status-island.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact service-status notifier for kitchen, bill or table jobs that expands only when the visitor asks.",
+  "changes": [
+    "Remove the upstream playground export so the item is the reusable StatusIsland component only."
+  ]
+}

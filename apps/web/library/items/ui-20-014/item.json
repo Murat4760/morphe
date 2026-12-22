@@ -1,0 +1,28 @@
+{
+  "id": "UI-20-014",
+  "n": 261,
+  "name": "Address and hours footer",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["footer", "location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/footers/5.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Keeping a restaurant address, opening hours, phone number and visit links visible at the foot of the page.",
+  "changes": [
+    "Ported the upstream footer body markup to a React component with address, detail, link-group, copyright and social-link props.",
+    "Removed the Northwind and Bristol copy and made the abstract home mark label consumer-supplied.",
+    "Replaced every placeholder href with meaningful consumer-supplied URLs.",
+    "Converted the sm and lg viewport utilities to container queries and made the footer a container.",
+    "Constrained the secondary link groups to a 144px overflow scroller for compact embedded use.",
+    "Kept only the Facebook and Instagram social icons needed by restaurant footers; the upstream Twitter and GitHub icons are not included."
+  ]
+}

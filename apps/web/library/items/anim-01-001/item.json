@@ -1,0 +1,40 @@
+{
+  "id": "ANIM-01-001",
+  "n": 144,
+  "name": "Thinking orb",
+  "kit": "ANIM-01",
+  "category": "status",
+  "slots": ["booking", "button", "wrapper"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "engine/braid.ts",
+    "engine/core.ts",
+    "engine/lattice.ts",
+    "engine/morph.ts",
+    "engine/orbits.ts",
+    "engine/profiles.ts",
+    "engine/registry.ts",
+    "engine/ribbon.ts",
+    "engine/types.ts",
+    "engine/web.ts",
+    "presets.ts",
+    "theme.ts",
+    "types.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/Jakubantalik/thinking-orbs",
+    "commit": "de85557ca220332586d070d8788c0e1d6e877a0d",
+    "path": "src/ThinkingOrb.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact booking or ordering status indicator while a restaurant service checks availability.",
+  "changes": [
+    "Add the \"use client\" directive required for the client-only React copy.",
+    "Make reduced motion preview-aware so an explicit preview Play can animate while standalone reduced-motion frames stay still.",
+    "Rework theme and reduced-motion media reads with useSyncExternalStore so the copy passes React lint rules."
+  ]
+}

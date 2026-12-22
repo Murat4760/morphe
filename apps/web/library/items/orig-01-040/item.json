@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-040",
+  "n": 484,
+  "name": "Floor-by-floor guide",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "floor-by-floor-guide.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "building section diagram",
+      "radio group pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Helping guests choose a floor before they visit or book a table.",
+  "changes": []
+}

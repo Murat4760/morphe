@@ -1,0 +1,27 @@
+{
+  "id": "UI-11-027",
+  "n": 203,
+  "name": "Paper grain",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": [
+    "background",
+    "wrapper",
+    "hero"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/noise-texture.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A static paper-grain finish on a printed specials card or menu panel.",
+  "changes": []
+}

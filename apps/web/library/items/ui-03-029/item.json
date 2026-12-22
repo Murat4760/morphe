@@ -1,0 +1,34 @@
+{
+  "id": "UI-03-029",
+  "n": 312,
+  "name": "Split-flap board",
+  "kit": "UI-03",
+  "category": "text",
+  "slots": [
+    "text",
+    "hero",
+    "menu"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/split-flap-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact departure-board style announcement for a changing lunch special, last seating time or short service notice.",
+  "changes": [
+    "Replace direct operating-system reduced-motion detection with preview-aware detection so an explicitly playing library preview can demonstrate the flaps while standalone reduced motion stays still.",
+    "Attach a root ref for that detection and gate the word-cycling interval while standalone reduced motion is active; the drum order, flap timing, hinge anatomy, stagger, text cleaning, fixed-width board and screen-reader behaviour are otherwise unchanged.",
+    "Remove the upstream small-viewport font-size step as an embedding fix so the board size remains controlled by the caller or container rather than the window."
+  ]
+}

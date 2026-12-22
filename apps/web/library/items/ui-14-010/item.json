@@ -1,0 +1,27 @@
+{
+  "id": "UI-14-010",
+  "n": 257,
+  "name": "Opening photo jacket",
+  "kit": "UI-14",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "tilted-cover.css"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/image/tilted-cover.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Revealing a short dish note behind a bread, dessert or dining-room photograph.",
+  "changes": [
+    "Forward the HTML div props and className that the upstream interface already declared.",
+    "Add an open prop that applies the same end state as hover so the effect can demonstrate itself without synthetic pointer events.",
+    "Replace transition-all with explicit transform, opacity, position and color transitions.",
+    "Import ./tilted-cover.css from component.tsx so the upstream ease-slow timing is available outside the kit theme.",
+    "Add a preview-aware reduced-motion state that holds the cover partly open without perspective movement."
+  ]
+}

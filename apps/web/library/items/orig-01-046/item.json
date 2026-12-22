@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-046",
+  "n": 490,
+  "name": "Blur-up photo",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "blur-up-photo.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "blur-up image placeholder (LQIP)",
+      "HTMLImageElement.decode()",
+      "layout shift prevention"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A dish or dining-room photo that should reserve its space and sharpen without a layout jump.",
+  "changes": []
+}

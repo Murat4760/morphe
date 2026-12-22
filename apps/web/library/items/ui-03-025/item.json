@@ -1,0 +1,23 @@
+{
+  "id": "UI-03-025",
+  "n": 228,
+  "name": "Halftone dots",
+  "kit": "UI-03",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/halftone-background.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet print-style dish or poster background behind a short menu message.",
+  "changes": [
+    "Added a library-preview exception to the upstream reduced-motion gate so explicit preview Play animates; standalone use keeps the upstream reduced-motion still."
+  ]
+}

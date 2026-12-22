@@ -1,0 +1,25 @@
+{
+  "id": "UI-20-004",
+  "n": 202,
+  "name": "Destination postcard",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["hero", "location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/cards/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Linking to a restaurant workshop, tasting or small event over one atmospheric room photograph.",
+  "changes": [
+    "Ported the upstream HTML article to a React component with content, local image, href and className props.",
+    "Replaced the remote Unsplash image URL with a required local image source and explicit width and height.",
+    "Added reduced-motion Tailwind variants so the hover zoom settles instantly when reduced motion is requested."
+  ]
+}

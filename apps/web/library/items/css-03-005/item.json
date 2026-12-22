@@ -1,0 +1,29 @@
+{
+  "id": "CSS-03-005",
+  "n": 223,
+  "name": "Trifold set menus",
+  "kit": "CSS-03",
+  "category": "menu",
+  "slots": ["menu", "booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "style.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/panel-trifold-pricing/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A three-course set menu or trio of meal prices that opens like a printed leaflet.",
+  "changes": [
+    "Port the upstream trifold article and face markup to a typed React component with course, cover and add-on content passed as props.",
+    "Copy the upstream stylesheet beside the component and import it from component.tsx.",
+    "Scope the two shared motion easing tokens used by the stylesheet to .trifold instead of relying on the kit's global tokens.css.",
+    "Express the two opening animations in longhand animation properties because the library does not allow the animation shorthand.",
+    "Replace the upstream play.js document-level script with a local IntersectionObserver that adds the same go class once, while preserving the .js wrapper the copied selectors expect.",
+    "Gate the reduced-motion flat state behind data-reduced so a standalone reduced-motion frame opens flat but an explicitly played library preview can run the opening once.",
+    "Make the trifold mount its own inline-size container and replace the upstream window-width narrow stacking rule with a container query that only stacks below 219px, keeping the 280px preview in three compact columns."
+  ]
+}

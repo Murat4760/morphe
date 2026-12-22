@@ -1,0 +1,138 @@
+.download-list,
+.download-list * {
+  box-sizing: border-box;
+}
+
+.download-list {
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.32;
+}
+
+.download-list__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.8em;
+}
+
+.download-list__header h2 {
+  margin: 0;
+  font-size: 1em;
+  font-weight: 780;
+  line-height: 1.15;
+}
+
+.download-list__header p {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.78em;
+  line-height: 1.25;
+  text-align: end;
+}
+
+.download-list__empty {
+  margin: 0.7em 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.9em;
+}
+
+.download-list__files {
+  display: grid;
+  gap: 0.42em;
+  margin: 0.62em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.download-list__file {
+  display: grid;
+  grid-template-columns: 1.5em minmax(0, 1fr) auto;
+  gap: 0.5em;
+  align-items: center;
+  min-height: 3.95em;
+  padding: 0.38em 0.48em;
+  border: 0.11em solid var(--color-rail, #c9cec8);
+  border-radius: 0.48em;
+  background: var(--color-white, #ffffff);
+  color: inherit;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+
+.download-list__file:hover {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-paper, #eef0ec);
+}
+
+.download-list__file:active {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.download-list__file:active .download-list__meta,
+.download-list__file:active .download-list__description {
+  color: currentColor;
+}
+
+.download-list__icon {
+  display: block;
+  width: 1.35em;
+  height: 1.35em;
+}
+
+.download-list__body {
+  display: grid;
+  min-width: 0;
+  gap: 0.05em;
+}
+
+.download-list__title-line {
+  min-width: 0;
+}
+
+.download-list__title {
+  display: block;
+  overflow: hidden;
+  font-size: 0.92em;
+  font-weight: 760;
+  line-height: 1.15;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.download-list__meta {
+  display: block;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.74em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.download-list__type {
+  color: var(--color-ink, #14181a);
+  font-weight: 780;
+}
+
+.download-list__description {
+  display: block;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.72em;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.download-list__action {
+  padding: 0.22em 0.38em;
+  border: 0.1em solid currentColor;
+  border-radius: 0.35em;
+  font-size: 0.72em;
+  font-weight: 780;
+  line-height: 1.1;
+  white-space: nowrap;
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-045",
+  "n": 489,
+  "name": "Frame palette swatches",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["wrapper", "background"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "frame-palette-swatches.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "colour quantisation",
+      "WCAG contrast ratio"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Picking accessible colours from a restaurant promo frame without uploading the image anywhere.",
+  "changes": []
+}

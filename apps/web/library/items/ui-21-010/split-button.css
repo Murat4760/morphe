@@ -1,0 +1,58 @@
+:where(.fd-split,.fd-split *){box-sizing:border-box;margin:0;padding:0;font:inherit;letter-spacing:inherit;color:inherit;text-decoration:none;list-style:none}
+:where(.fd-split,.fd-split *)::before,:where(.fd-split,.fd-split *)::after{box-sizing:border-box}
+:where(.fd-split svg){display:block;flex-shrink:0}
+:where(.fd-split button){appearance:none;-webkit-appearance:none;background:none;border:0;border-radius:0}
+.fd-split{
+  --fd-ease-out:cubic-bezier(.22,1,.36,1);--fd-spring:cubic-bezier(.34,1.56,.64,1);--fd-dur-1:120ms;--fd-dur-2:240ms;--fd-dur-3:420ms;
+  --s-bg:#007AFF;--s-bg-h:#1A8CFF;--s-fg:#fff;--s-sep:rgba(255,255,255,.28);--s-ring:rgba(0,122,255,.7);
+  --s-sh:0 1px 0 rgba(255,255,255,.22) inset,0 1px 2px rgba(0,40,120,.35),0 8px 18px -10px #007AFF;
+  --m-bg:#fff;--m-fg:#0B0B0F;--m-mut:#6B6B76;--m-line:rgba(11,11,15,.1);--m-hover:rgba(11,11,15,.05);--m-danger:#D70015;
+  --m-sh:0 0 0 1px rgba(11,11,15,.08),0 2px 4px rgba(11,11,15,.04),0 16px 40px -12px rgba(11,11,15,.25);
+  position:relative;display:inline-flex;vertical-align:middle;
+  font:500 15px/1 ui-sans-serif,-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,sans-serif;letter-spacing:-.005em;color:var(--m-fg);
+}
+[data-fd-theme="dark"] .fd-split,.fd-split[data-fd-theme="dark"]{
+  --s-bg:#0A84FF;--s-bg-h:#3B9CFF;--s-ring:rgba(10,132,255,.85);
+  --m-bg:#1C1C22;--m-fg:#F5F5F7;--m-mut:#9A9AA6;--m-line:rgba(255,255,255,.08);--m-hover:rgba(255,255,255,.07);--m-danger:#FF6A60;
+  --m-sh:0 0 0 1px rgba(255,255,255,.1),0 1px 0 rgba(255,255,255,.06) inset,0 2px 4px rgba(0,0,0,.3),0 24px 48px -12px rgba(0,0,0,.7)}
+.fd-split[data-size="md"]{--s-h:40px;--s-fs:15px;--s-px:16px}
+.fd-split[data-size="lg"]{--s-h:48px;--s-fs:17px;--s-px:20px}
+.fd-split-group{position:relative;display:inline-flex;align-items:stretch;height:var(--s-h);border-radius:9999px;background:var(--s-bg);color:var(--s-fg);box-shadow:var(--s-sh);transition:box-shadow var(--fd-dur-2) var(--fd-ease-out)}
+.fd-split[data-variant="secondary"]{--s-bg:var(--m-bg);--s-fg:var(--m-fg);--s-sep:var(--m-line);--s-bg-h:var(--m-hover);--s-sh:0 0 0 1px var(--m-line),0 1px 2px rgba(11,11,15,.06)}
+.fd-split-main,.fd-split-chev{appearance:none;-webkit-appearance:none;border:0;outline:0;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;background:transparent;color:inherit;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:var(--s-fs);font-weight:500;line-height:1;font-family:inherit;letter-spacing:inherit;
+  transform:scale(1);transition:transform var(--fd-dur-3) var(--fd-spring),background-color var(--fd-dur-1) var(--fd-ease-out)}
+.fd-split-main{padding:0 var(--s-px) 0 calc(var(--s-px) + 2px);border-radius:9999px 0 0 9999px;white-space:nowrap}
+.fd-split-chev{width:calc(var(--s-h) - 2px);padding:0;border-radius:0 9999px 9999px 0}
+.fd-split-chev svg{transition:transform var(--fd-dur-3) var(--fd-spring)}
+.fd-split[data-open] .fd-split-chev svg{transform:rotate(180deg)}
+.fd-split-sep{width:1px;margin:10px 0;background:var(--s-sep)}
+@media (hover:hover){.fd-split-main:hover:not(:disabled),.fd-split-chev:hover:not(:disabled){background:var(--s-bg-h)}}
+.fd-split[data-variant="primary"] .fd-split-main:hover:not(:disabled),.fd-split[data-variant="primary"] .fd-split-chev:hover:not(:disabled){background:rgba(255,255,255,.14)}
+.fd-split-main:active,.fd-split-chev:active{transform:scale(.96);transition:transform var(--fd-dur-1) var(--fd-ease-out)}
+.fd-split-main:focus-visible,.fd-split-chev:focus-visible{outline:2px solid var(--s-ring);outline-offset:2px}
+.fd-split-main:disabled,.fd-split-chev:disabled{opacity:.45;cursor:not-allowed}
+.fd-split-ic{display:grid;place-items:center;width:18px;height:18px}.fd-split-ic svg{width:100%;height:100%}
+
+.fd-split-menu{position:absolute;z-index:20;top:calc(100% + 8px);min-width:300px;padding:6px;border-radius:16px;background:var(--m-bg);box-shadow:var(--m-sh);transform-origin:top right;animation-name:fd-split-in;animation-duration:var(--fd-dur-2);animation-timing-function:var(--fd-ease-out);animation-iteration-count:1;outline:0}
+.fd-split[data-align="end"] .fd-split-menu{right:0}
+.fd-split[data-align="start"] .fd-split-menu{left:0;transform-origin:top left}
+.fd-split[data-flip] .fd-split-menu{top:auto;bottom:calc(100% + 8px);transform-origin:bottom right}
+.fd-split-row{display:block}
+.fd-split-row[data-sep]{margin-top:6px;padding-top:6px;border-top:1px solid var(--m-line)}
+.fd-split-item{appearance:none;-webkit-appearance:none;display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border:0;outline:0;border-radius:10px;background:transparent;color:var(--m-fg);cursor:pointer;text-align:left;font-family:inherit;transition:background-color var(--fd-dur-1) var(--fd-ease-out)}
+.fd-split-item:hover:not(:disabled),.fd-split-item:focus-visible{background:var(--m-hover)}
+.fd-split-item:focus-visible{box-shadow:0 0 0 2px var(--s-ring) inset}
+.fd-split-item:disabled{opacity:.4;cursor:not-allowed}
+.fd-split-item[data-danger]{color:var(--m-danger)}
+.fd-split-item .fd-split-ic{color:var(--m-mut)}.fd-split-item[data-danger] .fd-split-ic{color:var(--m-danger)}
+.fd-split-txt{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.fd-split-t{font-size:14px;font-weight:500;line-height:1.2}
+.fd-split-d{font-size:12px;font-weight:400;line-height:1.35;color:var(--m-mut)}
+.fd-split-kbd{font:500 11px/1 ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace;color:var(--m-mut);padding:4px 6px;border-radius:6px;background:var(--m-hover)}
+@keyframes fd-split-in{from{opacity:0;transform:translateY(-4px) scale(.96)}}
+.fd-split[data-flip] .fd-split-menu{animation-name:fd-split-in-up}
+@keyframes fd-split-in-up{from{opacity:0;transform:translateY(4px) scale(.96)}}
+@media (prefers-reduced-motion:reduce){.fd-split-main,.fd-split-chev,.fd-split-chev svg{transition:none}.fd-split-main:active,.fd-split-chev:active{transform:none}.fd-split-menu{animation-name:fd-split-fade;animation-duration:100ms;animation-timing-function:linear;animation-iteration-count:1}}
+@keyframes fd-split-fade{from{opacity:0}}
+@media (prefers-reduced-transparency:reduce),(prefers-contrast:more){.fd-split-menu{box-shadow:0 0 0 1px currentColor}}

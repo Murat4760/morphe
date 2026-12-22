@@ -1,0 +1,23 @@
+{
+  "id": "UI-11-035",
+  "n": 345,
+  "name": "Photo backlight",
+  "kit": "UI-11",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/backlight.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Giving one featured dish photograph a coloured halo without adding motion.",
+  "changes": [
+    "Added the \"use client\" directive required for the client-only React copy."
+  ]
+}

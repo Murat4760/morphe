@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-034",
+  "n": 478,
+  "name": "Voice and music waveform",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "voice-music-waveform.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["audio waveform display", "peak clipping indicator"]
+  },
+  "licence": "MIT",
+  "goodFor": "A promo review panel that compares voice and music levels without decoding or playing audio.",
+  "changes": []
+}

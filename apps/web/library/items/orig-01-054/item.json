@@ -1,0 +1,29 @@
+{
+  "id": "ORIG-01-054",
+  "n": 498,
+  "name": "Download list",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["footer", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "assets.ts",
+    "download-list.css",
+    "menu.pdf",
+    "catering-pack.pdf"
+  ],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "file download list",
+      "accessible link names"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A footer or menu page that offers printable menus and catering files without sending guests to another service.",
+  "changes": []
+}

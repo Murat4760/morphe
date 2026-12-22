@@ -1,0 +1,180 @@
+.dish-word-glossary,
+.dish-word-glossary * {
+  box-sizing: border-box;
+}
+
+.dish-word-glossary {
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.42;
+}
+
+.dish-word-glossary__text {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.dish-word-glossary__term-shell {
+  position: relative;
+  display: inline-block;
+}
+
+.dish-word-glossary__term {
+  display: inline-block;
+  border: 0;
+  border-bottom: 0.11em dotted currentColor;
+  border-radius: 0.2em 0.2em 0 0;
+  color: inherit;
+  cursor: help;
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  transition-property: background-color, color;
+  transition-duration: 140ms;
+  transition-timing-function: ease-out;
+}
+
+.dish-word-glossary__term dfn {
+  font-style: inherit;
+}
+
+.dish-word-glossary__term:hover,
+.dish-word-glossary__term:focus-visible,
+.dish-word-glossary__term[data-open="true"] {
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+}
+
+.dish-word-glossary__popover {
+  position: absolute;
+  z-index: 10;
+  inset-block-start: calc(100% - 0.08em);
+  inset-inline-start: 0;
+  display: grid;
+  width: 12em;
+  gap: 0.18em;
+  padding: 0.48em 0.55em;
+  border: 0.11em solid var(--color-ink, #14181a);
+  border-radius: 0.42em;
+  background: var(--color-white, #ffffff);
+  box-shadow: 0 0.35em 0.9em rgb(20 24 26 / 0.13);
+  color: var(--color-ink, #14181a);
+  font-size: 0.86em;
+  line-height: 1.25;
+  text-align: start;
+  animation-name: dish-word-glossary-pop;
+  animation-duration: 150ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-iteration-count: 1;
+}
+
+.dish-word-glossary__term-shell[data-align="end"] .dish-word-glossary__popover {
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+}
+
+.dish-word-glossary__pronunciation {
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.dish-word-glossary__definition {
+  font-weight: 650;
+}
+
+.dish-word-glossary__terms {
+  margin-top: 0.62em;
+  padding-top: 0.5em;
+  border-top: 0.1em solid var(--color-rail, #c9cec8);
+}
+
+.dish-word-glossary__terms h3 {
+  margin: 0 0 0.32em;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.dish-word-glossary__terms dl {
+  display: grid;
+  gap: 0.28em;
+  margin: 0;
+}
+
+.dish-word-glossary__term-row {
+  display: grid;
+  grid-template-columns: minmax(4.7em, 0.7fr) minmax(0, 1.8fr);
+  gap: 0.5em;
+  align-items: baseline;
+  padding: 0.16em 0.2em;
+  border-radius: 0.28em;
+}
+
+.dish-word-glossary__term-row:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.dish-word-glossary__term-row dt {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  gap: 0.2em 0.38em;
+  align-items: baseline;
+  font-weight: 750;
+  line-height: 1.15;
+}
+
+.dish-word-glossary__term-row dt dfn {
+  font-style: normal;
+}
+
+.dish-word-glossary__term-row dt span {
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.72em;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.dish-word-glossary__term-row dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.86em;
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+@keyframes dish-word-glossary-pop {
+  from {
+    opacity: 0;
+    transform: translateY(0.18em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dish-word-glossary__term {
+    transition-duration: 1ms;
+  }
+
+  .dish-word-glossary__popover {
+    animation-name: none;
+  }
+
+  [data-preview-item] .dish-word-glossary__popover {
+    animation-name: dish-word-glossary-pop;
+  }
+}

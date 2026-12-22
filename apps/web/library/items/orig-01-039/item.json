@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-039",
+  "n": 483,
+  "name": "Code entry boxes",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "code-entry-boxes.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "one-time code input",
+      "autocomplete one-time-code"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Entering a short pickup or booking confirmation code without a phone number step.",
+  "changes": []
+}

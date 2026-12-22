@@ -1,0 +1,32 @@
+{
+  "id": "UI-14-012",
+  "n": 281,
+  "name": "Paired dish preview",
+  "kit": "UI-14",
+  "category": "menu",
+  "slots": [
+    "menu",
+    "gallery"
+  ],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/list/reveal-image.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting diners preview a pair of dishes beside short menu categories.",
+  "changes": [
+    "Replaced the hard-coded agency services and remote Unsplash pairs with item data requiring local image sources, alt text and dimensions.",
+    "Changed the hover-only row into a real button so keyboard focus reveals the same pair and pressing it can hold the pair open.",
+    "Added controlled active-index and reduced-motion props, self-contained container sizing, and fitting for two compact rows.",
+    "Kept the upstream overlapping scale-in prints, delayed rotation and text dimming, but reduced motion shows the selected pair immediately without the scaling transition.",
+    "Nested the active print translation inside a centred positioning shell so the compact card reserves the preview control strip."
+  ]
+}

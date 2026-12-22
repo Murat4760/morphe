@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-023",
+  "n": 467,
+  "name": "Comfort controls",
+  "kit": "ORIG-01",
+  "category": "nav",
+  "slots": ["nav", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "comfort-controls.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "user preference controls",
+      "prefers-reduced-motion"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Giving guests persistent text size and calmer motion choices inside a site section.",
+  "changes": []
+}

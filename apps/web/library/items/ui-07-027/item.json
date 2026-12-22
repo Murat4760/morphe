@@ -1,0 +1,28 @@
+{
+  "id": "UI-07-027",
+  "n": 375,
+  "name": "Bordered grid footer",
+  "kit": "UI-07",
+  "category": "info",
+  "slots": ["footer", "nav"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/footer/footer-21/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A structured restaurant footer with contact routes, a short invitation and a strong wordmark.",
+  "changes": [
+    "Add the client directive required by the motion-powered React copy.",
+    "Gate the first render until the reduced-motion context is known, then mount standalone reduced-motion frames directly in their final visible state while keeping explicit library preview Play animated."
+  ]
+}

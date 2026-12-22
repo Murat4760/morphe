@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-018",
+  "n": 284,
+  "name": "Rated dish tile",
+  "kit": "UI-20",
+  "category": "proof",
+  "slots": ["reviews", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/product-cards/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact dish card that pairs a local photo with an example rating, review count and price.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with dish, image, rating, review and price props.",
+    "Required local image sources with explicit width and height instead of the remote product photo.",
+    "Generated the five repeated star icons from one shared star renderer while keeping their upstream markup.",
+    "Prevented the upstream placeholder href=\"#\" from navigating or changing the page hash."
+  ]
+}

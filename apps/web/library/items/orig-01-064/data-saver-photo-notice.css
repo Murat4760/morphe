@@ -1,0 +1,225 @@
+.dsn,
+.dsn * {
+  box-sizing: border-box;
+}
+
+.dsn {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.dsn-card {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.5cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.dsn-head {
+  display: flex;
+  min-height: 7.5cqw;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.dsn-heading {
+  min-width: 0;
+}
+
+.dsn-heading p {
+  margin: 0 0 0.5cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.1cqw;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.dsn-heading h2 {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 5cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dsn-mode {
+  flex: none;
+  padding: 1cqw 1.35cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  background: var(--color-paper, #eef0ec);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.1cqw;
+  font-weight: 750;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.dsn-notice {
+  display: flex;
+  min-height: 15.7cqw;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5cqw;
+  margin-top: 1cqw;
+  padding: 0.8cqw 1.1cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1cqw;
+  background: var(--color-paper, #eef0ec);
+}
+
+.dsn-notice-copy {
+  display: grid;
+  min-width: 0;
+  gap: 0.35cqw;
+}
+
+.dsn-notice-copy strong {
+  overflow: hidden;
+  font-size: 3.8cqw;
+  font-weight: 800;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dsn-notice-copy span {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.25cqw;
+  font-weight: 600;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dsn-toggle {
+  min-height: 15.7cqw;
+  flex: none;
+  padding: 0 2.1cqw;
+  border: 0.45cqw solid var(--color-ink, #14181a);
+  border-radius: 1cqw;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.7cqw;
+  font-weight: 800;
+  line-height: 1;
+  touch-action: manipulation;
+}
+
+.dsn-toggle:hover {
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+}
+
+.dsn-toggle:active {
+  transform: scale(0.98);
+}
+
+.dsn-grid {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2cqw;
+  margin-top: 1.2cqw;
+}
+
+.dsn-tile {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  margin: 0;
+}
+
+.dsn-media {
+  position: relative;
+  flex: 1;
+  min-height: 12cqw;
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.dsn-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+
+.dsn-media[data-held="true"] {
+  border-style: dashed;
+  background:
+    repeating-linear-gradient(135deg, rgba(92, 102, 107, 0.11) 0, rgba(92, 102, 107, 0.11) 1px, transparent 1px, transparent 8px),
+    var(--color-paper, #eef0ec);
+}
+
+.dsn-placeholder {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8cqw;
+  color: var(--color-steel, #5c666b);
+}
+
+.dsn-icon {
+  width: 8cqw;
+  height: 6cqw;
+}
+
+.dsn-placeholder > span {
+  font-size: 3.15cqw;
+  font-weight: 750;
+  line-height: 1;
+}
+
+.dsn-tile figcaption {
+  min-height: 4.6cqw;
+  overflow: hidden;
+  padding-top: 0.55cqw;
+  color: var(--color-ink, #14181a);
+  font-size: 3.35cqw;
+  font-weight: 700;
+  line-height: 1.1;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dsn-empty {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  margin: 1cqw 0 0;
+  font-size: 4cqw;
+}
+

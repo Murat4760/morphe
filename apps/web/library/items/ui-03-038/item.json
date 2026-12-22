@@ -1,0 +1,36 @@
+{
+  "id": "UI-03-038",
+  "n": 427,
+  "name": "Collection save button",
+  "kit": "UI-03",
+  "category": "nav",
+  "slots": [
+    "button",
+    "menu",
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/save-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Saving a menu, dish or booking idea into a guest's restaurant lists.",
+  "changes": [
+    "Replace the upstream travel example collections with restaurant-list examples.",
+    "Use a preview-aware reduced-motion check so explicit preview playback animates while standalone reduced-motion frames swap states instantly.",
+    "Cap the popover width against the nearest container so it stays inside narrow cards.",
+    "Raise the save, change and create controls to 44px hit targets and add basic input attributes to the collection form.",
+    "Change the collection input placeholder from \"New collection\" to \"New collection…\"."
+  ]
+}

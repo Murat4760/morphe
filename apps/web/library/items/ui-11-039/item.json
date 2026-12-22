@@ -1,0 +1,21 @@
+{
+  "id": "UI-11-039",
+  "n": 399,
+  "name": "Honeycomb paper",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["background", "menu", "location", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/hexagon-pattern.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet geometric backing for a dessert menu, map card or location panel.",
+  "changes": []
+}

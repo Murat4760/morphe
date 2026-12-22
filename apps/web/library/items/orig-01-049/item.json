@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-049",
+  "n": 493,
+  "name": "Tray estimator",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "tray-estimator.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["quantity calculator", "catering portion guide"]
+  },
+  "licence": "MIT",
+  "goodFor": "Estimating catering trays from a guest count before a restaurant enquiry.",
+  "changes": []
+}

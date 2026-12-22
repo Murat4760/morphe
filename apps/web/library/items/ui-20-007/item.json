@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-007",
+  "n": 221,
+  "name": "Photo essay cover",
+  "kit": "UI-20",
+  "category": "gallery",
+  "slots": ["gallery", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/blog-cards/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Linking to a short restaurant journal or photo essay over one darkened dining-room photograph.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with href, image, date, title and excerpt props.",
+    "Required a local image source with explicit width and height instead of the remote photograph.",
+    "Changed the viewport sm aspect-ratio breakpoint to a container query and added a container wrapper.",
+    "Kept the rest of the upstream article, image, gradient, text and stretched-link markup intact."
+  ]
+}

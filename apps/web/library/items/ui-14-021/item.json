@@ -1,0 +1,27 @@
+{
+  "id": "UI-14-021",
+  "n": 383,
+  "name": "Type aperture reveal",
+  "kit": "UI-14",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "scroll",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx", "aperture-reveal.css", "use-prefers-reduced-motion.ts"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/scroll/aperture-reveal.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A full-width scroll sequence that opens a restaurant photograph out of the headline type and reads a caption in over it.",
+  "changes": [
+    "Copy the required use-prefers-reduced-motion helper from the kit's hooks folder and point the import at ./use-prefers-reduced-motion instead of the kit alias.",
+    "Treat reduced motion as off when the component runs inside a library preview frame in the copied hook, because there the demo only mounts after an explicit Play; standalone frames and client sites keep the media query verdict.",
+    "Express the hint animation and its reduced-motion reset in animation longhands instead of the animation shorthand."
+  ]
+}

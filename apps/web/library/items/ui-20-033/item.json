@@ -1,0 +1,25 @@
+{
+  "id": "UI-20-033",
+  "n": 373,
+  "name": "Skip destination panel",
+  "kit": "UI-20",
+  "category": "nav",
+  "slots": ["nav", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/skip-links/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Giving keyboard guests a quick way to reach the menu, main content or footer on a restaurant page.",
+  "changes": [
+    "Ported the upstream HTML nav to a React component.",
+    "Changed the upstream class attributes to React className attributes.",
+    "Removed the document shell around the nav; the nav markup and Tailwind classes are otherwise unchanged."
+  ]
+}

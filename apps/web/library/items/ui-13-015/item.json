@@ -1,0 +1,26 @@
+{
+  "id": "UI-13-015",
+  "n": 363,
+  "name": "Input group",
+  "kit": "UI-13",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1"
+  },
+  "files": ["component.tsx", "button.tsx", "input.tsx", "textarea.tsx"],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/input-group.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A booking field that needs a phone prefix, unit suffix or small attached action.",
+  "changes": [
+    "Changed the upstream helper imports from kit aliases to local relative files."
+  ]
+}

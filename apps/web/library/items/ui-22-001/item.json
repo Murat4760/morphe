@@ -1,0 +1,31 @@
+{
+  "id": "UI-22-001",
+  "n": 189,
+  "name": "State morph icons",
+  "kit": "UI-22",
+  "category": "nav",
+  "slots": ["nav", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "icon-morph.module.css",
+    "motion-tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/kuratlielia/uiarc",
+    "commit": "8302b52ed9dc79ae7ca699b158a98dfdf09656f7",
+    "path": "registry/components/icon-morph/icon-morph.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Navigation and booking controls whose open, saved or joined states should visibly morph instead of swapping icons.",
+  "changes": [
+    "Adjusted the shared motion-token import to the copied local helper.",
+    "Copied registry/motion-tokens.ts because the registry component depends on it.",
+    "Made the upstream reduced-motion flag preview-aware, so standalone reduced frames snap while explicit Preview Play can morph."
+  ]
+}

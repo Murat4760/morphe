@@ -1,0 +1,44 @@
+{
+  "id": "UI-03-011",
+  "n": 132,
+  "name": "Smooth drawer",
+  "kit": "UI-03",
+  "category": "booking",
+  "slots": [
+    "booking",
+    "button"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "@base-ui/react": "^1.9.0",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "vaul": "^1.1.2"
+  },
+  "files": [
+    "component.tsx",
+    "button.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/smooth-drawer.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant pre-order or booking extra review that opens in a snapping bottom drawer.",
+  "changes": [
+    "Import the upstream button helper locally.",
+    "Add an optional portal container so the drawer can stay inside a preview frame.",
+    "Add an optional content class hook so embedded previews can reserve their control strip.",
+    "Add bottom offset and default expanded options, and forward the container to Vaul root, so embedded previews can show details without covering their control strip.",
+    "Add an option to omit delivery and payment rows when the drawer is used for restaurant pre-orders.",
+    "Add an option to omit the cost breakdown when the header total is enough for the booking demo.",
+    "Cap embedded sheet height proportionally to the frame width so small previews do not become blank panes.",
+    "Recalculate the peek snap height from the capped sheet height.",
+    "Measure drag progress relative to the portal container rather than the window.",
+    "Add a compact density prop that scales drawer spacing and type to the embedded container."
+  ]
+}

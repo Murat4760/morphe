@@ -1,0 +1,44 @@
+{
+  "id": "VGPU-01-001",
+  "n": 181,
+  "name": "Food photo finish",
+  "kit": "VGPU-01",
+  "category": "gallery",
+  "slots": [
+    "gallery",
+    "hero",
+    "menu"
+  ],
+  "trigger": "load",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "@vgpu/wgsl-std": "0.6.0",
+    "vgpu": "0.6.0"
+  },
+  "files": [
+    "component.tsx",
+    "filmic-tone-curves.ts",
+    "pyramid-bloom.ts",
+    "shaders.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/vercel-labs/vgpu",
+    "commit": "a248c0cefff703383044262b62777537aa8d797c",
+    "path": "apps/docs/registry/filmic-tone-curves/filmic-tone-curves.ts; apps/docs/registry/filmic-tone-curves/filmic-tone-curves.wgsl; apps/docs/registry/pyramid-bloom/pyramid-bloom.ts; apps/docs/registry/pyramid-bloom/pyramid-bloom.wgsl; apps/docs/registry/pyramid-bloom/passes/composite.wgsl; apps/docs/registry/pyramid-bloom/passes/downsample.wgsl; apps/docs/registry/pyramid-bloom/passes/upsample.wgsl; apps/docs/registry/oklab-color/oklab-color.wgsl"
+  },
+  "licence": "MIT",
+  "goodFor": "WebGPU colour finishing for one important local food photograph in a gallery, hero or menu feature, with a real before/after comparison and a designed CSS fallback.",
+  "changes": [
+    "WebGPU post-processing rather than WebGL; the contract has no separate webgpu weight.",
+    "Copied the upstream filmic tone curve TypeScript and WGSL, pyramid bloom wiring and pass WGSL, and Oklab conversion WGSL.",
+    "WGSL sources are committed in shaders.ts as exported strings with prebuilt vgpu version-2 shader artifacts because no WGSL loader may be added.",
+    "Replaced .wgsl module imports with concatenated local shader source, stripping the upstream export keywords; entry-point shader text is unchanged.",
+    "Added compileSync warm-up calls to the copied bloom wiring and the two local passes so a one-shot render does not skip its first frame while asynchronous pipelines compile.",
+    "Added a small develop pass that decodes the local photo to linear colour, cover-fits it and lifts highlights before the upstream bloom.",
+    "Added a finish pass that applies the upstream Hable filmic curve, a restrained Oklab warmth and saturation adjustment, sRGB encoding and the optional before/after split.",
+    "Uses render-on-demand frames after image load, resize, visibility return or comparison movement; a ten-second comparison reveal runs once where motion is allowed, then the item rests as a still.",
+    "Falls back to the original photo with a close CSS colour grade and warm highlight overlay when WebGPU, adapter creation, or later GPU execution fails; the fallback keeps its own before/after split.",
+    "Clips the fallback warmth overlay to the finished side during comparison so the before half remains the ungraded original photo."
+  ]
+}

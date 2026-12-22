@@ -1,0 +1,27 @@
+{
+  "id": "ANIM-03-012",
+  "n": 439,
+  "name": "Photo scan loader",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/analyzing-image.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A gallery or photo panel that needs a compact scanning loader while restaurant images prepare.",
+  "changes": [
+    "Rename the accessible label and screen-reader text from analyzing image to plain loading language.",
+    "Add a preview-aware reduced-motion mode: standalone reduced motion keeps the cover clipped away and the scan bar off the image, while explicit preview playback can animate.",
+    "Use the host --color-background token before the shadcn --background fallback so the scanning cover is opaque here."
+  ]
+}

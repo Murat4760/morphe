@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-027",
+  "n": 471,
+  "name": "Hours-aware contact switch",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "footer", "button"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "hours-aware-contact-switch.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "time-aware call to action",
+      "Intl.DateTimeFormat time zones"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant contact block that sends guests to the right action for the current phone hours.",
+  "changes": []
+}

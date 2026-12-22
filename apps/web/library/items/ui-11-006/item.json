@@ -1,0 +1,25 @@
+{
+  "id": "UI-11-006",
+  "n": 33,
+  "name": "Particles",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/particles.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Slow drifting specks behind a dark hero, like sparks rising from a grill.",
+  "changes": [
+    "Type the resize timer as ReturnType<typeof setTimeout> instead of NodeJS.Timeout so the file compiles without Node types.",
+    "Seed the particle array once per resize or refresh instead of duplicating it through resizeCanvas and drawParticles.",
+    "Show a static field of specks in the reduced-motion demo frame instead of dropping the particles entirely."
+  ]
+}

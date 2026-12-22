@@ -1,0 +1,111 @@
+.language-suggestion-bar,
+.language-suggestion-bar * {
+  box-sizing: border-box;
+}
+
+.language-suggestion-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35em 0.7em;
+  min-height: 3.6em;
+  padding: 0.3em 0.45em 0.3em 0.65em;
+  border: 0.11em solid var(--color-ink, #14181a);
+  border-radius: 0.5em;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  font-size: 1em;
+  line-height: 1.2;
+  animation-name: language-suggestion-bar-in;
+  animation-duration: 230ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-iteration-count: 1;
+}
+
+.language-suggestion-bar__message {
+  flex: 1 1 11em;
+  min-width: 8em;
+  margin: 0;
+  font-size: 0.86em;
+  font-weight: 650;
+  overflow-wrap: break-word;
+}
+
+.language-suggestion-bar__actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.32em;
+}
+
+.language-suggestion-bar__switch,
+.language-suggestion-bar__dismiss {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.85em;
+  padding: 0.2em 0.55em;
+  border: 0.11em solid var(--color-paper, #eef0ec);
+  border-radius: 0.4em;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78em;
+  font-weight: 760;
+  line-height: 1;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition-property: background-color, color, border-color;
+  transition-duration: 140ms;
+  transition-timing-function: ease-out;
+}
+
+.language-suggestion-bar__switch {
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+}
+
+.language-suggestion-bar__dismiss {
+  background: transparent;
+  color: var(--color-paper, #eef0ec);
+}
+
+.language-suggestion-bar__switch:hover {
+  background: transparent;
+  color: var(--color-paper, #eef0ec);
+}
+
+.language-suggestion-bar__dismiss:hover {
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+}
+
+.language-suggestion-bar__switch:active,
+.language-suggestion-bar__dismiss:active {
+  transform: scale(0.98);
+}
+
+@keyframes language-suggestion-bar-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.55em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-suggestion-bar {
+    animation-name: none;
+  }
+
+  [data-preview-item] .language-suggestion-bar {
+    animation-name: language-suggestion-bar-in;
+  }
+
+  .language-suggestion-bar__switch,
+  .language-suggestion-bar__dismiss {
+    transition-duration: 1ms;
+  }
+}

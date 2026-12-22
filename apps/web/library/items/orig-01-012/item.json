@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-012",
+  "n": 456,
+  "name": "Promo shot list",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "promo-shot-list.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["production shot list", "responsive table to cards"]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a small production plan, service checklist or content schedule with a clear total and useful status filtering.",
+  "changes": []
+}

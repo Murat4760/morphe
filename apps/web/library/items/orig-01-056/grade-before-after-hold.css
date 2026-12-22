@@ -1,0 +1,205 @@
+.grade-hold,
+.grade-hold * {
+  box-sizing: border-box;
+}
+
+.grade-hold {
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.2;
+}
+
+.grade-hold__stage {
+  position: relative;
+  aspect-ratio: 2.35 / 1;
+  overflow: hidden;
+  border: 0.11em solid var(--color-ink, #14181a);
+  border-radius: 0.6em;
+  background: var(--color-ink, #14181a);
+}
+
+.grade-hold__frame {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-paper, #eef0ec);
+  cursor: pointer;
+  font: inherit;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.grade-hold__frame:focus-visible {
+  z-index: 3;
+  outline: 2px solid var(--color-paper, #eef0ec);
+  outline-offset: -0.35em;
+}
+
+.grade-hold__image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 58%;
+  user-select: none;
+}
+
+.grade-hold__image--graded {
+  clip-path: inset(0 0 0 0);
+  opacity: 1;
+  transition-property: opacity, clip-path;
+  transition-duration: 90ms, 180ms;
+  transition-timing-function: ease-out, cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.grade-hold[data-split="true"] .grade-hold__image--graded {
+  clip-path: inset(0 0 0 50%);
+}
+
+.grade-hold[data-held="true"] .grade-hold__image--graded {
+  opacity: 0;
+}
+
+.grade-hold__divider {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 50%;
+  width: 0.14em;
+  background: var(--color-paper, #eef0ec);
+  box-shadow: 0 0 0.55em rgb(0 0 0 / 0.5);
+  opacity: 0;
+  transform: translateX(-50%);
+  transition-property: opacity;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+
+.grade-hold[data-split="true"][data-held="false"] .grade-hold__divider {
+  opacity: 0.9;
+}
+
+.grade-hold__meta {
+  position: absolute;
+  z-index: 3;
+  inset-block-start: 0.48em;
+  inset-inline-start: 0.48em;
+  display: flex;
+  max-width: calc(100% - 6.5em);
+  flex-wrap: wrap;
+  gap: 0.28em;
+  pointer-events: none;
+}
+
+.grade-hold__timecode,
+.grade-hold__grade,
+.grade-hold__side,
+.grade-hold__state {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.65em;
+  padding: 0.18em 0.42em;
+  border: 0.08em solid rgb(255 255 255 / 0.24);
+  border-radius: 0.35em;
+  background: rgb(0 0 0 / 0.54);
+  color: var(--color-paper, #eef0ec);
+  font-size: 0.72em;
+  font-weight: 720;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.grade-hold__timecode {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.grade-hold__grade {
+  font-weight: 650;
+}
+
+.grade-hold__side {
+  position: absolute;
+  z-index: 3;
+  inset-block-end: 0.5em;
+  pointer-events: none;
+}
+
+.grade-hold__side--before {
+  inset-inline-start: 0.5em;
+}
+
+.grade-hold__side--after {
+  inset-inline-end: 0.5em;
+}
+
+.grade-hold__state {
+  position: absolute;
+  inset-block-end: 0.5em;
+  inset-inline-start: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.grade-hold[data-split="true"][data-held="false"] .grade-hold__state {
+  inset-inline-start: auto;
+  inset-inline-end: 50%;
+  transform: translateX(50%);
+}
+
+.grade-hold__split {
+  position: absolute;
+  z-index: 4;
+  inset-block-start: 0.42em;
+  inset-inline-end: 0.42em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75em;
+  padding: 0.2em 0.62em;
+  border: 0.11em solid var(--color-paper, #eef0ec);
+  border-radius: 0.42em;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.72em;
+  font-weight: 780;
+  line-height: 1;
+  touch-action: manipulation;
+  transition-property: background-color, color, transform;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+
+.grade-hold__split:hover,
+.grade-hold__split[aria-pressed="true"] {
+  background: transparent;
+  color: var(--color-paper, #eef0ec);
+}
+
+.grade-hold__split:active {
+  transform: scale(0.98);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grade-hold__image--graded,
+  .grade-hold__divider,
+  .grade-hold__split {
+    transition-duration: 1ms;
+  }
+
+  [data-preview-item] .grade-hold__image--graded,
+  [data-preview-item] .grade-hold__divider,
+  [data-preview-item] .grade-hold__split {
+    transition-duration: 90ms;
+  }
+}

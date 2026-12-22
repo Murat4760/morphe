@@ -1,0 +1,32 @@
+{
+  "id": "UI-20-017",
+  "n": 280,
+  "name": "Catering comparison",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": [
+    "menu",
+    "booking"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/pricing/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Comparing two catering packages by party size, price and what is included.",
+  "changes": [
+    "Ported the upstream accessible comparison-table markup to a React component with caption, column and section data props.",
+    "Reduced the upstream three SaaS plans to two restaurant catering packages and replaced the sample rows with concise catering content.",
+    "Mapped the upstream grey and indigo palette to the site's ink, steel, rail, secondary and plate tokens.",
+    "Removed the fixed minimum table width so compact cards can fit two package columns without horizontal scrolling.",
+    "Added a translucent plate background to the highlighted package column while keeping the upstream Most popular note pattern."
+  ]
+}

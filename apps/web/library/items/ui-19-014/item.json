@@ -1,0 +1,38 @@
+{
+  "id": "UI-19-014",
+  "n": 381,
+  "name": "Jump to gallery page",
+  "kit": "UI-19",
+  "category": "nav",
+  "slots": ["nav", "gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "pagination.tsx",
+    "input.tsx",
+    "label.tsx",
+    "button.tsx",
+    "use-pagination.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-465.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting diners step through a multi-page photo gallery and jump straight to a numbered page.",
+  "changes": [
+    "Added the use client directive required by the app router.",
+    "Renamed the default export from Component to GoToPagePagination.",
+    "Rewired registry import paths to local files and copied the pagination, input, label, button and use-pagination helpers into the item folder.",
+    "Wired Enter in the go-to-page field to the same hash page index the links use, clamped to the page range.",
+    "Keyed the input by current page so its displayed value follows navigation, and added inputMode numeric."
+  ]
+}

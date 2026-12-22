@@ -1,0 +1,51 @@
+@keyframes pulsating-button {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 var(--pulse-color, oklch(from var(--bg) l c h / 0.5));
+  }
+
+  50% {
+    box-shadow: 0 0 0 var(--distance) var(--pulse-color, oklch(from var(--bg) l c h / 0.5));
+  }
+}
+
+@keyframes pulsating-button-ripple {
+  0% {
+    box-shadow: 0 0 0 0 oklch(from var(--pulse-color, var(--bg)) l c h / 1);
+  }
+
+  100% {
+    box-shadow: 0 0 0 var(--distance) oklch(from var(--pulse-color, var(--bg)) l c h / 0);
+  }
+}
+
+@layer components {
+  .animate-pulsating-button {
+    animation-name: pulsating-button;
+    animation-duration: var(--duration);
+    animation-timing-function: ease-out;
+    animation-iteration-count: infinite;
+  }
+
+  .animate-pulsating-button-ripple {
+    animation-name: pulsating-button-ripple;
+    animation-duration: var(--duration);
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    animation-iteration-count: infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-pulsating-button,
+    .animate-pulsating-button-ripple {
+      animation-name: none;
+    }
+
+    [data-preview-item] .animate-pulsating-button {
+      animation-name: pulsating-button;
+    }
+
+    [data-preview-item] .animate-pulsating-button-ripple {
+      animation-name: pulsating-button-ripple;
+    }
+  }
+}

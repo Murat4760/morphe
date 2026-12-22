@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-005",
+  "n": 449,
+  "name": "Promo timeline scrubber",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "promo-timeline.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "non-linear editor timeline",
+      "SMPTE timecode",
+      "WAI-ARIA slider pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Reviewing a short restaurant promo cut with local frames, chapter marks and an accessible timecode playhead.",
+  "changes": []
+}

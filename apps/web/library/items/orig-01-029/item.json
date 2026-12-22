@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-029",
+  "n": 473,
+  "name": "Autosave and restore",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "autosave-restore.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "autosave indicator",
+      "localStorage draft"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking or enquiry form that should keep a local draft without sending anything.",
+  "changes": []
+}

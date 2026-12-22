@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-003",
+  "n": 447,
+  "name": "Score breakdown bars",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "score distribution histogram",
+      "HTML meter element",
+      "tabular figures"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing the spread behind an average review score without implying every review is positive.",
+  "changes": []
+}

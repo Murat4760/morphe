@@ -1,0 +1,29 @@
+{
+  "id": "UI-03-037",
+  "n": 421,
+  "name": "Plucked special heading",
+  "kit": "UI-03",
+  "category": "text",
+  "slots": [
+    "hero",
+    "text"
+  ],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/plucked-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "One short daily-special or tasting-menu heading that guests can sweep or drag like a string.",
+  "changes": [
+    "Use touch-pan-y instead of touch-none so vertical touch scrolling remains available around the heading.",
+    "Make the reduced-motion check preview-aware so standalone reduced frames stay still while explicit preview Play animates."
+  ]
+}

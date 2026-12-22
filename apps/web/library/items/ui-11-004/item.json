@@ -1,0 +1,23 @@
+{
+  "id": "UI-11-004",
+  "n": 19,
+  "name": "Word rotate",
+  "kit": "UI-11",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/word-rotate.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short phrase in a hero that cycles through a few offers, such as dishes or opening times.",
+  "changes": []
+}

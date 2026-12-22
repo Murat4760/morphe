@@ -1,0 +1,24 @@
+{
+  "id": "UI-14-004",
+  "n": 177,
+  "name": "Event timeline",
+  "kit": "UI-14",
+  "category": "info",
+  "slots": ["booking", "wrapper"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/list/animatedtimeline.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing the running order for a private dinner, tasting or venue celebration.",
+  "changes": [
+    "Rendered the timeline as an ordered list, hid the decorative rail and dots from assistive technology, and used time elements for default dates.",
+    "Replaced undefined hsl variable fallbacks with this app's Tailwind theme variables."
+  ]
+}

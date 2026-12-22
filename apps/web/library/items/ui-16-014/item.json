@@ -1,0 +1,44 @@
+{
+  "id": "UI-16-014",
+  "n": 428,
+  "name": "Textured ink type",
+  "kit": "UI-16",
+  "category": "text",
+  "slots": [
+    "text",
+    "hero"
+  ],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/diffuse.ts",
+    "lib/dither/fill.tsx",
+    "lib/dither/glsl.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/pattern.tsx",
+    "lib/dither/shader.tsx",
+    "lib/dither/style.ts",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/dither-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short daily-menu or evening heading where the ink itself can carry a quiet print texture.",
+  "changes": [
+    "Point dither-core imports at local relative files so the copied item is self-contained.",
+    "Package the registry dither tokens as dither-tokens.css, import it from the component, and map the tokens to site ink and paper inside library specimens and frames.",
+    "Replace upstream toSorted calls with spread-plus-sort in lib/dither/shader.tsx for the ES2022 Vite target.",
+    "Make useFrameLoop treat explicit preview Play as consent to motion while keeping standalone reduced-motion use static."
+  ]
+}

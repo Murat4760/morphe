@@ -1,0 +1,28 @@
+{
+  "id": "DATA-01-001",
+  "n": 185,
+  "name": "Allergen badges and legend",
+  "kit": "DATA-01",
+  "category": "menu",
+  "slots": ["menu", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["LICENSE-erudus.md", "LICENSE-menuella.md", "NOTICE.md", "assets.ts", "artwork.tsx", "component.tsx", "data.ts"],
+  "source": {
+    "repo": "https://github.com/menuella/food-safety",
+    "commit": "8ddc98b1ab59f383cd000b0bcf09fe873a6f314c",
+    "path": "data/allergens.json"
+  },
+  "licence": "MIT",
+  "goodFor": "Menu dishes that need exact written allergen names, a compact legend and a fixed ask-the-team line without implying that any other dish is safe.",
+  "changes": [
+    "Embedded Menuella data/allergens.json and the en, tr and ru bundles unchanged in data.ts; only TypeScript export syntax was added around the JSON.",
+    "Embedded the exact Erudus circle artwork geometry for the 14 allergen groups in artwork.tsx, changing only the non-rendering SVG wrapper and using currentColor as directed by the approved two-source shortlist; full secondary provenance and both exact licence texts are packaged because item.json has one source field.",
+    "Mapped Menuella's icon names to Erudus file keys where they differ: cereals to cereal, soy to soya, tree-nuts to nuts, sulphites to so2 and lupins to lupin.",
+    "Built the React badge, grouping and legend API around the data: written names are primary, artwork is aria-hidden and optional, member keys collapse as text under their group, and only present allergens appear.",
+    "Empty input renders nothing rather than making a free-from claim; the default safety line asks guests to tell the team before ordering.",
+    "Wrapped the upstream static data in responsive em-based chip and legend styles; there is no animation or reduced-motion variant."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "UI-11-010",
+  "n": 55,
+  "name": "Pixel image",
+  "kit": "UI-11",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/pixel-image.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Reveal a new dish one tile at a time beside its name and price.",
+  "changes": [
+    "Fit the grid and each tile image to the parent with proportional corners instead of viewport-based square sizes.",
+    "Expose a single optional alt label and silence the duplicate tile images.",
+    "Apply random delays only after mount to avoid hydration mismatches, transition only opacity on tiles and show the full color image immediately with reduced motion."
+  ]
+}

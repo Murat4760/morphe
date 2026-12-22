@@ -1,0 +1,29 @@
+{
+  "id": "UI-07-014",
+  "n": 258,
+  "name": "Ruler picker",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "framer-motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/fractional-picker/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing a small number of guests, portions or grams with a tactile ruler control.",
+  "changes": [
+    "Replace the upstream any props type with a typed FractionalPickerProps interface.",
+    "Measure the container with ResizeObserver instead of a window resize listener, and fix the upstream value offset so a nonzero minimum is centred and read correctly.",
+    "Add slider semantics, a visible-label hook, keyboard arrows, Page Up and Page Down, Home and End, and a visible focus outline as an accessibility fix.",
+    "Add optional height, label and labelledBy props while keeping the upstream defaults.",
+    "Use an instant snap in the standalone reduced-motion state while keeping explicit library preview Play animated."
+  ]
+}

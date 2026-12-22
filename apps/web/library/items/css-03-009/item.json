@@ -1,0 +1,36 @@
+{
+  "id": "CSS-03-009",
+  "n": 254,
+  "name": "Double door reveal",
+  "kit": "CSS-03",
+  "category": "info",
+  "slots": [
+    "hero",
+    "gallery"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "door-reveal.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/panel-door-reveal/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Revealing a dining room photograph, opening times or a short venue note behind tactile double doors.",
+  "changes": [
+    "Ported the upstream panel-door-reveal HTML, CSS and spring-drag door controller to React while keeping its doorway markup, custom properties, 3D faces, light calculations, click toggle, drag physics, lagging second door and doorsopen/doorsclose events.",
+    "Scoped the copied class selectors under .door-reveal so the global .door and .doors names cannot leak into a host page.",
+    "Kept the upstream no-script open-door rules in the copied CSS, then added a React enhanced override because a server-rendered React tree is already the scripted state.",
+    "Kept the opening exactly 176px wide and made its height adjustable, with a 132px default and a 92px compact demo.",
+    "Copied the carved panel and brass knob decoration from the pattern demo stylesheet because style.css alone leaves those markup parts unstyled.",
+    "Added optional controlled state, labels, reduced-motion override and onSettled callback; reduced motion jumps straight to the open or shut room state without swinging.",
+    "The demo frames local sample photo 06 behind the doors and adds an explicit visible Preview room control.",
+    "The compact demo uses a 96 degree open angle and places the explicit control above the doorway, leaving horizontal room for the doors to swing without clipping at card size."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "UI-11-030",
+  "n": 256,
+  "name": "Meteor streaks",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "meteors.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/meteors.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Thin motion in a dark late-dining or event hero without hiding the message.",
+  "changes": [
+    "Import ./meteors.css from component.tsx so the copied component carries the upstream meteor keyframes.",
+    "Use animation longhands in meteors.css so utilities can control pause and direction.",
+    "Measure the component container instead of window.innerWidth when placing meteors.",
+    "Wrap the decorative meteors in an aria-hidden absolutely positioned host so their container size can be measured.",
+    "Replace unconditional reduced-motion hiding with a preview-aware still state so explicit Play in a library preview can animate."
+  ]
+}

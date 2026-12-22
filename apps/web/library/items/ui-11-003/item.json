@@ -1,0 +1,27 @@
+{
+  "id": "UI-11-003",
+  "n": 18,
+  "name": "Line shadow text",
+  "kit": "UI-11",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx", "line-shadow-text.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/line-shadow-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A single bold word in a headline, with a slow diagonal line shadow moving behind it.",
+  "changes": [
+    "Replace the animate-line-shadow utility, which needs the kit's theme variables, with a class and CSS animation in line-shadow-text.css.",
+    "Import line-shadow-text.css from component.tsx so the animation ships with the component.",
+    "Stop the line shadow animation when reduced motion is requested."
+  ]
+}

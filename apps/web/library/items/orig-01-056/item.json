@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-056",
+  "n": 500,
+  "name": "Grade before/after hold",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "grade-before-after-hold.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "colour grade A/B compare",
+      "press and hold to peek"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Reviewing one colour-graded restaurant promo frame against the ungraded original.",
+  "changes": []
+}

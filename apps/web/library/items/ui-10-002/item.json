@@ -1,0 +1,29 @@
+{
+  "id": "UI-10-002",
+  "n": 37,
+  "name": "Hero liquid metal",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": ["hero", "background"],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {
+    "@paper-design/shaders-react": "^0.0.84",
+    "@radix-ui/react-slot": "^1.5.3"
+  },
+  "files": ["badge.tsx", "button.tsx", "component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/hero-liquid-metal.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A split hero section with a rippling liquid metal shader beside the main restaurant headline.",
+  "changes": [
+    "Bundle local badge.tsx and button.tsx primitives instead of importing from @/components/ui/*.",
+    "Inline the upstream cult-icon.svg mask as a data URI so the default shader works without a missing site asset.",
+    "Pause shader motion when prefers-reduced-motion is active.",
+    "Throw during render when WebGL 2 or shader program initialization fails instead of leaving a blank visual."
+  ]
+}

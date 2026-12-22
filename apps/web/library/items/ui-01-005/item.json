@@ -1,0 +1,25 @@
+{
+  "id": "UI-01-005",
+  "n": 52,
+  "name": "Image comparison",
+  "kit": "UI-01",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/image-comparison.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Two photos side by side behind a slider, such as the lunch and dinner versions of a dish or room.",
+  "changes": [
+    "Add an optional demoPosition prop so showcase input can be supplied locally without synthetic mouse events."
+  ]
+}

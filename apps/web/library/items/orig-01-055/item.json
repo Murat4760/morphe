@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-055",
+  "n": 499,
+  "name": "Language suggestion bar",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["nav"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "language-suggestion-bar.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "navigator.languages",
+      "dismissible banner"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant site with more than one language that wants to offer the right language without guessing from location.",
+  "changes": []
+}

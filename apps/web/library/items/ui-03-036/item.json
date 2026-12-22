@@ -1,0 +1,30 @@
+{
+  "id": "UI-03-036",
+  "n": 411,
+  "name": "Liquid portion slider",
+  "kit": "UI-03",
+  "category": "booking",
+  "slots": [
+    "booking",
+    "menu",
+    "button"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/liquid-slider.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A tactile carafe, portion or spice-level choice in a compact booking or ordering panel.",
+  "changes": [
+    "Keep liquid motion running in explicit library previews when reduced motion is requested, while standalone reduced-motion use fills the glass without waves, bubbles or inertia.",
+    "Raise the fixed-size control typography and tick labels so they remain legible when the compact card is scaled to 280px."
+  ]
+}

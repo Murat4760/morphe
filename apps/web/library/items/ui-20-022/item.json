@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-022",
+  "n": 308,
+  "name": "Centred guest quotation",
+  "kit": "UI-20",
+  "category": "proof",
+  "slots": ["reviews", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/testimonials/1.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing one short guest quote with a dish or dining-room thumbnail on a restaurant page.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with quote, attribution and image props.",
+    "Replaced the remote Unsplash portrait with a required local image source and explicit width and height.",
+    "The upstream document shell, scripts and dark class were not carried over.",
+    "Changed the viewport text breakpoint to an exact 640px container query, with the figure as its own container."
+  ]
+}

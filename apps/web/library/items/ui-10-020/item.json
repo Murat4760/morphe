@@ -1,0 +1,28 @@
+{
+  "id": "UI-10-020",
+  "n": 378,
+  "name": "Photo scrim wrapper",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": ["background", "hero", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/bg-media.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant hero or section wrapper where a real room or dish photograph needs a readable light or dark scrim.",
+  "changes": [
+    "Raise the scrim pseudo-element above the absolutely positioned media so the selected overlay is visible.",
+    "Add optional intrinsic width and height props with 1200 by 900 defaults and emit them on the image."
+  ]
+}

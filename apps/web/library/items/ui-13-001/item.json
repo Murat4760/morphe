@@ -1,0 +1,34 @@
+{
+  "id": "UI-13-001",
+  "n": 121,
+  "name": "Calendar",
+  "kit": "UI-13",
+  "category": "booking",
+  "slots": [
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "react-day-picker": "^9.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "button.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/calendar.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing a reservation date before a guest picks a time.",
+  "changes": [
+    "Use the local copy of the upstream button helper instead of the kit alias import.",
+    "Replaced transition-all in the button helper with explicit transition properties."
+  ]
+}

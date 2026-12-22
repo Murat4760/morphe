@@ -1,0 +1,26 @@
+{
+  "id": "UI-14-005",
+  "n": 199,
+  "name": "Turn instruction widget",
+  "kit": "UI-14",
+  "category": "info",
+  "slots": ["location"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/widget/direction-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing the next turn or two for guests walking to the restaurant.",
+  "changes": [
+    "Added an optional paused prop so reduced-motion demos can hold the current direction instead of cycling automatically.",
+    "Gated the current-direction pulse on the paused prop so reduced motion is fully still."
+  ]
+}

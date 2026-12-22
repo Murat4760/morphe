@@ -1,0 +1,26 @@
+{
+  "id": "UI-21-010",
+  "n": 323,
+  "name": "Booking split action",
+  "kit": "UI-21",
+  "category": "nav",
+  "slots": ["button", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "split-button.css"],
+  "source": {
+    "repo": "https://github.com/tammo1007/freedesignmd-library",
+    "commit": "ac4258d5449a3c280aed4b1ac737684ce7646ede",
+    "path": "library/buttons/SplitButton.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A booking call to action with a small set of related time or party-size choices.",
+  "changes": [
+    "Added the \"use client\" directive required for the hook-based React copy.",
+    "Moved the component stylesheet from an inline style tag into a co-located CSS file imported by the component.",
+    "Changed menu animations to animation longhands so pause, direction and reduced-motion utilities can override them.",
+    "Cancel the menu focus animation frame and type-ahead timer on unmount."
+  ]
+}

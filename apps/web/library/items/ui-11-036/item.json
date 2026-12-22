@@ -1,0 +1,24 @@
+{
+  "id": "UI-11-036",
+  "n": 361,
+  "name": "Phone frame",
+  "kit": "UI-11",
+  "category": "gallery",
+  "slots": ["wrapper", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/iphone.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a mobile menu or restaurant photo inside a precise phone frame.",
+  "changes": [
+    "Add an alt prop for the image and keep the empty decorative default.",
+    "Add explicit width and height attributes to the screen image."
+  ]
+}

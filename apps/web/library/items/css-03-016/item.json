@@ -1,0 +1,33 @@
+{
+  "id": "CSS-03-016",
+  "n": 311,
+  "name": "Cup fill gauge",
+  "kit": "CSS-03",
+  "category": "status",
+  "slots": [
+    "wrapper",
+    "menu"
+  ],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "cup-fill.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/wave-liquid-fill/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing one live kitchen or drinks prep level as an accessible jar gauge with an exact numeric reading beside it.",
+  "changes": [
+    "Port the upstream wave-liquid-fill markup, stylesheet and JavaScript into a typed React component with props for value, full line, decimals, external label and accessible name.",
+    "Keep the jar SVG, three travelling surface waves, deep-water dispersion, first sloshing mode, level-counting text and in-view start from the upstream implementation.",
+    "Copy the jar drawing rules from the upstream demo sheet, scope them under the component class and map their paper, ink and metal colours to library specimen tokens.",
+    "Replace the reduced-motion animation shorthand with longhands and let an explicitly playing library preview animate even when the operating system requests reduced motion.",
+    "Generate a React-safe unique clipPath id, add effect cleanup for the animation frame, observers, Web Animations and generated liquid paths, and expose updates through the same data-value mutation contract."
+  ]
+}

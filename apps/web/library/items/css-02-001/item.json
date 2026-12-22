@@ -1,0 +1,32 @@
+{
+  "id": "CSS-02-001",
+  "n": 415,
+  "name": "Hover dish row actions",
+  "kit": "CSS-02",
+  "category": "menu",
+  "slots": [
+    "menu",
+    "gallery",
+    "button"
+  ],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "show-on-parent.css"
+  ],
+  "source": {
+    "repo": "https://github.com/alloyhtml/css",
+    "commit": "af9b0711018b6a86a1aea8a2bb405525d5cc0b81",
+    "path": "scss/core/_show-on-parent.scss"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact menu or dish list where add and note actions stay out of the way until hover, keyboard focus or touch focus.",
+  "changes": [
+    "Port only the two upstream show-on-parent reveal rules verbatim into show-on-parent.css; the unrelated fullscreen-search rules in the same SCSS module are intentionally excluded.",
+    "Build semantic React dish rows around the CSS-only upstream primitive because the module supplies no markup.",
+    "Make each row focusable so keyboard and touch users can reveal the direct-child actions; action buttons are real type=button controls."
+  ]
+}

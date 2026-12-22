@@ -1,0 +1,21 @@
+{
+  "id": "UI-13-006",
+  "n": 141,
+  "name": "Skeleton",
+  "kit": "UI-13",
+  "category": "status",
+  "slots": ["menu", "gallery", "reviews", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/skeleton.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small loading placeholder that keeps a menu or review layout stable while content arrives.",
+  "changes": []
+}

@@ -1,0 +1,167 @@
+@keyframes clt-smudge-in {
+  0% {
+    opacity: 0;
+    transform: translate(-9%, -50%) scaleX(0.42) rotate(-2deg);
+  }
+  32% {
+    opacity: 0.28;
+  }
+  100% {
+    opacity: 0.24;
+    transform: translate(3%, -50%) scaleX(1) rotate(-1deg);
+  }
+}
+
+.clt,
+.clt * {
+  box-sizing: border-box;
+}
+
+.clt {
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  padding: 2% 2% 20%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.clt__defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.clt__board {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4cqw 5cqw 7cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.8cqw;
+  background-color: var(--color-ink, #14181a);
+  background-image:
+    radial-gradient(circle at 17% 22%, rgba(238, 240, 236, 0.08) 0 0.18cqw, transparent 0.22cqw),
+    radial-gradient(circle at 78% 67%, rgba(238, 240, 236, 0.07) 0 0.16cqw, transparent 0.2cqw),
+    repeating-linear-gradient(7deg, transparent 0 1.7cqw, rgba(238, 240, 236, 0.018) 1.7cqw 1.86cqw),
+    linear-gradient(120deg, rgba(238, 240, 236, 0.07), transparent 42%, rgba(0, 0, 0, 0.13));
+  box-shadow:
+    inset 0 0 0 0.55cqw rgba(238, 240, 236, 0.08),
+    inset 0 0 4cqw rgba(0, 0, 0, 0.3);
+  color: var(--color-paper, #eef0ec);
+}
+
+.clt__board::before {
+  position: absolute;
+  inset: 1.3cqw;
+  border: 0.22cqw solid rgba(238, 240, 236, 0.28);
+  border-radius: 1.1cqw;
+  content: "";
+  pointer-events: none;
+}
+
+.clt__headline {
+  position: relative;
+  z-index: 1;
+}
+
+.clt__eyebrow {
+  margin: 0 0 1.1cqw;
+  color: var(--color-plate, #f2c200);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.2cqw;
+  font-weight: 750;
+  letter-spacing: 0.12em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.clt__titleWrap {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0.4cqw 1.4cqw 0.8cqw 0;
+}
+
+.clt__smudge {
+  position: absolute;
+  top: 50%;
+  right: -20%;
+  left: -10%;
+  height: 72%;
+  border-radius: 999px;
+  background: radial-gradient(ellipse at center, rgba(238, 240, 236, 0.36), rgba(238, 240, 236, 0.12) 48%, transparent 74%);
+  filter: blur(0.5cqw);
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-9%, -50%) scaleX(0.42) rotate(-2deg);
+  animation-name: clt-smudge-in;
+  animation-duration: 1680ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-delay: 260ms;
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.clt__title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: 100%;
+  color: var(--color-paper, #eef0ec);
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 8.3cqw;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.96;
+  overflow-wrap: break-word;
+  text-shadow:
+    0.08em 0.03em 0 rgba(238, 240, 236, 0.12),
+    -0.025em -0.02em 0 rgba(238, 240, 236, 0.16),
+    0 0 0.08em rgba(238, 240, 236, 0.26);
+  text-wrap: balance;
+  user-select: text;
+}
+
+.clt__note {
+  position: relative;
+  z-index: 1;
+  margin: 2.4cqw 0 0;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.55cqw;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.clt__detail {
+  position: relative;
+  z-index: 1;
+  margin: 0.8cqw 0 0;
+  color: rgba(238, 240, 236, 0.74);
+  font-size: 3.25cqw;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .clt__smudge {
+    animation-name: none;
+    opacity: 0;
+    transform: translate(3%, -50%) scaleX(1) rotate(-1deg);
+  }
+
+  [data-preview-item] .clt__smudge {
+    animation-name: clt-smudge-in;
+  }
+}

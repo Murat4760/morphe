@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-001",
+  "n": 175,
+  "name": "Staff directory",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["footer", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/team-sections/1.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Introducing the chef, baker and floor team before guests book or visit.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with title, description and members props.",
+    "Removed the LinkedIn links and social icons.",
+    "Required local image sources with explicit width and height instead of remote portraits.",
+    "Changed the four-column breakpoint from the viewport to a container query."
+  ]
+}

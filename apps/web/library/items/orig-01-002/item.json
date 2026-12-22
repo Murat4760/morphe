@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-002",
+  "n": 446,
+  "name": "Special days strip",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "date strip",
+      "special opening hours",
+      "roving tabindex"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing two weeks of opening exceptions beside a booking or location section.",
+  "changes": []
+}

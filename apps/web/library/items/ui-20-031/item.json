@@ -1,0 +1,25 @@
+{
+  "id": "UI-20-031",
+  "n": 360,
+  "name": "Grouped pickup selector",
+  "kit": "UI-20",
+  "category": "booking",
+  "slots": ["booking", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/selects/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting a guest choose one pickup point from grouped neighbourhood locations.",
+  "changes": [
+    "Ported the upstream HTML select markup to a React component with label, group, option and standard select props.",
+    "Kept the upstream label, select, option and optgroup structure and class names, while adding border, background, padding, text colour and a 44px minimum target height.",
+    "Replaced the upstream music examples with restaurant pickup content in the demo."
+  ]
+}

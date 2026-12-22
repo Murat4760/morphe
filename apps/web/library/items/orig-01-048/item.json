@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-048",
+  "n": 492,
+  "name": "Story-style quotes",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "story-quotes.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "segmented story progress",
+      "WCAG 2.2.2 pause, stop, hide"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact row of guest quotes that behaves like stories but gives guests clear pause control.",
+  "changes": []
+}

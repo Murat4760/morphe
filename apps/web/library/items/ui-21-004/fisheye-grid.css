@@ -1,0 +1,7 @@
+.fd-fg,.fd-fg *,.fd-fg *::before,.fd-fg *::after{box-sizing:border-box}
+.fd-fg{--fd-fg-radius:16px;--fd-fg-bg:#0D0D10;position:relative;display:block;margin:0;padding:0;overflow:hidden;background:var(--fd-fg-bg);
+  cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;outline:0}
+.fd-fg[data-dragging]{cursor:grabbing}
+.fd-fg:focus-visible{box-shadow:inset 0 0 0 2px rgba(10,132,255,.8)}
+.fd-fg-tile{position:absolute;left:0;top:0;width:var(--fd-fg-size);height:var(--fd-fg-size);margin:0;padding:0;border-radius:var(--fd-fg-radius);overflow:hidden;
+  will-change:transform;transform-origin:50% 50%;contain:layout paint;box-shadow:0 10px 30px -14px rgba(0,0,0,.6)}

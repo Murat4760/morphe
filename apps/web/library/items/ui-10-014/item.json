@@ -1,0 +1,27 @@
+{
+  "id": "UI-10-014",
+  "n": 262,
+  "name": "Draft completion track",
+  "kit": "UI-10",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "@base-ui/react": "^1.9.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/halo-progress.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing how much of a booking request or enquiry draft is complete before it is sent.",
+  "changes": [
+    "Mapped the unnamespaced muted CSS variable to var(--color-muted) so the track paints inside Morphe.",
+    "Added an optional reducedMotion prop so a demo can honour an explicitly started preview while keeping a static standalone reduced-motion state."
+  ]
+}

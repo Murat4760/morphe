@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-068",
+  "n": 512,
+  "name": "Craft time ribbon",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["text", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "craft-time-ribbon.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "proportional duration bar",
+      "logarithmic scale"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing why a restaurant process takes days without letting a few minutes disappear from the timeline.",
+  "changes": []
+}

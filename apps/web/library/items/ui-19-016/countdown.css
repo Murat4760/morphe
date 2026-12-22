@@ -1,0 +1,9 @@
+.seasonal-countdown-strip {
+  --color-muted: var(--color-m-raised);
+  --color-foreground: var(--color-m-ink);
+  --color-muted-foreground: var(--color-m-ink-2);
+  --color-primary: var(--color-m-ink);
+  --color-primary-foreground: var(--color-m-ground);
+  --color-accent: var(--color-m-rule);
+  --color-accent-foreground: var(--color-m-ink);
+}

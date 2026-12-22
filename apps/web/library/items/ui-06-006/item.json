@@ -1,0 +1,27 @@
+{
+  "id": "UI-06-006",
+  "n": 330,
+  "name": "Line hover links",
+  "kit": "UI-06",
+  "category": "nav",
+  "slots": ["nav", "footer"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+    "commit": "bef59e3bc95ee6f4bc17376152e7ff9a567e567b",
+    "path": "src/components/ui/line-hover-link.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Restaurant navigation links that need a compact underline response on hover and keyboard focus.",
+  "changes": [
+    "Hide decorative arc and scribble SVGs from assistive technology.",
+    "Converted keyframe animation shorthand rules to longhands so library pause and direction utilities are not reset.",
+    "Keep reduced-motion stillness outside the library preview while restoring short transition longhands inside the explicit preview frame, where the application's global reduced-motion transition reset would otherwise win."
+  ]
+}

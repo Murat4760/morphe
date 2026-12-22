@@ -1,0 +1,28 @@
+{
+  "id": "UI-03-012",
+  "n": 138,
+  "name": "Promise toast",
+  "kit": "UI-03",
+  "category": "status",
+  "slots": ["booking", "button", "wrapper"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/promise-toast.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A booking action that needs visible progress, success, retry or undo without leaving the page.",
+  "changes": [
+    "Copy the reusable promise toaster exports without the upstream demo task buttons and non-restaurant sample tasks.",
+    "Use a preview-aware reduced-motion check so explicit preview playback animates while standalone reduced-motion frames stay still.",
+    "Replaced hard-coded locale count formatting with Intl.NumberFormat."
+  ]
+}

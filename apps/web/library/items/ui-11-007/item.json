@@ -1,0 +1,25 @@
+{
+  "id": "UI-11-007",
+  "n": 34,
+  "name": "Retro grid",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/retro-grid.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A hero for a diner or bar where a floor grid rushes from the horizon toward the viewer under the name.",
+  "changes": [
+    "Size the grid extent and scroll speed from the card dimensions instead of the window.",
+    "Throw a preview error when WebGL setup fails instead of silently keeping only the CSS fallback.",
+    "Release the detached WebGL context with WEBGL_lose_context when unmounting."
+  ]
+}

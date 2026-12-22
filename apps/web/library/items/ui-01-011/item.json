@@ -1,0 +1,23 @@
+{
+  "id": "UI-01-011",
+  "n": 73,
+  "name": "Tilt",
+  "kit": "UI-01",
+  "category": "menu",
+  "slots": ["menu", "gallery", "wrapper"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/tilt.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Give a bakery special a little depth as the pointer moves over its photo.",
+  "changes": []
+}

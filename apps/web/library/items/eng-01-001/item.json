@@ -1,0 +1,30 @@
+{
+  "id": "ENG-01-001",
+  "n": 416,
+  "name": "Wavy menu link",
+  "kit": "ENG-01",
+  "category": "text",
+  "slots": ["nav", "text", "menu", "footer"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "animejs": "^4.5.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/juliangarnier/anime",
+    "commit": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+    "path": "examples/text/hover-effects/index.js"
+  },
+  "licence": "MIT",
+  "goodFor": "A short menu or navigation link that should reward pointing without taking over the page.",
+  "changes": [
+    "Ported only the wavy-text scope from the multi-effect vanilla example into a React link component.",
+    "Split the link element itself rather than the example's nested h2 so the effect can act as a menu link.",
+    "Added focus and blur parity with pointerenter and pointerleave.",
+    "Added React cleanup through createScope.revert and removed the DOM listeners on unmount.",
+    "Guarded anime.js's optional scope callback argument so the TypeScript port type-checks.",
+    "Reduced motion leaves the letters still and uses the underline rather than starting the wave in standalone frames; the preview explicit Play exemption still demonstrates the wave."
+  ]
+}

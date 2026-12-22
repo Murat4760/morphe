@@ -1,0 +1,43 @@
+@property --tw-enter-opacity{syntax:"*";inherits:false;initial-value:1}
+@property --tw-enter-scale{syntax:"*";inherits:false;initial-value:1}
+@property --tw-enter-translate-x{syntax:"*";inherits:false;initial-value:0}
+@property --tw-enter-translate-y{syntax:"*";inherits:false;initial-value:0}
+@property --tw-exit-opacity{syntax:"*";inherits:false;initial-value:1}
+@property --tw-exit-scale{syntax:"*";inherits:false;initial-value:1}
+@property --tw-exit-translate-x{syntax:"*";inherits:false;initial-value:0}
+@property --tw-exit-translate-y{syntax:"*";inherits:false;initial-value:0}
+
+@keyframes dropdown-enter {
+  from {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), 1);
+  }
+}
+
+@keyframes dropdown-exit {
+  to {
+    opacity: var(--tw-exit-opacity, 1);
+    transform: translate3d(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0), 0) scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), 1);
+  }
+}
+
+[data-slot="dropdown-menu-content"][data-state="open"],
+[data-slot="dropdown-menu-sub-content"][data-state="open"] {
+  animation-name: dropdown-enter;
+  animation-duration: 160ms;
+  animation-timing-function: ease-out;
+}
+
+[data-slot="dropdown-menu-content"][data-state="closed"],
+[data-slot="dropdown-menu-sub-content"][data-state="closed"] {
+  animation-name: dropdown-exit;
+  animation-duration: 120ms;
+  animation-timing-function: ease-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-slot="dropdown-menu-content"]:not([data-preview-item] *),
+  [data-slot="dropdown-menu-sub-content"]:not([data-preview-item] *) {
+    animation-name: none;
+  }
+}

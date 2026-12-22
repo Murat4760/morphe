@@ -1,0 +1,21 @@
+/* Glass caption. The solid fallback comes first, frosted glass only where the browser supports it. */
+.glass-caption {
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --dur-slow: 900ms;
+  background: rgba(20, 30, 70, .82);
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, .42);
+  border-radius: 18px;
+  animation-name: gc-in;
+  animation-duration: var(--dur-slow);
+  animation-timing-function: var(--ease-out);
+  animation-delay: .3s;
+  animation-fill-mode: backwards;
+}
+@supports (backdrop-filter: blur(1px)) {
+  .glass-caption { background: rgba(255, 255, 255, .14); backdrop-filter: blur(22px) saturate(1.5); }
+}
+@keyframes gc-in { from { opacity: 0; transform: translateY(20px); } }
+@media (prefers-reduced-motion: reduce) {
+  .glass-caption:not([data-preview-item] *), .gc-bg i:not([data-preview-item] *) { animation-name: none !important; transition: none !important; }
+}

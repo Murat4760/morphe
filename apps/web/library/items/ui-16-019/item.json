@@ -1,0 +1,39 @@
+{
+  "id": "UI-16-019",
+  "n": 444,
+  "name": "Monogram avatar row",
+  "kit": "UI-16",
+  "category": "proof",
+  "slots": [
+    "reviews",
+    "wrapper"
+  ],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/pattern.tsx",
+    "lib/dither/style.ts",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/avatar.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact row of generated reviewer marks beside short restaurant quotes or proof points.",
+  "changes": [
+    "Point dither-core imports at local relative files and trim the dither barrel to the avatar API this component uses.",
+    "Package the registry dither tokens as dither-tokens.css, with site-token fallbacks and scoped light-preview overrides, and import it from the component.",
+    "Replace the upstream toReversed call with slice-plus-reverse for the ES2022 Vite target.",
+    "Add Morphe colour-variable fallbacks for the shadcn background and card variables used by the upstream theme hooks.",
+    "Resolve avatar overlap through a CSS variable so container-scaled avatar sizes keep the same overlap."
+  ]
+}

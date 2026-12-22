@@ -1,0 +1,31 @@
+{
+  "id": "UI-20-024",
+  "n": 321,
+  "name": "Vertical story split",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": [
+    "hero",
+    "gallery"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/sections/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A short restaurant story above one wide kitchen or dining-room photograph.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with title, description and image props.",
+    "Required local image sources with explicit width and height instead of the remote stock photo.",
+    "Changed the upstream viewport breakpoints to same-width container queries so embedded sections do not depend on the page viewport.",
+    "Added a container wrapper to the section."
+  ]
+}

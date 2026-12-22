@@ -1,0 +1,25 @@
+{
+  "id": "UI-11-032",
+  "n": 291,
+  "name": "Colour sweep reveal",
+  "kit": "UI-11",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/dia-text-reveal.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short headline or rotating dish line that reveals through a band of colour once it scrolls into view.",
+  "changes": [
+    "Made the reduced-motion gate preview-aware: standalone reduced-motion frames settle at the revealed still, while the library preview's explicit Play can run the sweep."
+  ]
+}

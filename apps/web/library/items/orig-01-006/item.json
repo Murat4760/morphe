@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-006",
+  "n": 450,
+  "name": "Dot leader price line",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["menu", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dot-leader-price-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "tab leaders in menu typesetting",
+      "Intl.NumberFormat currency",
+      "tabular figures"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Menu rows where a dish name and locale-formatted price need a classic dotted leader across the full width.",
+  "changes": []
+}

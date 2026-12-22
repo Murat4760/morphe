@@ -1,0 +1,28 @@
+{
+  "id": "UI-19-011",
+  "n": 335,
+  "name": "Clear updates bell",
+  "kit": "UI-19",
+  "category": "status",
+  "slots": ["button", "nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["component.tsx", "button.tsx", "badge.tsx"],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-129.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting staff clear a small stack of restaurant service or booking updates.",
+  "changes": [
+    "Adjusted the Badge and Button imports to local copies and changed their shared cn import to @/lib/utils.",
+    "Included the unread count in the button accessible name so the badge is announced."
+  ]
+}

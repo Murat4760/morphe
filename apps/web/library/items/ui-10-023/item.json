@@ -1,0 +1,28 @@
+{
+  "id": "UI-10-023",
+  "n": 437,
+  "name": "Kitchen timer pill",
+  "kit": "UI-10",
+  "category": "booking",
+  "slots": ["booking", "text"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/timer.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact prep or steeping timer near kitchen staff instructions, never as proof of a held table.",
+  "changes": [
+    "List the root transition properties explicitly instead of using transition-all.",
+    "Use the Tailwind v4 --color-muted token in the inset shadows because the upstream hsl(var(--muted)) variable is not defined here.",
+    "Fix useTimer so stop and start behave as pause and resume when resetOnLoadingChange is false, and reset restarts a running timer."
+  ]
+}

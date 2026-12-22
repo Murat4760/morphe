@@ -1,0 +1,24 @@
+{
+  "id": "UI-03-007",
+  "n": 117,
+  "name": "Location picker",
+  "kit": "UI-03",
+  "category": "proof",
+  "slots": ["location", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/location-picker.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A pickup or delivery address picker on a drawn street map for the location section.",
+  "changes": []
+}

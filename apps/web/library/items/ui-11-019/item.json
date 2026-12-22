@@ -1,0 +1,28 @@
+{
+  "id": "UI-11-019",
+  "n": 102,
+  "name": "Number ticker",
+  "kit": "UI-11",
+  "category": "proof",
+  "slots": [
+    "reviews",
+    "text"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/number-ticker.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant's yearly plates, rating or return rate counting up once on load.",
+  "changes": []
+}

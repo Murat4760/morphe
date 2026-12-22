@@ -1,0 +1,31 @@
+{
+  "id": "UI-11-025",
+  "n": 108,
+  "name": "Confetti",
+  "kit": "UI-11",
+  "category": "proof",
+  "slots": [
+    "button",
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "canvas-confetti": "^1.9.4",
+    "@types/canvas-confetti": "^1.9.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/confetti.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A celebration burst for a confirmed booking or finished order.",
+  "changes": [
+    "Remove the import of the kit's Button and render ConfettiButton as a native button with the same props."
+  ]
+}

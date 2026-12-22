@@ -1,0 +1,36 @@
+{
+  "id": "UI-03-015",
+  "n": 155,
+  "name": "Page flip menu",
+  "kit": "UI-03",
+  "category": "menu",
+  "slots": [
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "motion": "^14.14.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/page-flip.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short restaurant menu where courses, prices and service notes benefit from a physical page-turning metaphor.",
+  "changes": [
+    "Made the book frame a container query context so the demo pages size from card width rather than browser viewport width.",
+    "Added a singleBelow prop so the demo can keep the upstream two-page book composition at card width.",
+    "Added an optional spread prop: when it changes the book turns toward it one page at a time, so a caller can open the book to a chosen spread.",
+    "Raised the previous and next page buttons to 44px hit targets as an accessibility fix.",
+    "Kept component motion running in explicit library previews when reduced motion is requested, while standalone reduced-motion use remains still.",
+    "Removed the invented venue name and venue web address from the default menu copy."
+  ]
+}

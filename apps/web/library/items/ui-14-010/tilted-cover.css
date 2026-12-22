@@ -1,0 +1,5 @@
+@layer utilities {
+  .ease-slow {
+    transition-timing-function: cubic-bezier(0.405, 0, 0.025, 1);
+  }
+}

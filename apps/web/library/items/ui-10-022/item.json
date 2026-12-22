@@ -1,0 +1,28 @@
+{
+  "id": "UI-10-022",
+  "n": 414,
+  "name": "Extruded shadow card",
+  "kit": "UI-10",
+  "category": "menu",
+  "slots": [
+    "wrapper",
+    "menu"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-slot": "^1.5.3"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/shadow-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A landscape special, tasting-menu or set-menu card that needs a hard extruded edge without animation.",
+  "changes": []
+}

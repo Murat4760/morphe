@@ -1,0 +1,26 @@
+{
+  "id": "UI-21-004",
+  "n": 232,
+  "name": "Drag-through tile wall",
+  "kit": "UI-21",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "fisheye-grid.css"],
+  "source": {
+    "repo": "https://github.com/tammo1007/freedesignmd-library",
+    "commit": "ac4258d5449a3c280aed4b1ac737684ce7646ede",
+    "path": "library/interactions/FisheyeGrid.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A playful photo-led dish gallery where guests can drag, pan and pick a tile.",
+  "changes": [
+    "Moved the component stylesheet from an inline style tag into a co-located CSS file.",
+    "Removed the upstream demo export and its demo-only stylesheet.",
+    "Removed the automatic 0.72 tile shrink below 640px so embedded walls control tile size explicitly.",
+    "Updated the header comment for the fixed tile size and consumer-supplied tile content."
+  ]
+}

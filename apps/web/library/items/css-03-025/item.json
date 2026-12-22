@@ -1,0 +1,28 @@
+{
+  "id": "CSS-03-025",
+  "n": 386,
+  "name": "Room slat transition",
+  "kit": "CSS-03",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "blinds.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/blinds/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Cycling through restaurant rooms or spaces where each new view appears through slats, either widening bands or turning solid slats.",
+  "changes": [
+    "Port the upstream HTML stack, controls and blinds.js logic to a React component: imperative classList steps become state sequenced with flushSync, the slat count is still read from the stylesheet's --blinds-n, and the stack keeps firing the blindschange event.",
+    "Redeclare the kit tokens --ease-inout, --dur-slow, --dur-base and --stagger on .blinds-stack because the kit's shared tokens.css cannot be imported.",
+    "Express the slat animations and their reduced-motion resets in animation longhands instead of the animation shorthand.",
+    "Copy the demo-page control styles (bar, buttons, upright switch) into the item stylesheet with the kit's demo variables replaced by site tokens, since the controls are part of the ported pattern but their layout CSS is not.",
+    "Rename the control row classes to .blinds-bar/.blinds-btns/.blinds-switch and the heading to h2 so the pattern does not depend on the kit's demo page classes.",
+    "Restore the slat animations and the open mask inside library previews only after the preview's explicit Play, through [data-preview-item] rules that repeat the upstream animation values; the upright switch transitions stay reduced."
+  ]
+}

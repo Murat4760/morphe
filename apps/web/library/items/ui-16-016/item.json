@@ -1,0 +1,36 @@
+{
+  "id": "UI-16-016",
+  "n": 434,
+  "name": "Dithered cell loader",
+  "kit": "UI-16",
+  "category": "status",
+  "slots": ["button", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/style.ts",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/loader.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact kitchen or booking status that needs more texture than a plain spinner.",
+  "changes": [
+    "Point the dither-core import at the local vendored files and import the packaged dither tokens from the component.",
+    "Vendor only the matrix, colour, motion and bloom helpers the loader uses; trim the dither barrel and style module to that API.",
+    "Keep the upstream reduced-motion still frame, offscreen pause, hidden-tab pause and 30fps frame cap unchanged.",
+    "Make the reduced-motion check in the vendored frame loop preview-aware so explicit library preview Play animates while standalone reduced-motion frames stay still."
+  ]
+}

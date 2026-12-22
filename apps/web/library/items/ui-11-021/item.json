@@ -1,0 +1,33 @@
+{
+  "id": "UI-11-021",
+  "n": 104,
+  "name": "Globe",
+  "kit": "UI-11",
+  "category": "proof",
+  "slots": [
+    "location",
+    "hero"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "cobe": "^0.6.5",
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/globe.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A slowly turning globe that shows where ingredients or guests come from.",
+  "changes": [
+    "Catch a failed WebGL context in the effect and throw during render so the preview can show its error card.",
+    "Clear the opacity timer on unmount and guard the canvas ref inside it.","Set opacity: 1 in the default config: with cobe 0.6.5 the globe renders as a flat black disc when opacity is left undefined.",
+    "Add an autoRotate option so standalone reduced-motion frames can hold the globe still while explicit preview playback keeps rotating."
+  ]
+}

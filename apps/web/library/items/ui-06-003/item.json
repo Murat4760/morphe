@@ -1,0 +1,23 @@
+{
+  "id": "UI-06-003",
+  "n": 212,
+  "name": "Tap to reveal",
+  "kit": "UI-06",
+  "category": "menu",
+  "slots": ["menu", "wrapper", "booking"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+    "commit": "bef59e3bc95ee6f4bc17376152e7ff9a567e567b",
+    "path": "src/components/ui/tap-reveal.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Hiding a daily special, collection code or short menu note until a guest chooses to reveal it.",
+  "changes": []
+}

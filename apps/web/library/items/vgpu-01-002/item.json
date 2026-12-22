@@ -1,0 +1,42 @@
+{
+  "id": "VGPU-01-002",
+  "n": 182,
+  "name": "Liquid menu cards",
+  "kit": "VGPU-01",
+  "category": "menu",
+  "slots": ["menu", "gallery"],
+  "trigger": "load",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "vgpu": "0.6.0",
+    "@vgpu/wgsl-std": "0.6.0"
+  },
+  "files": [
+    "component.tsx",
+    "cards.ts",
+    "layout-store.ts",
+    "liquid-cards.tsx",
+    "liquid-dynamics.ts",
+    "liquid-pipeline.ts",
+    "renderer.ts",
+    "shaders.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/vercel-labs/vgpu",
+    "commit": "a248c0cefff703383044262b62777537aa8d797c",
+    "path": "apps/docs/registry/examples/liquid-layout/liquid-cards.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A WebGPU menu or gallery card group where the dishes stay as readable, selectable HTML while the liquid glass surface reacts to pointer and keyboard focus.",
+  "changes": [
+    "Ported the upstream liquid-layout DOM measurement, liquid dynamics, seven-pass WebGPU pipeline and WGSL shaders.",
+    "Replaced the upstream demo inventory with four restaurant menu cards and removed the panel, filtering, drag inventory, lil-gui controls and autoplay camera script.",
+    "Kept Alt+Arrow keyboard reordering from the upstream interaction model; hover and focus feed the liquid surface, while all dish text remains real selectable HTML.",
+    "Prepared the WGSL offline with the upstream-compatible @vgpu/wgsl 0.6.0 Vite transform and committed the frozen shader artifacts in shaders.ts, so neither Next configuration nor a runtime WGSL loader is needed; the original WGSL text is exported beside the artifacts.",
+    "Added a bounded render loop with DPR capped at 2, IntersectionObserver and visibility handling, idle shutdown, interaction and active-card wake-up and GPU resource disposal.",
+    "Rewrote the grid geometry for menu previews: two wide columns with a 2.05 card aspect, a 27% bottom preview-control clearance instead of the GUI clearance, and 9-20 px corners at 15% of the shorter side; simplified the card schema from library/detail/code to tone/price and disabled panel lifting and dimming in the renderer.",
+    "Added a designed CSS fallback with the same cards for missing or failing WebGPU, plus a reduced-motion still outside the explicit library preview player."
+  ]
+}

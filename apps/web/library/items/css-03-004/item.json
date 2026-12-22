@@ -1,0 +1,27 @@
+{
+  "id": "CSS-03-004",
+  "n": 213,
+  "name": "Concertina link strip",
+  "kit": "CSS-03",
+  "category": "nav",
+  "slots": ["nav"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "panel-shutter-menu.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/panel-shutter-menu/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant section menu that opens over the page on a phone-width layout.",
+  "changes": [
+    "Port the upstream shutter.js DOM animation into scoped React effects while preserving its spring constants, release order, angle maths, hidden timing and shutteropen or shutterclose events.",
+    "Wrap the upstream button, nav, list, slat and anchor markup in a React component with link, label and open-state props.",
+    "Use React state, refs and cleanup instead of document-wide querySelectorAll so several cards can mount independently and unmount safely.",
+    "Assign narrowed DOM element constants inside the React effect so TypeScript accepts the closure-based port without changing behaviour.",
+    "Copy panel-shutter-menu.css unchanged; demo layout, trigger styling and slat text sizing live in demo.tsx because the upstream pattern leaves those to the host page."
+  ]
+}

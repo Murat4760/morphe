@@ -1,0 +1,23 @@
+{
+  "id": "ANIM-03-002",
+  "n": 393,
+  "name": "Blade spokes spinner",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": ["booking", "button", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "spokes.css"],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/spokes.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact pending state while a booking, order or kitchen status is being checked.",
+  "changes": [
+    "Move the spin keyframes from the inline style tag into spokes.css and import that stylesheet from the component; the animation properties remain longhands."
+  ]
+}

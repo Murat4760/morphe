@@ -1,0 +1,42 @@
+{
+  "id": "UI-16-002",
+  "n": 388,
+  "name": "Ember fire field",
+  "kit": "UI-16",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/diffuse.ts",
+    "lib/dither/fill.tsx",
+    "lib/dither/glsl.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/pattern.tsx",
+    "lib/dither/shader.tsx",
+    "lib/dither/style.ts",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/fire.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A single wood-fired hero background where the flame stays below a short headline.",
+  "changes": [
+    "Point dither-core imports in component.tsx and the vendored engine at local relative files so the copied item is self-contained.",
+    "Package the registry dither tokens as dither-tokens.css with site-token fallbacks and import it from component.tsx.",
+    "Replace upstream toSorted and toReversed calls with ES2022-compatible array operations in the vendored engine and component.",
+    "Compact the demo shelf so its face and copy finish above the card control strip at 280px wide.",
+    "Record WebGL context, shader compile and program link setup failures asynchronously and throw them during render so the preview boundary can offer the recorded loop."
+  ]
+}

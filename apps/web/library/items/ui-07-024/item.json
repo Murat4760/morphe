@@ -1,0 +1,35 @@
+{
+  "id": "UI-07-024",
+  "n": 348,
+  "name": "Feedback faces",
+  "kit": "UI-07",
+  "category": "proof",
+  "slots": ["reviews", "booking"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "react-icons": "^5.7.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/feedback/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Collecting a quick guest reaction and optional comment after a restaurant meal or booking.",
+  "changes": [
+    "Add the \"use client\" directive required for the interactive React copy in Next.js.",
+    "Wrap the interaction in MotionConfig with a reducedMotion prop defaulting to the user's preference; the demo disables that guard only inside the library preview so explicit Play can move.",
+    "Clean up pending open, close and submit timers on unmount.",
+    "Add button types, accessible names for the icon-only rating and close buttons, focus-visible rings, decorative icon hiding and a 44px minimum submit target.",
+    "Replace the placeholder-only textarea with a visible label, scoped id, name, autocomplete=off and an ellipsis placeholder; remove automatic focus so self-opening previews cannot steal focus.",
+    "Replace transition-all utilities with explicit transition properties and add demo hooks for the rating buttons and expanded card.",
+    "Raise the expanded card close button above the positioned content so pointer clicks reach it."
+  ]
+}

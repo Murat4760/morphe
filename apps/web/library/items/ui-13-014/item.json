@@ -1,0 +1,27 @@
+{
+  "id": "UI-13-014",
+  "n": 317,
+  "name": "Item row",
+  "kit": "UI-13",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-separator": "^1.2.4",
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1"
+  },
+  "files": ["component.tsx", "separator.tsx"],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/item.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A menu or booking list row with a small image, title, allergen note and price.",
+  "changes": [
+    "Use the local copy of the upstream separator helper instead of the kit alias import."
+  ]
+}

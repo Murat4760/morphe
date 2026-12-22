@@ -1,0 +1,40 @@
+{
+  "id": "UI-16-011",
+  "n": 420,
+  "name": "Dithered gradient wash",
+  "kit": "UI-16",
+  "category": "background",
+  "slots": [
+    "background",
+    "menu"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/glsl.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/shader.tsx",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/dither-gradient.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet dithered wash behind a menu, footer band or calm restaurant section.",
+  "changes": [
+    "Point dither-core imports at local relative files and trim the dither barrel to the shader API this component uses.",
+    "Package the registry dither tokens as dither-tokens.css, with site-token fallbacks and scoped light-preview overrides, and import it from the component.",
+    "Replace upstream toSorted calls with spread-plus-sort in component.tsx and lib/dither/shader.tsx for the ES2022 Vite target.",
+    "Queue WebGL or shader setup failure state asynchronously, then throw during the next render so the preview boundary catches it instead of leaving a blank canvas."
+  ]
+}

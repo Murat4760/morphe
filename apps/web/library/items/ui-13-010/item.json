@@ -1,0 +1,37 @@
+{
+  "id": "UI-13-010",
+  "n": 158,
+  "name": "Navigation menu",
+  "kit": "UI-13",
+  "category": "nav",
+  "slots": [
+    "nav"
+  ],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "radix-ui": "~1.6.7",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx",
+    "tw-animate.css"
+  ],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/navigation-menu.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant header where short menu and visit links open in a measured dropdown without leaving the page.",
+  "changes": [
+    "Kept only the enter/exit keyframes from tw-animate-css (MIT) in tw-animate.css and wrote its fade, zoom and slide classes as arbitrary-value classes that set the same variables, because tw-animate-css is not part of the item contract and its @utility rules do not run from an item folder.",
+    "Imports NavigationMenu from the declared radix-ui package instead of the undeclared @radix-ui/react-navigation-menu package.",
+    "Moved the enter/exit animations into tw-animate.css as scoped rules with longhand properties, added the upstream tw-animate-css MIT notice, and added a standalone-only reduced-motion block.",
+    "Replaced transition-all with explicit color transitions."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-018",
+  "n": 462,
+  "name": "Caption cue track",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "caption-cue-track.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "WebVTT cues",
+      "subtitle reading-speed guideline"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Checking caption timing and reading speed for a short restaurant promo.",
+  "changes": []
+}

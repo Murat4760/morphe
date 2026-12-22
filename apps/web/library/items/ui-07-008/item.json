@@ -1,0 +1,29 @@
+{
+  "id": "UI-07-008",
+  "n": 207,
+  "name": "Stacked list",
+  "kit": "UI-07",
+  "category": "menu",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "react-icons": "^5.7.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/list-stack/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact animated list of restaurant classes, tastings or booking dates.",
+  "changes": [
+    "Compact the fixed card height, spacing, icon box and root height so the desktop-sized upstream stack fits inside small embedded cards; the width is capped to its container.",
+    "Centre the expanded and collapsed groups mathematically instead of relying on the upstream fixed 400px frame, which also removes the broken h- class.",
+    "Change the toggle from a clickable div to a native button with type, aria-expanded and an accessible label, and raise it to a 44px hit target.",
+    "Use item.id as the React key, truncate overlong item text and reduce the icon size to match the compact card."
+  ]
+}

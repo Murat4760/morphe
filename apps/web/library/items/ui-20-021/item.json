@@ -1,0 +1,25 @@
+{
+  "id": "UI-20-021",
+  "n": 302,
+  "name": "Bakery stock row",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/product-cards/6.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing one bakery batch with a photo, short note, sample count and price in a compact row.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with product, price, link and image props.",
+    "Required local image sources with a descriptive alt and explicit width and height instead of the remote empty-alt image.",
+    "Kept the horizontal row at compact widths instead of the upstream viewport sm:flex switch, because this item is a 280px-wide row; the image keeps the upstream 192px row width in the component."
+  ]
+}

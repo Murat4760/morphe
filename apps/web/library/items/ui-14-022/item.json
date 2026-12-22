@@ -1,0 +1,26 @@
+{
+  "id": "UI-14-022",
+  "n": 418,
+  "name": "VHS room frame",
+  "kit": "UI-14",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "shader-surface.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/image/vhs-tape.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A dining-room or archival restaurant photograph that should look played back from an old tape.",
+  "changes": [
+    "Copied the required shader-surface.tsx helper beside the component because vhs-tape.tsx cannot run without it.",
+    "Added an error status in shader-surface.tsx for WebGL2 context, shader compile or link failure and throw during render instead of silently falling back to the plain image.",
+    "The upstream plain-image fallback remains for media loading and texture upload failures.",
+    "Added the Next.js no-img-element eslint disable beside the shader-sampled img in shader-surface.tsx."
+  ]
+}

@@ -1,0 +1,257 @@
+.mo-autosave {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.mo-autosave * {
+  box-sizing: border-box;
+}
+
+.mo-autosave-inner {
+  height: 100%;
+  padding: clamp(8px, 2.2cqw, 16px) clamp(8px, 2.4cqw, 18px) 58px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mo-autosave-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.mo-autosave-heading {
+  min-width: 0;
+}
+
+.mo-autosave-kicker,
+.mo-autosave-banner-kicker {
+  margin: 0;
+  color: var(--color-steel);
+  font-family: var(--font-mono);
+  font-size: clamp(8px, 2.1cqw, 12px);
+  font-weight: 650;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.mo-autosave-title {
+  margin: 2px 0 0;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: clamp(15px, 4.7cqw, 27px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mo-autosave-status {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  max-width: 48%;
+  margin: 0;
+  padding-top: 2px;
+  color: var(--color-steel);
+  font-size: clamp(9px, 2.35cqw, 13px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: right;
+}
+
+.mo-autosave-status-dot {
+  width: 7px;
+  height: 7px;
+  margin-right: 5px;
+  flex: none;
+  border: 1px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-plate);
+}
+
+.mo-autosave-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(6px, 1.6cqw, 12px);
+  margin-top: clamp(7px, 1.8cqw, 14px);
+  flex: 1 1 auto;
+  align-content: start;
+  min-height: 0;
+}
+
+.mo-autosave-field {
+  position: relative;
+  min-width: 0;
+}
+
+.mo-autosave-field-wide {
+  grid-column: 1 / -1;
+}
+
+.mo-autosave-note-field {
+  display: none;
+  height: 100%;
+  min-height: 0;
+}
+
+@container (min-width: 360px) {
+  .mo-autosave-note-field {
+    display: block;
+  }
+}
+
+.mo-autosave-label {
+  position: absolute;
+  z-index: 1;
+  top: 5px;
+  left: 9px;
+  max-width: calc(100% - 18px);
+  overflow: hidden;
+  color: var(--color-steel);
+  font-size: clamp(8px, 2cqw, 11px);
+  font-weight: 700;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.mo-autosave-input {
+  display: block;
+  width: 100%;
+  min-height: clamp(44px, 10.5cqw, 68px);
+  padding: clamp(17px, 4.2cqw, 27px) 8px 5px;
+  overflow: hidden;
+  border: 1.5px solid var(--color-ink);
+  border-radius: 7px;
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: clamp(10px, 2.65cqw, 15px);
+  font-weight: 620;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  caret-color: var(--color-ink);
+  transition: border-color 150ms ease-out, background-color 150ms ease-out;
+}
+
+.mo-autosave-input:hover {
+  border-color: var(--color-steel);
+}
+
+.mo-autosave-input:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.mo-autosave-input::placeholder {
+  color: var(--color-steel);
+  opacity: 1;
+}
+
+.mo-autosave-textarea {
+  height: 100%;
+  min-height: 74px;
+  padding-top: clamp(18px, 4.4cqw, 28px);
+  overflow: auto;
+  resize: none;
+}
+
+.mo-autosave-foot {
+  margin: clamp(6px, 1.5cqw, 12px) 0 0;
+  color: var(--color-steel);
+  font-size: clamp(8px, 2.1cqw, 12px);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.mo-autosave-banner {
+  position: absolute;
+  z-index: 3;
+  top: clamp(8px, 2.4cqw, 18px);
+  right: clamp(8px, 2.4cqw, 18px);
+  bottom: calc(clamp(8px, 2.4cqw, 18px) + 56px);
+  left: clamp(8px, 2.4cqw, 18px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(10px, 3cqw, 22px);
+  border: 1.5px solid var(--color-ink);
+  border-bottom-width: 4px;
+  border-radius: 9px;
+  background: var(--color-white);
+  box-shadow: 0 12px 34px rgba(20, 24, 26, 0.18);
+}
+
+.mo-autosave-banner-copy {
+  margin: clamp(5px, 1.5cqw, 11px) 0 0;
+  max-width: 30ch;
+  font-family: var(--font-display);
+  font-size: clamp(16px, 5.4cqw, 31px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.mo-autosave-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(6px, 1.7cqw, 12px);
+  margin-top: clamp(10px, 2.8cqw, 20px);
+}
+
+.mo-autosave-button {
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 9px;
+  border: 1.5px solid var(--color-ink);
+  border-radius: 7px;
+  background: transparent;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: clamp(10px, 2.7cqw, 15px);
+  font-weight: 700;
+  line-height: 1.1;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: background-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out;
+}
+
+.mo-autosave-button:hover {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.mo-autosave-button:active {
+  transform: scale(0.98);
+}
+
+.mo-autosave-button-strong {
+  background: var(--color-ink);
+  color: var(--color-paper);
+}
+
+.mo-autosave-button-strong:hover {
+  background: var(--color-plate);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mo-autosave-input,
+  .mo-autosave-button {
+    transition: none;
+  }
+}

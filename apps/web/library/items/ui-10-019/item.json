@@ -1,0 +1,23 @@
+{
+  "id": "UI-10-019",
+  "n": 357,
+  "name": "Graduated edge blur",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": ["wrapper", "gallery"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/edge-blur.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Softening the edge of a photo or menu scroller where content passes under a fixed header or frame.",
+  "changes": [
+    "Changed the overlay positioning from fixed to absolute so the effect stays inside its positioned component frame instead of covering the page viewport."
+  ]
+}

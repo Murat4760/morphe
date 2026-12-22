@@ -1,0 +1,31 @@
+{
+  "id": "UI-07-002",
+  "n": 136,
+  "name": "Option picker",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "react-icons": "^5.7.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/quick-option-picker/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact seating, party-size or occasion choice inside a restaurant booking form.",
+  "changes": [
+    "Replace role=menu with role=listbox and give each option role=option, aria-selected and tabIndex=-1.",
+    "Add aria-haspopup=listbox to the trigger and a label prop (default Options) that names the control instead of hardcoded Visibility text.",
+    "Add keyboard support: arrows, Home and End move between options, Escape closes and refocuses the trigger, Tab closes, arrow keys open the list from the trigger.",
+    "Focus the selected option when the list opens and return focus to the trigger after selection.",
+    "Replaced transition-all with explicit color transitions."
+  ]
+}

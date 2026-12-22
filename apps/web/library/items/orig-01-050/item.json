@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-050",
+  "n": 494,
+  "name": "Open roles list",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "open-roles-list.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["job listing rows", "WAI-ARIA disclosure pattern"]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a small restaurant hiring list without adding a form backend.",
+  "changes": []
+}

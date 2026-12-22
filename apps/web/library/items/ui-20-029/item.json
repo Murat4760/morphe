@@ -1,0 +1,27 @@
+{
+  "id": "UI-20-029",
+  "n": 349,
+  "name": "Disclosure filters",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/filters/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Filtering a compact restaurant menu by availability or dietary choice while a price section stays one tap away.",
+  "changes": [
+    "Port the static HTML to a client React component while preserving the two details/summary sections, their upstream structure and Tailwind classes.",
+    "Replace inert HTML attributes with controlled open, checkbox and price-input state; React value attributes become controlled values rather than upstream default values because state must update live.",
+    "Make the two option labels, section titles, starting prices and currency configurable props and reduce the demo to two options as required.",
+    "Add reset behavior, live selection and maximum-price copy, stable ids, legends, input names, autocomplete=off, number input semantics and 44px minimum interactive rows.",
+    "Mark decorative icons aria-hidden and add data attributes used by the bounded demo styling."
+  ]
+}

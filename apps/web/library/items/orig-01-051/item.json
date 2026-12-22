@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-051",
+  "n": 495,
+  "name": "Ready numbers board",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "ready-numbers-board.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["order ready display board", "FLIP animation"]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing counter-service order numbers moving from preparation to collection.",
+  "changes": []
+}

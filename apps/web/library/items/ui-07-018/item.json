@@ -1,0 +1,34 @@
+{
+  "id": "UI-07-018",
+  "n": 297,
+  "name": "Serif heritage hero",
+  "kit": "UI-07",
+  "category": "nav",
+  "slots": [
+    "hero",
+    "nav"
+  ],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "motion": "^14.14.0",
+    "react-icons": "^5.7.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/hero/hero-11/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A full-width restaurant or bakery hero with a warm photograph, short navigation and one clear booking action.",
+  "changes": [
+    "Add the \"use client\" directive required for the stateful React copy.",
+    "Make backgroundImage required and remove the remote upstream default image so consumers supply a local photograph.",
+    "Change viewport sm and lg responsive variants to container variants and put the container on the hero section so embedded previews and host pages choose the same navigation layout at the same width.",
+    "Use MotionConfig skipAnimations in the local demo so standalone reduced-motion frames render final hero values while explicit preview playback still animates."
+  ]
+}

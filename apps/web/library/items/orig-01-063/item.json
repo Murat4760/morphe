@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-063",
+  "n": 507,
+  "name": "Bake times rail",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["menu", "location"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "bake-times-rail.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "timeline with now marker",
+      "departure board"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A bakery or cafe page that needs to show when today’s batches come out of the oven.",
+  "changes": []
+}

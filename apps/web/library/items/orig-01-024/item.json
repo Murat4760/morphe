@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-024",
+  "n": 468,
+  "name": "Sold-out state",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "sold-out-state.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "out-of-stock state",
+      "WCAG 1.4.1 use of colour"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Making an unavailable dish clear in words while keeping its menu card readable.",
+  "changes": []
+}

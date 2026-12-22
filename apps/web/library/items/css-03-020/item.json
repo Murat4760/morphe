@@ -1,0 +1,28 @@
+{
+  "id": "CSS-03-020",
+  "n": 343,
+  "name": "Ink fill links",
+  "kit": "CSS-03",
+  "category": "text",
+  "slots": ["text", "nav"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "stroke-fill-text.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/stroke-fill-text/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A short set of restaurant section links whose outlined labels fill on hover, focus or the current section.",
+  "changes": [
+    "Ported the upstream anchor and span markup to a React navigation component with link data props.",
+    "Scoped the upstream sf selectors under ink-fill-links so the copied stylesheet cannot restyle unrelated elements.",
+    "Added local motion-token fallbacks because the upstream shared tokens.css is not part of the copied file.",
+    "Kept the left-to-right clipped-text fill on hover and focus-visible and used the upstream aria-current selector for the active section.",
+    "Added container-query sizing and restaurant row layout adapted from the upstream demo page, without viewport breakpoints.",
+    "Added a preview-aware reduced-motion solid-text state; inside an explicitly played preview the fill can still run."
+  ]
+}

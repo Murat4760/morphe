@@ -1,0 +1,41 @@
+{
+  "id": "UI-19-009",
+  "n": 305,
+  "name": "Custom blend adjustment",
+  "kit": "UI-19",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "use-slider-with-input.ts",
+    "slider.tsx",
+    "input.tsx",
+    "button.tsx",
+    "label.tsx",
+    "tooltip.tsx",
+    "blend-tooltip.css"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-254.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting a guest fine-tune a menu item, such as the scoops in a dessert, with either a precise decimal field or a slider and then return to the original recipe.",
+  "changes": [
+    "Copied the upstream slider-with-input composition and its hook, input, label, button, slider and tooltip primitives into the item folder, rewiring only the kit-local import aliases.",
+    "Parameterised the visible labels, range, initial and default values while keeping the upstream 0 to 2 decimal adjustment behavior and reset action.",
+    "Derived controlled slider thumb values instead of synchronising them in an effect so the component passes the repository React hooks lint rules.",
+    "Replaced missing tw-animate-css tooltip utilities with equivalent scoped enter and exit keyframes in blend-tooltip.css, written with animation longhands.",
+    "Disabled the reset button while hidden so it cannot receive keyboard focus or activation, and added an explicit button type.",
+    "Report value changes from the validated decimal input and reset action as well as from slider movement."
+  ]
+}

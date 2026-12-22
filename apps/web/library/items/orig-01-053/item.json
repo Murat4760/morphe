@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-053",
+  "n": 497,
+  "name": "Dish word glossary",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["menu", "text"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dish-word-glossary.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "dfn element glossary",
+      "inline definition popover"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Menu or story text where unfamiliar dish words need a quick definition and a permanent glossary.",
+  "changes": []
+}

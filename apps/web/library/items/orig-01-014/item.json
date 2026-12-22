@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-014",
+  "n": 458,
+  "name": "Mentioned dishes tally",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dish-tally.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["word frequency bars", "keyword in context", "radio group pattern"]
+  },
+  "licence": "MIT",
+  "goodFor": "A review section that shows which dishes guests mention most and the exact lines behind the count.",
+  "changes": []
+}

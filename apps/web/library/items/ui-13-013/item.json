@@ -1,0 +1,31 @@
+{
+  "id": "UI-13-013",
+  "n": 266,
+  "name": "Parallax slider",
+  "kit": "UI-13",
+  "category": "gallery",
+  "slots": [
+    "gallery",
+    "wrapper"
+  ],
+  "trigger": "scroll",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": [
+    "component.tsx",
+    "parallax-slider.css"
+  ],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/block/parallax-slider.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A draggable row of dish photographs where the images drift gently against the movement.",
+  "changes": [
+    "Make reduced-motion handling preview-aware so standalone reduced-motion use stays instant while an explicit library preview Play demonstrates the slide and parallax motion."
+  ]
+}

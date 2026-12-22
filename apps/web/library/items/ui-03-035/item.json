@@ -1,0 +1,31 @@
+{
+  "id": "UI-03-035",
+  "n": 405,
+  "name": "Pool-light hero",
+  "kit": "UI-03",
+  "category": "background",
+  "slots": [
+    "background",
+    "hero"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/caustics-background.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A single watery hero for seafood or poolside dining where the whole page can feel calm and tactile.",
+  "changes": [
+    "Throw a preview error when WebGL 2 or shader setup fails instead of silently leaving a flat background.",
+    "Add an optional maxDevicePixelRatio prop so card demos can render the water at lower resolution.",
+    "Delete shader and program resources when shader compilation or linking fails.",
+    "Release the detached WebGL 2 context with WEBGL_lose_context when unmounting."
+  ]
+}

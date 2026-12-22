@@ -1,0 +1,44 @@
+{
+  "id": "ANIM-04-001",
+  "n": 184,
+  "name": "Icon motion runtime",
+  "kit": "ANIM-04",
+  "category": "nav",
+  "slots": ["nav", "button", "footer"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "LICENSE-fynex.md",
+    "LICENSE-gaurussel.md",
+    "LICENSE-lucide.md",
+    "animate-icon.tsx",
+    "assets.ts",
+    "component.tsx",
+    "icon-context.ts",
+    "icon-reduced-motion.ts",
+    "icon-trigger-scope.tsx",
+    "icon-trigger.ts",
+    "motions.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/FynexApp/icons",
+    "commit": "120ce7e7d20c97df7be25b5f0011ede48b0e506a",
+    "path": "src/make-icon.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "Small navigation and action icons that move only while a guest hovers or keyboard-focuses their control.",
+  "changes": [
+    "Copied the upstream makeIcon factory, motion helpers, trigger hooks, trigger scope and context as the runtime closure and packaged the Fynex and Lucide licence texts, renaming only make-icon.tsx to component.tsx for the library contract; the runtime was then adapted as the following bullets describe rather than kept verbatim.",
+    "Added the public AnimateIcon, trigger helper, trigger scope, type and motion-factory re-exports at the end of component.tsx so the single library entry point exposes the runtime API.",
+    "Added assets.ts, the ./assets import in component.tsx and the type-only licence imports so the resolver and TypeScript carry the packaged markdown licence files.",
+    "Added focus-visible activation alongside mouse hover, adapted from the ISC-licensed Gaurussel useAnimatedIconTrigger pattern, so keyboard users receive the same gesture; its ISC notice is packaged as LICENSE-gaurussel.md.",
+    "Replaced motion's useReducedMotion with a preview-aware hook: standalone reduced motion renders the bare static SVG with no motion nodes, while explicit Play inside a library preview can still animate.",
+    "Merged an internal SVG ref with caller refs solely to detect the preview boundary; no drawing geometry or animation tables were changed.",
+    "Adjusted delay bookkeeping and AnimateIcon asChild ref composition so the exact runtime passes the repository React lint rules; the pre-React-19 element.ref fallback was removed because this library targets React 19.",
+    "The demo defines BellRing, MapPin and Star locally with unchanged upstream shapes and animation tables so this runtime item ships no icon set of its own."
+  ]
+}

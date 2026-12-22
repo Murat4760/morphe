@@ -1,0 +1,32 @@
+{
+  "id": "ANIM-03-008",
+  "n": 422,
+  "name": "Pixel grid loader",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": [
+    "wrapper",
+    "button"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "square-grid.css"
+  ],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/square-grid.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact loading state for a restaurant photo cell, gallery panel or pending booking action.",
+  "changes": [
+    "Add the use client directive required for the copied React hooks.",
+    "Move the inline keyframes into square-grid.css and replace the animation shorthand with longhands.",
+    "Add a preview-aware reduced-motion mode: standalone reduced motion shows a dim, still grid while explicit preview playback can animate.",
+    "Use the host theme color as the moving-cell mask fallback instead of depending only on a shadcn --background variable."
+  ]
+}

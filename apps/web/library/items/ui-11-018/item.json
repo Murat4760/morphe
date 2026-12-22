@@ -1,0 +1,27 @@
+{
+  "id": "UI-11-018",
+  "n": 101,
+  "name": "Marquee",
+  "kit": "UI-11",
+  "category": "proof",
+  "slots": ["reviews", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "marquee.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/marquee.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A calm strip of short reviews, supplier names or menu notes.",
+  "changes": [
+    "Import ./marquee.css from component.tsx so the copied component carries its required styles.",
+    "Use animation longhands in marquee.css so utilities can control pause, direction and reduced motion.",
+    "Hide repeated marquee groups after the first from assistive technology.",
+    "Gate reduced-motion stills on the preview-aware standalone check so explicit Play in a preview can animate.",
+    "Add the \"use client\" directive required for the client-only React copy."
+  ]
+}

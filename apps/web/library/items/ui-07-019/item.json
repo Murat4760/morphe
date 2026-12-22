@@ -1,0 +1,31 @@
+{
+  "id": "UI-07-019",
+  "n": 304,
+  "name": "Hero with inline form",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["hero", "booking"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/hero/hero-18/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant opening hero that pairs a dark dining-room photograph and highlighted headline with a compact date-and-guests table check.",
+  "changes": [
+    "Replaced the kit logo-icon asset with an inline circular site mark so the component has no dependency outside the item folder.",
+    "Removed the remote default background image; callers now supply a local image and the image renders only when backgroundImage is present.",
+    "Adapted the upstream single search input into a quick-booking pill with visible Date and Guests labels, a required date input, a guest select and an optional onQuickBook callback.",
+    "Scoped the form control ids with useId, renamed the search labels and action props for booking, and widened the pill from max-w-sm to max-w-md for the two fields.",
+    "Wrapped the hero in MotionConfig reducedMotion=user and use the resting state instead of entrance animation only for standalone reduced-motion use; explicit library preview playback overrides the reduction and runs the entrance.",
+    "Added a static black overlay above caller-supplied photography so the white headline and booking form keep restaurant-photo contrast."
+  ]
+}

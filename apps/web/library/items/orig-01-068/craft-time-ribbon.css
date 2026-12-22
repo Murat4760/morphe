@@ -1,0 +1,215 @@
+.craft-time-ribbon,
+.craft-time-ribbon * {
+  box-sizing: border-box;
+}
+
+.craft-time-ribbon {
+  position: relative;
+  container-type: inline-size;
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.25;
+}
+
+.craft-time-ribbon__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.7em;
+}
+
+.craft-time-ribbon__title {
+  display: block;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  font-size: 1.08em;
+  font-weight: 780;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.craft-time-ribbon__note {
+  display: block;
+  flex: none;
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.66em;
+  font-weight: 700;
+  line-height: 1.15;
+  text-transform: lowercase;
+}
+
+.craft-time-ribbon__ribbon {
+  display: flex;
+  height: 3.25em;
+  margin-top: 0.68em;
+  overflow: hidden;
+  border: 0.13em solid var(--color-ink, #14181a);
+  border-radius: 0.65em;
+  background: var(--color-paper, #eef0ec);
+}
+
+.craft-time-ribbon__segment {
+  position: relative;
+  flex: 0 0 var(--craft-width);
+  min-width: 0;
+  overflow: hidden;
+  border-right: 0.1em solid var(--color-ink, #14181a);
+}
+
+.craft-time-ribbon__segment:last-child {
+  border-right: 0;
+}
+
+.craft-time-ribbon__segment::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 620ms cubic-bezier(0.23, 1, 0.32, 1);
+  transition-delay: var(--craft-delay);
+}
+
+.craft-time-ribbon__segment[data-tone="0"]::before {
+  background: var(--color-ink, #14181a);
+}
+
+.craft-time-ribbon__segment[data-tone="1"]::before {
+  background: repeating-linear-gradient(
+    135deg,
+    var(--color-steel, #5c666b) 0,
+    var(--color-steel, #5c666b) 0.12em,
+    var(--color-rail, #c9cec8) 0.12em,
+    var(--color-rail, #c9cec8) 0.5em
+  );
+}
+
+.craft-time-ribbon__segment[data-tone="2"]::before {
+  background: var(--color-white, #fff);
+}
+
+.craft-time-ribbon[data-drawn="true"] .craft-time-ribbon__segment::before,
+.craft-time-ribbon[data-reduced="true"] .craft-time-ribbon__segment::before {
+  transform: scaleX(1);
+}
+
+.craft-time-ribbon[data-reduced="true"] .craft-time-ribbon__segment::before,
+.craft-time-ribbon[data-reduced="true"] .craft-time-ribbon__segment-label {
+  transition: none;
+}
+
+.craft-time-ribbon__segment-label {
+  position: relative;
+  z-index: 1;
+  display: none;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.12em 0.22em;
+  line-height: 1.02;
+  opacity: 0;
+  text-align: center;
+  transform: translateX(-0.28em);
+  transition: opacity 220ms ease-out, transform 300ms cubic-bezier(0.23, 1, 0.32, 1);
+  transition-delay: var(--craft-delay);
+  white-space: nowrap;
+}
+
+.craft-time-ribbon[data-drawn="true"] .craft-time-ribbon__segment-label,
+.craft-time-ribbon[data-reduced="true"] .craft-time-ribbon__segment-label {
+  opacity: 1;
+  transform: none;
+}
+
+.craft-time-ribbon__segment[data-tone="0"] .craft-time-ribbon__segment-label {
+  color: var(--color-paper, #eef0ec);
+}
+
+.craft-time-ribbon__segment[data-tone="1"] .craft-time-ribbon__segment-label,
+.craft-time-ribbon__segment[data-tone="2"] .craft-time-ribbon__segment-label {
+  color: var(--color-ink, #14181a);
+  text-shadow: 0 0 0.45em var(--color-paper, #eef0ec), 0 0 0.45em var(--color-paper, #eef0ec);
+}
+
+.craft-time-ribbon__segment-time {
+  display: block;
+  font-size: 0.76em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 850;
+}
+
+.craft-time-ribbon__segment-name {
+  display: block;
+  margin-top: 0.18em;
+  font-size: 0.62em;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.craft-time-ribbon__steps {
+  display: grid;
+  gap: 0.28em;
+  margin: 0.55em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.craft-time-ribbon__step {
+  display: grid;
+  grid-template-columns: 4.3em minmax(0, 1fr) auto;
+  align-items: center;
+  min-height: 1.72em;
+  gap: 0.45em;
+  padding: 0.12em 0.42em;
+  border: 0.09em solid var(--color-rail, #c9cec8);
+  border-radius: 0.4em;
+  background: var(--color-white, #fff);
+  font-size: 0.72em;
+  line-height: 1.15;
+}
+
+.craft-time-ribbon__step-time {
+  display: block;
+  color: var(--color-ink, #14181a);
+  font-variant-numeric: tabular-nums;
+  font-weight: 850;
+  white-space: nowrap;
+}
+
+.craft-time-ribbon__step-label {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.craft-time-ribbon__step-detail {
+  display: block;
+  color: var(--color-steel, #5c666b);
+  white-space: nowrap;
+}
+
+@container (min-width: 26rem) {
+  .craft-time-ribbon__segment-label {
+    display: flex;
+  }
+
+  .craft-time-ribbon__steps {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

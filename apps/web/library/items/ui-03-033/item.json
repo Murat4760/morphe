@@ -1,0 +1,26 @@
+{
+  "id": "UI-03-033",
+  "n": 390,
+  "name": "Iron-filing booking button",
+  "kit": "UI-03",
+  "category": "nav",
+  "slots": ["button", "booking"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/attract-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A primary booking action in a navigation bar or hero where a subtle magnetic field can draw attention without moving the button.",
+  "changes": [
+    "Scope pointer tracking to the component wrapper and make the field hit-testable instead of listening on window and document.",
+    "Use the preview-aware reduced-motion check so explicit library preview Play can animate while standalone reduced-motion use stays still."
+  ]
+}

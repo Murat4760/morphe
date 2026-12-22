@@ -1,0 +1,25 @@
+{
+  "id": "UI-01-012",
+  "n": 92,
+  "name": "In view",
+  "kit": "UI-01",
+  "category": "nav",
+  "slots": ["text", "wrapper"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/in-view.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A menu note that appears as the visitor scrolls it into the frame.",
+  "changes": [
+    "Type the motion element lookup so an unknown tag does not fail the build."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-004",
+  "n": 448,
+  "name": "Cancellation window bar",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "timeline bar",
+      "plain-language policy summary"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Explaining a booking cancellation deadline and late fee before the guest confirms.",
+  "changes": []
+}

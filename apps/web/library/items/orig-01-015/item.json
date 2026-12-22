@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-015",
+  "n": 459,
+  "name": "Plate hotspots",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["menu", "gallery"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "plate-hotspots.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["image hotspots", "annotated diagram"]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu or gallery dish photo where hovering numbered points names each part of the plate.",
+  "changes": []
+}

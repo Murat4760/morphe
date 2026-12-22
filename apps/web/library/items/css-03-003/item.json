@@ -1,0 +1,32 @@
+{
+  "id": "CSS-03-003",
+  "n": 206,
+  "name": "Window hours neon",
+  "kit": "CSS-03",
+  "category": "info",
+  "slots": [
+    "location",
+    "footer"
+  ],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "light-open-sign.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/light-open-sign/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A fixed opening-hours illustration beside written lunch and dinner times in a footer or location block.",
+  "changes": [
+    "Port the upstream vanilla SVG setup to a React component and TypeScript while keeping the tube centre-line markup and stylesheet intact.",
+    "Make the DOM transformation idempotent and return a cleanup for React Strict Mode and unmounting; remove the document-wide auto-scan and expose the same setTime, isOpen and strike API on the SVG.",
+    "Use React className props and a generated title id in place of the demo page's static HTML attributes.",
+    "Apply the reduced-motion strike guard only outside the library preview so an explicit preview Play can run the strike once."
+  ]
+}

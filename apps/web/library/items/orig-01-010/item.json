@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-010",
+  "n": 454,
+  "name": "Weekly dish rotation",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "weekly-dish-rotation.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["WAI-ARIA tabs pattern", "daily rotating set menu"]
+  },
+  "licence": "MIT",
+  "goodFor": "A daily-changing lunch menu where guests need the day, dishes, prices and allergen notes in a small space.",
+  "changes": []
+}

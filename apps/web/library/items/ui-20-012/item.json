@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-012",
+  "n": 250,
+  "name": "Amenities square",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["location", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/feature-grids/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing practical access, seating and menu information beside a restaurant location section.",
+  "changes": [
+    "Ported the upstream HTML feature-grid markup to a React component with items passed as props.",
+    "Changed the responsive grid breakpoints from viewport media queries to Tailwind container queries and dropped viewport-dependent horizontal padding.",
+    "Replaced the SaaS example copy with restaurant amenity content.",
+    "Replaced the SaaS icons with simple inline amenity icons in the same SVG structure."
+  ]
+}

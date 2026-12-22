@@ -1,0 +1,29 @@
+.payment-options-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.payment-options-row__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.48em;
+  min-height: 2.75em;
+  padding: 0.42em 0.72em;
+  border: 0.14em solid var(--color-ink, currentColor);
+  border-radius: 0.55em;
+  background: var(--color-white, #fff);
+  color: var(--color-ink, currentColor);
+  font-weight: 650;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.payment-options-row__item svg {
+  width: 1.45em;
+  height: 1.45em;
+  flex: none;
+}

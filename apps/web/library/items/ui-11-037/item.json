@@ -1,0 +1,26 @@
+{
+  "id": "UI-11-037",
+  "n": 380,
+  "name": "Stamp ring",
+  "kit": "UI-11",
+  "category": "booking",
+  "slots": ["booking", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "stamp-ring.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/animated-circular-progress-bar.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing loyalty stamps or order steps as a compact circular completion gauge.",
+  "changes": [
+    "Added progressbar semantics and an optional accessible label.",
+    "Replaced the transition shorthand and transition-all behaviour with explicit longhand properties.",
+    "Replaced the registry-only tw-animate-css classes with a scoped local fade animation in stamp-ring.css.",
+    "Added a component scope class so the replacement animation cannot affect other elements."
+  ]
+}

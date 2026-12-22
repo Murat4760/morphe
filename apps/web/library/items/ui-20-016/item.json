@@ -1,0 +1,28 @@
+{
+  "id": "UI-20-016",
+  "n": 273,
+  "name": "Centred links header",
+  "kit": "UI-20",
+  "category": "nav",
+  "slots": ["nav", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/headers/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant header with centred section links and one booking action.",
+  "changes": [
+    "Port the upstream header markup to a React component with brand, link and action props.",
+    "Convert the viewport breakpoints to container queries so embedded headers respond to their own width.",
+    "Replace the native popover with controlled React state, absolute containment inside the header, Escape dismissal and outside-pointer dismissal so previews cannot leak overlay UI outside their card.",
+    "Map the teal example palette to the local ink, paper, muted, steel and rail tokens.",
+    "Prevent placeholder hash links from mutating the preview URL while keeping real hrefs intact.",
+    "Add structural data attributes used for compact demo sizing."
+  ]
+}

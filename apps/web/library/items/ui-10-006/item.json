@@ -1,0 +1,31 @@
+{
+  "id": "UI-10-006",
+  "n": 76,
+  "name": "Expandable card",
+  "kit": "UI-10",
+  "category": "menu",
+  "slots": ["menu", "gallery"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "react-use-measure": "^2.1.7"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/expandable-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Keep a set menu price visible while diners open the card to see what is included.",
+  "changes": [
+    "Use container breakpoints instead of viewport breakpoints so compact cards fit on a wide screen.",
+    "Measure the padded card rather than just its contents and avoid transitioning layout during measurement.",
+    "Contain child margins in the measured content so the spring height includes the full text.",
+    "Use natural or specified heights instead of spring-driven heights for unmounted content and cards in reduced motion.",
+    "Clear delayed hover toggles on pointer reversal, state change and unmount."
+  ]
+}

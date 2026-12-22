@@ -1,0 +1,28 @@
+{
+  "id": "UI-03-003",
+  "n": 59,
+  "name": "Lightbox grid",
+  "kit": "UI-03",
+  "category": "gallery",
+  "slots": ["gallery", "location"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/lightbox-grid.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Let guests open photos of the dining room and swipe through the menu.",
+  "changes": [
+    "Replace Next Image with native images and require caller photos instead of remote defaults.",
+    "Render the viewer inside the gallery instead of a body portal and remove page scroll locking and scrolling on close.",
+    "Measure the open photo, thumbnail offsets and drag distances relative to the gallery, observing its size instead of the viewport.",
+    "Keep navigation, caption, counter and close button inside small frames, with visible focus and theme colors."
+  ]
+}

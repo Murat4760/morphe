@@ -1,0 +1,34 @@
+{
+  "id": "UI-15-001",
+  "n": 135,
+  "name": "Autocomplete",
+  "kit": "UI-15",
+  "category": "booking",
+  "slots": [
+    "booking",
+    "wrapper"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@base-ui/react": "^1.9.0",
+    "lucide-react": "^1.84.0"
+  },
+  "files": [
+    "component.tsx",
+    "input.tsx",
+    "scroll-area.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/autocomplete.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing dietary needs, seating areas or occasions from a short restaurant list while typing.",
+  "changes": [
+    "Use @/lib/utils for the shared class-name helper.",
+    "Copy the upstream input and scroll-area helpers locally."
+  ]
+}

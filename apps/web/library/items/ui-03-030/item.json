@@ -1,0 +1,31 @@
+{
+  "id": "UI-03-030",
+  "n": 333,
+  "name": "Contact sheet",
+  "kit": "UI-03",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/contact-sheet.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Shortlisting restaurant menu-shoot, cake-design or event-setup photographs with picked and struck frames.",
+  "changes": [
+    "Require caller-supplied local frames and remove the upstream Unsplash default photographs.",
+    "Change the hard-coded Lisbon default title to a neutral Contact sheet default and start with no default marks.",
+    "Add aria-keyshortcuts to each frame button for the existing P, X and Backspace keyboard controls.",
+    "Clamp the hover loupe inside the contact sheet so frames near the edges do not clip it in narrow previews."
+  ]
+}

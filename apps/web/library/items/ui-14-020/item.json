@@ -1,0 +1,23 @@
+{
+  "id": "UI-14-020",
+  "n": 371,
+  "name": "Spaced rule divider",
+  "kit": "UI-14",
+  "category": "background",
+  "slots": ["wrapper", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/motion/fibonacci-lines.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Closing a menu or footer with a quiet measured boundary before the final service note.",
+  "changes": [
+    "Scaled the fibonacci vertical margins by 0.65 so the ten-line block is about 80px tall in compact cards."
+  ]
+}

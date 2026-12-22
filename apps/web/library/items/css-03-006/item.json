@@ -1,0 +1,36 @@
+{
+  "id": "CSS-03-006",
+  "n": 230,
+  "name": "Tearable class ticket",
+  "kit": "CSS-03",
+  "category": "booking",
+  "slots": ["booking", "button"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "tear-ticket.ts",
+    "tear-ticket.css",
+    "ticket.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/tear-ticket/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Checking a guest into a one-time class, supper club or workshop booking with a deliberate tear-off pass.",
+  "changes": [
+    "Copied patterns/tear-ticket/style.css unchanged as tear-ticket.css and kept the .tt, .tt-main, .tt-stub, .tt-status and reset markup structure in a React component.",
+    "Ported tear-ticket.js to a typed setup helper that can be torn programmatically for the preview and removes its listeners and animations on unmount.",
+    "Moved the global document initialiser into component effects and preserved drag, click, Enter, Space, reset, status text, custom events and reduced-motion behaviour.",
+    "Scales horizontal tear travel with data-tear so the short 60px demo drag stays inside small previews; the upstream 110px distance keeps the original 40px and 70px offsets.",
+    "Drops the unused upstream pose counter while keeping the same drag pose calculation.",
+    "Only moves focus to Reset when focus is already inside the ticket, so the automatic preview does not steal focus.",
+    "Added ticket.css for restaurant class ticket layout using site tokens, container units, a two-column small-ticket field grid, reserved stamp space, visible status text and a 44px reset target; the upstream page.css demo shell was not copied.",
+    "Scopes the reduced-motion shortcuts to standalone use so explicit library preview Play can animate the tear and reset.",
+    "Narrows the demo ticket so the footer and 44px reset control stay above the card control strip at 280px."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "UI-03-021",
+  "n": 192,
+  "name": "Kitchen transcript",
+  "kit": "UI-03",
+  "category": "text",
+  "slots": ["text", "wrapper"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/synced-transcript.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Presenting a short kitchen transcript with keyboard seeking when playback is simulated or externally driven rather than tied directly to a video element.",
+  "changes": [
+    "Added an optional autoPlay prop so callers can start the simulated playback on mount.",
+    "Disabled the sliding word-highlight transition under reduced motion."
+  ]
+}

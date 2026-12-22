@@ -1,0 +1,27 @@
+{
+  "id": "UI-21-014",
+  "n": 382,
+  "name": "Split-flap service board",
+  "kit": "UI-21",
+  "category": "text",
+  "slots": ["text", "location"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "split-flap.css"],
+  "source": {
+    "repo": "https://github.com/tammo1007/freedesignmd-library",
+    "commit": "ac4258d5449a3c280aed4b1ac737684ce7646ede",
+    "path": "library/text/SplitFlap.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Posting kitchen hours or service times with the theatre of an airport departure board.",
+  "changes": [
+    "Added the use client directive required by the app router.",
+    "Moved the component and board stylesheets from inline style tags into the co-located split-flap.css file, following the ui-21-001 precedent.",
+    "Did not copy the upstream Demo, its styles or its place-name content.",
+    "Wrote the four flip animation shorthands as longhand properties because the item contract requires longhands.",
+    "Reduced-motion checks now exempt the library preview root, in the component logic and in the stylesheet media query, so an explicit preview Play still animates."
+  ]
+}

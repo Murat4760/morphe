@@ -1,0 +1,29 @@
+{
+  "id": "UI-07-022",
+  "n": 331,
+  "name": "Pill-nav hero",
+  "kit": "UI-07",
+  "category": "nav",
+  "slots": ["hero", "nav"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/hero/hero-24/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant hero with a compact pill navigation bar, a large serif headline and a booking action.",
+  "changes": [
+    "Make backgroundImage a required caller-supplied prop instead of using the upstream remote image default.",
+    "Add a videoLabel prop for the round link's accessible name and a disableIntro prop that renders the resting state for standalone reduced-motion use.",
+    "Wrap the entrance in MotionConfig reducedMotion=\"user\".",
+    "Add visible focus-visible outlines to all navigation and action links."
+  ]
+}

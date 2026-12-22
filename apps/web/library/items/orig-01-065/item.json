@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-065",
+  "n": 509,
+  "name": "Margin note story",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "margin-note-story.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "Tufte-style sidenotes",
+      "container queries"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A short restaurant story whose practical notes should sit beside the text on wide layouts and inside it on small cards.",
+  "changes": []
+}

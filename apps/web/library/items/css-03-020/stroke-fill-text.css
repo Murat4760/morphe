@@ -1,0 +1,122 @@
+/*
+ * stroke-fill-text: an outlined word that fills with ink from left to right when its link or button
+ * (.sf-host) is hovered or focused, and drains when it is left. The fill is a background clipped to the
+ * letters, so the words stay real, selectable text. Where background-clip: text is missing the word
+ * is simply solid. Put .sf on the text, .sf-host on the control around it.
+ */
+.ink-fill-links {
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --dur-base: 600ms;
+  container-type: inline-size;
+  display: block;
+  width: 100%;
+  color: inherit;
+}
+
+.ink-fill-links .sf-list {
+  display: grid;
+  align-content: space-evenly;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ink-fill-links .sf-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3cqw;
+  min-width: 0;
+  padding-block: 1.2cqw;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  color: inherit;
+  text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ink-fill-links .sf-list li:last-child .sf-row {
+  border-bottom: 0;
+}
+
+.ink-fill-links .sf-row:focus-visible {
+  outline: 2px solid var(--color-plate, #f2c200);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.ink-fill-links .sf {
+  min-width: 0;
+  font-size: 8cqw;
+  font-weight: 800;
+  letter-spacing: .01em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  --sf-stroke: 1.2px;
+}
+
+.ink-fill-links .sf-meta {
+  flex: none;
+  display: grid;
+  justify-items: end;
+  color: color-mix(in srgb, currentColor 68%, transparent);
+  font-size: 3.4cqw;
+  font-weight: 500;
+  line-height: 1.2;
+  text-align: right;
+}
+
+.ink-fill-links .sf-meta b {
+  color: currentColor;
+  font-weight: 650;
+}
+
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .ink-fill-links .sf {
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: var(--sf-stroke, 1.5px) currentColor;
+    background: linear-gradient(var(--sf-fill, currentColor) 0 0) no-repeat 0 0 / 0% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    transition-property: background-size;
+    transition-duration: var(--dur-base);
+    transition-timing-function: var(--ease-out);
+  }
+  /* sf-rise: fills from the bottom up, like a glass */
+  .ink-fill-links .sf-rise .sf,
+  .ink-fill-links .sf.sf-rise {
+    background-position: 0 100%;
+    background-size: 100% 0%;
+  }
+  .ink-fill-links .sf-host:hover .sf,
+  .ink-fill-links .sf-host:focus-visible .sf,
+  .ink-fill-links .sf-host[aria-current] .sf {
+    background-size: 100% 100%;
+  }
+}
+
+.ink-fill-links[data-solid="true"] .sf {
+  -webkit-text-fill-color: currentColor;
+  -webkit-text-stroke: 0;
+  background: none;
+}
+
+@media (forced-colors: active) {
+  .ink-fill-links .sf {
+    -webkit-text-fill-color: currentColor;
+    -webkit-text-stroke: 0;
+    background: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ink-fill-links .sf {
+    transition-duration: 0ms;
+  }
+
+  [data-preview-item] .ink-fill-links .sf {
+    transition-property: background-size !important;
+    transition-duration: var(--dur-base) !important;
+    transition-timing-function: var(--ease-out) !important;
+  }
+}

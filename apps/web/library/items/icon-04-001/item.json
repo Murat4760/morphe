@@ -1,0 +1,38 @@
+{
+  "id": "ICON-04-001",
+  "n": 191,
+  "name": "Hand-drawn artisan icons",
+  "kit": "ICON-04",
+  "category": "menu",
+  "slots": ["menu", "text", "button"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "matita/render.js",
+    "matita/pencil.js",
+    "matita/random.js",
+    "matita/defs.js",
+    "matita/aliases.js",
+    "matita/engine.js",
+    "matita/base.js",
+    "matita/all.js"
+  ],
+  "source": {
+    "repo": "https://github.com/matita-dev/icons",
+    "commit": "58f19645ac0e08534eb846ca159b813b4b688baa",
+    "path": "src/react/sketch-icon.js"
+  },
+  "licence": "MIT",
+  "goodFor": "Menu and restaurant feature icons that should feel drawn by hand rather than geometric or corporate.",
+  "changes": [
+    "Converted the upstream React sketch-icon module to TypeScript prop types while keeping its lookup, alias, seed and wobble logic.",
+    "Adjusted helper imports for the flat copied matita runtime.",
+    "Replaced the generated eager all.js with a lazy Proxy that draws each glyph from the unchanged upstream engine and definitions only when first requested, avoiding hundreds of generated copies while preserving the full name set.",
+    "Did not copy the optional upstream pencil.css texture layer; pencil rendering still uses the upstream multi-stroke pencil path data, without the stylesheet's paper-grain masks and layout defaults.",
+    "Added public SketchIconProvider/createSketchIcon and drawIcon re-exports for consumers of the copied runtime.",
+    "Added an eslint suppression for the upstream forwarded-ref factory pattern in matita/base.js."
+  ]
+}

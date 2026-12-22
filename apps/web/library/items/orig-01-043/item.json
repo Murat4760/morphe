@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-043",
+  "n": 487,
+  "name": "Timeout warning",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "timeout-warning.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "WCAG 2.2.1 timing adjustable",
+      "session timeout warning"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Warning guests before a long booking or enquiry form clears their entered details.",
+  "changes": []
+}

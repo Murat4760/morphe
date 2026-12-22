@@ -1,0 +1,39 @@
+{
+  "id": "ANIM-04-002",
+  "n": 188,
+  "name": "Booking and contact icons",
+  "kit": "ANIM-04",
+  "category": "booking",
+  "slots": ["booking", "nav", "button"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "calendar-clock.tsx",
+    "contact.tsx",
+    "phone.tsx",
+    "mail.tsx",
+    "make-icon.tsx",
+    "motions.ts",
+    "animate-icon.tsx",
+    "icon-context.ts",
+    "icon-trigger.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/FynexApp/icons",
+    "commit": "120ce7e7d20c97df7be25b5f0011ede48b0e506a",
+    "path": "src/icons/calendar-check.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "Booking, contact and opening-hours actions whose icons give a small confirmation movement on hover.",
+  "changes": [
+    "Adjusted relative imports for the flat item folder.",
+    "Copied the sibling calendar-clock, contact, phone and mail icon modules and re-exported them from component.tsx so the booking and contact family resolves as one item.",
+    "Added eslint suppressions for the upstream delayed-trigger state reset and cloned-child ref-forwarding patterns.",
+    "Made the copied runtime's reduced-motion checks preview-aware, so standalone reduced frames stay still while explicit Preview Play can animate."
+  ]
+}

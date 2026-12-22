@@ -1,0 +1,29 @@
+{
+  "id": "UI-20-020",
+  "n": 298,
+  "name": "Was and now tag",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": [
+    "menu"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/product-cards/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a short menu offer with a photograph, a saving tag and paired current and former prices.",
+  "changes": [
+    "Port the upstream HTML article to a React component with dish, image, saving and price props.",
+    "Require local image sources with explicit width and height instead of the remote upstream photograph.",
+    "Carry a meaningful image alt value instead of hard-coding the upstream decorative empty alt."
+  ]
+}

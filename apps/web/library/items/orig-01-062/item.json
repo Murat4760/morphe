@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-062",
+  "n": 506,
+  "name": "Past events strip",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["booking", "gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "past-events-strip.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "case study cards",
+      "paged carousel with counter"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact proof strip for private dining pages that shows the kinds of events a room has hosted.",
+  "changes": []
+}

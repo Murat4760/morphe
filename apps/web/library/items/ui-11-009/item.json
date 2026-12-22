@@ -1,0 +1,28 @@
+{
+  "id": "UI-11-009",
+  "n": 54,
+  "name": "Lens",
+  "kit": "UI-11",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "react-use-measure": "^2.1.7"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/lens.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Show the layers of a pastry without opening a second photo.",
+  "changes": [
+    "Handle pointer entry and movement for touch and mouse, allow arrow keys to move the lens and reset on blur.",
+    "Include units in motion template values so a zero coordinate is not dropped.",
+    "Make the magnified duplicate inert and hide it from assistive technology."
+  ]
+}

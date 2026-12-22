@@ -1,0 +1,25 @@
+{
+  "id": "UI-11-012",
+  "n": 78,
+  "name": "Magic card",
+  "kit": "UI-11",
+  "category": "menu",
+  "slots": ["menu", "gallery"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/magic-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Menu or special cards whose border glow follows the guest's pointer.",
+  "changes": [
+    "Moved pointer tracking to a native listener on the card root so non-bubbling local preview input can drive the same hover path without reaching window listeners."
+  ]
+}

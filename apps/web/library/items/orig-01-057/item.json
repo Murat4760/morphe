@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-057",
+  "n": 501,
+  "name": "Dish quote peek",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["menu", "reviews"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dish-quote-peek.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "inline expandable row",
+      "aria-describedby"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Menu rows where one short guest line can support a dish without taking permanent space.",
+  "changes": []
+}

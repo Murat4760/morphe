@@ -1,0 +1,39 @@
+{
+  "id": "UI-19-012",
+  "n": 350,
+  "name": "Checkable options menu",
+  "kit": "UI-19",
+  "category": "menu",
+  "slots": ["menu", "nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "button.tsx",
+    "dropdown-menu.tsx",
+    "menu-motion.css"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-371.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing one or two meal extras from a compact menu without leaving a booking or order screen.",
+  "changes": [
+    "Copy the upstream radix-ui button and dropdown-menu registry helpers beside the component and rewrite their local alias imports to the library cn helper.",
+    "Vendor only the enter and exit dropdown keyframes from tw-animate-css into menu-motion.css because that package is not installed; replace tw-animate-css utility classes with scoped animation longhands and keep the MIT notice.",
+    "Replace the four framework labels with two configurable restaurant extras, controlled by one checked-state record, and add configurable trigger, open, portal-container and content-style props for the bounded preview.",
+    "Set the dropdown root modal=false so the self-open grid card cannot apply document-wide modal side effects.",
+    "Expose the Portal container on DropdownMenuContent so the popup remains inside the item frame; the demo additionally zooms popup content to match its fixed design stage.",
+    "Expose Radix's runtime-supported onOpenAutoFocus hook and prevent only the initial default-open focus grab, preserving normal focus movement for later user-opened menus.",
+    "Give the trigger and checkbox rows 44px minimum heights.",
+    "Suppress menu enter and exit animation outside library previews under reduced motion while preserving explicit-preview playback."
+  ]
+}

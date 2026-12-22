@@ -1,0 +1,29 @@
+{
+  "id": "UI-07-025",
+  "n": 356,
+  "name": "Footer with signup",
+  "kit": "UI-07",
+  "category": "info",
+  "slots": ["footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["component.tsx", "base-ui/button.tsx", "base-ui/input.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/footer/footer-1/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant footer that combines visiting links with a menu update signup.",
+  "changes": [
+    "Copied the required base-ui input and button helpers beside the component and changed only their import paths from kit aliases to local paths.",
+    "Added the \"use client\" directive because the footer now uses React.useId for accessible form wiring.",
+    "Added a visible email label, input id, name, autocomplete, spellcheck, required and aria-describedby attributes, plus an optional onNewsletterSubmit callback; the upstream prevent-default behaviour remains.",
+    "Replaced transition-all in the button helper with explicit transition properties."
+  ]
+}

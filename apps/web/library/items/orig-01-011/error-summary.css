@@ -1,0 +1,182 @@
+.esf-root {
+  width: 100%;
+  height: 100%;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--esf-font-size, 16px);
+}
+
+.esf-card {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-rail);
+  border-bottom: 0.14em solid var(--color-rail);
+  border-radius: 0.32em;
+  background: var(--color-white);
+  padding: 0.38em 0.45em 0.4em;
+}
+
+.esf-top {
+  min-height: 3.35em;
+}
+
+.esf-ready,
+.esf-summary {
+  width: 100%;
+  min-height: 3.25em;
+  border: 1px solid var(--color-rail);
+  border-radius: 0.22em;
+  background: var(--color-paper);
+  padding: 0.3em 0.45em;
+}
+
+.esf-summary {
+  border-color: var(--color-ink);
+  box-shadow: inset 0.16em 0 0 var(--color-plate);
+}
+
+.esf-summary:focus {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.esf-kicker,
+.esf-summary-title {
+  color: var(--color-steel);
+  font-family: var(--font-mono);
+  font-size: 0.52em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.esf-booking {
+  margin-top: 0.12em;
+  font-size: 0.78em;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.esf-note {
+  margin-top: 0.1em;
+  color: var(--color-steel);
+  font-size: 0.57em;
+  line-height: 1.15;
+}
+
+.esf-error-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.15em 0.6em;
+  margin-top: 0.22em;
+  list-style: none;
+  padding: 0;
+}
+
+.esf-error-list a {
+  color: var(--color-ink);
+  font-size: 0.6em;
+  font-weight: 700;
+  line-height: 1.15;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+  overflow-wrap: break-word;
+}
+
+.esf-form {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4em;
+  margin-top: 0.38em;
+}
+
+.esf-field {
+  min-width: 0;
+  flex: 1 1 0;
+}
+
+.esf-field-phone {
+  flex-grow: 1.15;
+}
+
+.esf-control {
+  display: block;
+  min-height: 3.1em;
+  border: 1px solid var(--color-ink);
+  border-radius: 0.22em;
+  background: var(--color-white);
+  color: var(--color-ink);
+  cursor: text;
+  padding: 0.18em 0.42em 0.12em;
+}
+
+.esf-control:focus-within {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.esf-control:has([aria-invalid="true"]) {
+  border-color: var(--color-ink);
+  box-shadow: inset 0.14em 0 0 var(--color-plate);
+}
+
+.esf-label {
+  display: block;
+  color: var(--color-steel);
+  font-size: 0.58em;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.esf-input {
+  display: block;
+  width: 100%;
+  min-height: 1.45em;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 0.82em;
+  line-height: 1.2;
+  outline: none;
+  padding: 0;
+}
+
+.esf-field-error {
+  margin-top: 0.18em;
+  color: var(--color-ink);
+  font-size: 0.6em;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.esf-submit {
+  min-width: 5.2em;
+  min-height: 3.1em;
+  flex: none;
+  border: 1px solid var(--color-ink);
+  border-radius: 0.22em;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  cursor: pointer;
+  font-size: 0.62em;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0 0.55em;
+  transition-property: background-color, color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.esf-submit:hover {
+  background: var(--color-plate);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .esf-submit {
+    transition-property: none;
+  }
+}

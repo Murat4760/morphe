@@ -1,0 +1,26 @@
+{
+  "id": "UI-10-016",
+  "n": 300,
+  "name": "Canvas marquee sign",
+  "kit": "UI-10",
+  "category": "text",
+  "slots": ["hero", "text"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/lightboard.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short moving sign for a specials board, counter or hero strip.",
+  "changes": [
+    "Removed the duplicate unthrottled animation loop that advanced the marquee once per animation frame alongside the intended interval loop.",
+    "Added a paused prop that draws one complete frame without starting the animation loop, so callers can honor reduced motion.",
+    "Corrected the font scaler inversion so glyph cells render as bright text on inactive lights instead of dark text cut out of a fully lit field.",
+    "Added one inactive column between adjacent letters so short words remain readable instead of merging into a continuous blob."
+  ]
+}

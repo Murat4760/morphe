@@ -1,0 +1,24 @@
+{
+  "id": "UI-11-002",
+  "n": 17,
+  "name": "Highlighter",
+  "kit": "UI-11",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "rough-notation": "^0.5.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/highlighter.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "One or two marked words in a short headline or note, drawn on once when the text appears.",
+  "changes": []
+}

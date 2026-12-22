@@ -1,0 +1,21 @@
+{
+  "id": "UI-14-016",
+  "n": 325,
+  "name": "Sibling focus links",
+  "kit": "UI-14",
+  "category": "nav",
+  "slots": ["footer", "nav"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/navigation/sibling-focus-nav.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short footer or section navigation row where the active link should stand out without hiding the others.",
+  "changes": []
+}

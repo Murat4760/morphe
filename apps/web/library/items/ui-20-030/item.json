@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-030",
+  "n": 353,
+  "name": "Delivery choice rows",
+  "kit": "UI-20",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/radio-groups/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing one delivery speed for a restaurant pre-order with large native radio rows.",
+  "changes": [
+    "Ported the upstream fieldset, label and native radio markup to a React component with legend, name, options and selection props.",
+    "Changed the static checked attribute to controlled or uncontrolled React radio state and added a change callback.",
+    "Generated unique input IDs with useId so several copies can appear on one page.",
+    "Omitted the upstream page, script and stylesheet shell; no JavaScript is required for the radio rows themselves."
+  ]
+}

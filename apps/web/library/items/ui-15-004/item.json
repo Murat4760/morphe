@@ -1,0 +1,38 @@
+{
+  "id": "UI-15-004",
+  "n": 168,
+  "name": "Liquid glass carousel",
+  "kit": "UI-15",
+  "category": "3d",
+  "slots": [
+    "gallery",
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  },
+  "files": [
+    "component.tsx",
+    "webgl-error-boundary.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/liquid-glass-carousel.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant menu or gallery where guests move through featured dishes with a prominent glass-like 3D focus effect.",
+  "changes": [
+    "Rewired workspace imports to the library alias and the copied local WebGL error boundary.",
+    "Replaced hotlinked Unsplash default images with local library sample images.",
+    "Kept motion running in explicit library previews when reduced motion is requested, while standalone reduced-motion use remains still.",
+    "Made the title container-relative so it remains legible in small cards; the counter keeps its upstream full-height placement and the demo lifts it clear of the preview strip.",
+    "Stopped shader time and lens spin in the reduced-motion state.",
+    "Released the WebGL context with forceContextLoss before renderer disposal on unmount.",
+    "Raised the focused-photo close control to a 44px minimum hit target and renamed its label to Close photo as accessibility fixes."
+  ]
+}

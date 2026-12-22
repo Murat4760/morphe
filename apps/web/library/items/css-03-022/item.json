@@ -1,0 +1,26 @@
+{
+  "id": "CSS-03-022",
+  "n": 359,
+  "name": "Recipe shape wipe",
+  "kit": "CSS-03",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "shape-transition.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/shape-transition/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Moving between two or three recipe or preparation steps behind a solid wipe.",
+  "changes": [
+    "Port the upstream shape.js browser script into a React effect that keeps the same stack, cover, data-shape-go and aria-controls contract and removes its click listeners on unmount.",
+    "Copy the upstream cover markup and stylesheet while converting animation shorthand to longhands and defining the shared duration, easing and stagger tokens on .shape-stack.",
+    "Keep instant swaps under reduced motion outside the preview; inside an explicitly played preview, add a scoped class so the wipe can still be inspected.",
+    "Use two upstream recipe steps rather than the demo's three and shorten their demo copy so the card fits above the library control strip."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ANIM-03-009",
+  "n": 426,
+  "name": "Infinity loop loader",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": [
+    "wrapper",
+    "button"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "infinity.css"
+  ],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/infinity.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small booking or availability check that should stay calm while it loads.",
+  "changes": [
+    "Move the upstream inline keyframes and animation longhands into infinity.css.",
+    "Add a stable loading-ui-infinity class so the loader can be styled without relying on demo-only selectors.",
+    "Pause the loop for reduced-motion visitors while allowing explicit library preview playback.",
+    "Use a single ellipsis character in the accessible loading title."
+  ]
+}

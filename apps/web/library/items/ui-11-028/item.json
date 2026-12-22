@@ -1,0 +1,25 @@
+{
+  "id": "UI-11-028",
+  "n": 222,
+  "name": "Pin ripple",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["background", "location"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "ripple.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/ripple.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Concentric rings behind a small address pin in a find-us block.",
+  "changes": [
+    "Import ./ripple.css from component.tsx so the copied component carries its required animation.",
+    "Copy the theme animate-ripple definition as animation longhands because the keyframes live outside the upstream component file.",
+    "Re-enable the ripple inside an explicitly played reduced-motion preview while keeping the upstream motion-reduce still elsewhere."
+  ]
+}

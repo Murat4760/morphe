@@ -1,0 +1,99 @@
+/*
+ * paper-crumple: a note crumples into a ball and is thrown into a bin; restore plays it back.
+ * paper-crumple.js runs it with Web Animations: the note's outline (a clip-path polygon) folds in while it
+ * shrinks and turns, creases darken over it, a ball takes over and flies a real arc into the bin.
+ *   .crumple-board  the box the ball flies in (position: relative)
+ *   .crumple        a note;  .crumple-creases  its fold lines, shown as it crumples
+ *   .crumple-ball   the ball (an SVG, coloured by the note);  .crumple-bin  drawn over the ball
+ */
+.crumple-board { position: relative; }
+.crumple { position: relative; }
+.crumple-creases {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+  fill: none;
+  stroke: rgb(0 0 0 / .28);
+  stroke-width: 1.4;
+}
+.crumple-ball {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 2;
+  width: var(--crumple-ball, 56px);
+  height: var(--crumple-ball, 56px);
+  opacity: 0;
+  pointer-events: none;
+}
+.crumple-bin { position: relative; z-index: 3; }
+.crumple.is-gone { visibility: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  /* paper-crumple.js skips the crumple and the throw: the note is gone at once, and back at once */
+  .crumple-ball { display: none; }
+  [data-preview-item] .crumple-ball { display: block; }
+}
+
+/* Demo presentation copied from page.css and scoped to the React component. */
+.paper-crumple {
+  --pc-table: #ece6dc;
+  --pc-paper: #fffdf8;
+  --pc-ink: #2a251f;
+  --pc-mute: #6f675c;
+  --pc-line: #ddd4c6;
+  --pc-cork: #d6b98f;
+  width: min(620px, 100%); display: grid; gap: 14px; color: var(--pc-ink);
+}
+.paper-crumple .pc-kicker { font-size: 13px; font-weight: 600; color: var(--pc-mute); margin: 0; }
+.paper-crumple .pc-head h1 { font-size: 22px; margin: 2px 0 0; }
+.paper-crumple .pc-board {
+  --crumple-ball: 52px;
+  background: radial-gradient(rgb(0 0 0 / .07) 1px, transparent 1.5px) 0 0 / 7px 7px, var(--pc-cork);
+  border: 8px solid #9c7a50;
+  border-radius: 8px;
+  padding: 20px 18px 12px;
+  display: grid;
+  gap: 18px;
+}
+.paper-crumple .pc-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; list-style: none; margin: 0; padding: 0; }
+.paper-crumple .pc-notes li:nth-child(1) .pc-note { rotate: -2deg; }
+.paper-crumple .pc-notes li:nth-child(2) .pc-note { rotate: 1.5deg; }
+.paper-crumple .pc-note {
+  min-height: 150px;
+  padding: 14px 14px 12px;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 6px;
+  color: #2a251f;
+  box-shadow: 0 6px 10px -6px rgb(60 40 10 / .45);
+}
+.paper-crumple .pc-notes li:has(.is-gone) { outline: 2px dashed rgb(80 55 20 / .35); outline-offset: -2px; border-radius: 4px; }
+.paper-crumple .pc-yellow { background: #fbe77c; }
+.paper-crumple .pc-mint { background: #bfe8cf; }
+.paper-crumple .pc-tag { font-size: 11px; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; opacity: .6; margin: 0; }
+.paper-crumple .pc-text { font-size: 14.5px; font-weight: 550; line-height: 1.35; margin: 0; }
+.paper-crumple .pc-x {
+  justify-self: start; font: inherit; font-size: 12.5px; font-weight: 650; color: #2a251f; cursor: pointer;
+  background: rgb(255 255 255 / .45); border: 1px solid rgb(0 0 0 / .15); border-radius: 999px; padding: 4px 11px;
+}
+.paper-crumple .pc-x:focus-visible,
+.paper-crumple .pc-restore:focus-visible { outline: 2px solid #2a251f; outline-offset: 2px; }
+.paper-crumple .pc-foot { display: flex; align-items: flex-end; gap: 12px; min-height: 70px; }
+.paper-crumple .pc-say { flex: 1; font-size: 13.5px; font-weight: 600; color: #3d2f1b; background: rgb(255 253 248 / .8); border-radius: 6px; padding: 5px 10px; align-self: center; margin: 0; }
+.paper-crumple .pc-restore {
+  font: inherit; font-size: 13.5px; font-weight: 650; cursor: pointer; align-self: center;
+  background: var(--pc-paper); color: var(--pc-ink); border: 1px solid var(--pc-line); border-radius: 999px; padding: 7px 16px;
+}
+.paper-crumple .pc-restore[hidden] { display: none; }
+.paper-crumple .pc-bin {
+  width: 74px; height: 62px; flex: none;
+  clip-path: polygon(0 0, 100% 0, 88% 100%, 12% 100%);
+  background: repeating-linear-gradient(90deg, #4c535c 0 2px, transparent 2px 8px), repeating-linear-gradient(0deg, #4c535c 0 2px, #6e7680 2px 9px);
+  display: grid; place-items: center;
+}
+.paper-crumple .pc-rim { position: absolute; inset: 0 0 auto; height: 6px; background: #2f343a; }
+.paper-crumple .pc-count { position: relative; font-size: 13px; font-weight: 800; color: #fff; background: #2f343a; border-radius: 999px; min-width: 22px; padding: 1px 6px; text-align: center; margin-top: 8px; }

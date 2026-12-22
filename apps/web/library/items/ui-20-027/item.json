@@ -1,0 +1,23 @@
+{
+  "id": "UI-20-027",
+  "n": 339,
+  "name": "Course title rule",
+  "kit": "UI-20",
+  "category": "text",
+  "slots": ["text", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/dividers/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Separating menu courses with a left-aligned title and a fine rule.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with a title prop."
+  ]
+}

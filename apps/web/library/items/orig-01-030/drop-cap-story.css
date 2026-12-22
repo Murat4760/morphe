@@ -1,0 +1,107 @@
+.mo-dropcap {
+  --dropcap-lines: 3;
+  --dropcap-size: 4.1em;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.mo-dropcap * {
+  box-sizing: border-box;
+}
+
+@container (max-width: 299px) {
+  .mo-dropcap {
+    --dropcap-lines: 2;
+    --dropcap-size: 2.72em;
+  }
+}
+
+.mo-dropcap-card {
+  height: 100%;
+  padding: clamp(10px, 3.1cqw, 24px) clamp(10px, 3.4cqw, 26px) 58px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mo-dropcap-kicker {
+  margin: 0;
+  color: var(--color-steel);
+  font-family: var(--font-mono);
+  font-size: clamp(8px, 2.2cqw, 12px);
+  font-weight: 650;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.mo-dropcap-title {
+  margin: clamp(3px, 0.9cqw, 7px) 0 0;
+  max-width: 22ch;
+  font-family: var(--font-display);
+  font-size: clamp(18px, 6.4cqw, 38px);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.mo-dropcap-copy {
+  margin: clamp(8px, 2.5cqw, 20px) 0 0;
+  max-width: 62ch;
+  color: var(--color-ink);
+  font-size: clamp(11px, 3.8cqw, 21px);
+  line-height: 1.36;
+  text-wrap: pretty;
+}
+
+.mo-dropcap-copy::first-letter {
+  float: left;
+  margin: 0.08em 0.13em 0 0;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: var(--dropcap-size);
+  font-stretch: 118%;
+  font-weight: 800;
+  line-height: 0.76;
+}
+
+@supports (initial-letter: 3) {
+  .mo-dropcap-copy::first-letter {
+    float: none;
+    margin: 0 0.12em 0 0;
+    font-size: inherit;
+    line-height: inherit;
+    initial-letter: var(--dropcap-lines);
+  }
+}
+
+@supports (-webkit-initial-letter: 3) {
+  .mo-dropcap-copy::first-letter {
+    float: none;
+    margin: 0 0.12em 0 0;
+    font-size: inherit;
+    line-height: inherit;
+    -webkit-initial-letter: var(--dropcap-lines);
+  }
+}
+
+.mo-dropcap-lead {
+  font-variant-caps: small-caps;
+  font-weight: 720;
+  letter-spacing: 0.025em;
+}
+
+@container (min-width: 430px) {
+  .mo-dropcap-card {
+    justify-content: flex-start;
+  }
+
+  .mo-dropcap-copy {
+    max-width: 54ch;
+  }
+}

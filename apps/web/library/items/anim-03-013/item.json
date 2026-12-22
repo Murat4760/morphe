@@ -1,0 +1,25 @@
+{
+  "id": "ANIM-03-013",
+  "n": 443,
+  "name": "Ticket cursor blink",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "terminal.css"],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/terminal.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A terminal-style pending mark for a kitchen ticket, order transmission or booking check.",
+  "changes": [
+    "Move the injected keyframes into terminal.css and import that stylesheet from the component.",
+    "Replace the inline animation shorthand with animation longhands so reduced-motion and preview rules can control the cursor.",
+    "Hold the cursor solid under standalone reduced motion while allowing explicit library preview playback."
+  ]
+}

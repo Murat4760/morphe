@@ -1,0 +1,33 @@
+{
+  "id": "ANIM-03-010",
+  "n": 429,
+  "name": "Kitchen pass conveyor",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": [
+    "booking",
+    "button",
+    "wrapper"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "conveyor-loop.css"
+  ],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/conveyor-loop.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small kitchen or order status line where a calm text loader can sit beside real preparation details.",
+  "changes": [
+    "Move the upstream inline keyframes into conveyor-loop.css, import that stylesheet from the component, and split the animation shorthand into longhands.",
+    "Move the upstream inline backgroundColor into conveyor-loop.css and change its fallback from var(--mask-color, var(--background)) to var(--mask-color, var(--background, var(--color-white, #fff))).",
+    "Add preview-aware reduced-motion handling: standalone reduced motion holds the glyphs in a readable position along the track, while explicit Play in a preview can animate.",
+    "Add the \"use client\" directive and typed React imports required for the client-only React copy."
+  ]
+}

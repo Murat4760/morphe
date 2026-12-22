@@ -1,0 +1,32 @@
+{
+  "id": "UI-06-007",
+  "n": 370,
+  "name": "Social flip buttons",
+  "kit": "UI-06",
+  "category": "info",
+  "slots": ["footer", "button", "nav"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^14.14.0",
+    "react-icons": "^5.7.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx", "social-flip-button.css"],
+  "source": {
+    "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+    "commit": "bef59e3bc95ee6f4bc17376152e7ff9a567e567b",
+    "path": "src/components/ui/social-flip-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact row of contact and social links in a restaurant footer or contact block.",
+  "changes": [
+    "Copied the kit's two glass-border rules into a local stylesheet and imported it from the component so resolved copies keep their border.",
+    "Removed the unused isDark state and MutationObserver; the upstream dark classes already handle the theme.",
+    "Added an optional controlled hovered prop so demos and tests can drive the same flip state without synthetic window pointer events.",
+    "Made keyboard focus flip the group and show the same per-item tooltip as pointer hover, and added each item label as the link accessible name.",
+    "Stopped the border loop and made flips instant for standalone reduced-motion users while allowing an explicitly played library preview to animate."
+  ]
+}

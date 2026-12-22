@@ -1,0 +1,27 @@
+{
+  "id": "CSS-03-023",
+  "n": 369,
+  "name": "Film edge wash",
+  "kit": "CSS-03",
+  "category": "background",
+  "slots": ["background", "gallery"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "light-leak.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/light-leak/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Adding a warm film edge treatment to a restaurant photograph or gallery frame.",
+  "changes": [
+    "Ported the upstream section, figure, image and pause-label markup to a React wrapper with children, still state and class props.",
+    "Copied the light-leak stylesheet and split its animation shorthand into animation-name, duration, timing-function, iteration-count and direction longhands.",
+    "Defined the missing --ease-inout token locally with the value from the kit's tokens.css.",
+    "Kept the upstream reduced-motion still and added a scoped exception so an explicitly played library preview can animate.",
+    "Made the pause label optional when pauseLabel is null."
+  ]
+}

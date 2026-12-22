@@ -1,0 +1,21 @@
+{
+  "id": "UI-14-019",
+  "n": 358,
+  "name": "Zigzag paper edge",
+  "kit": "UI-14",
+  "category": "background",
+  "slots": ["background", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/background/zigzag.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Giving a short menu card or note a fine repeating paper edge.",
+  "changes": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "CSS-03-008",
+  "n": 248,
+  "name": "Ink batch stamp",
+  "kit": "CSS-03",
+  "category": "status",
+  "slots": ["menu", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "stamp.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/stamp/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Marking a bread batch, daily special or short-lived menu status with one ink-stamped time.",
+  "changes": [
+    "Copied the upstream stamp and stamp-ink keyframes and classes into the item stylesheet.",
+    "Converted animation shorthand declarations to longhands required by the library contract.",
+    "Scoped the shared motion token fallbacks onto the stamp component instead of relying on the kit demo tokens stylesheet.",
+    "Added seal typography and spacing from the upstream stamp demo, adapted for a bread batch card.",
+    "Kept the reduced-motion final state while allowing an explicitly started library preview to replay the stamp."
+  ]
+}

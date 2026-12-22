@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-036",
+  "n": 480,
+  "name": "Supplier trail",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["menu", "location"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "supplier-trail.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["farm-to-table provenance", "scroll-driven line drawing", "vertical timeline"]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact sourcing note that shows how far key ingredients travel without naming suppliers.",
+  "changes": []
+}

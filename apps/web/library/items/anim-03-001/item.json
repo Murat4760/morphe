@@ -1,0 +1,23 @@
+{
+  "id": "ANIM-03-001",
+  "n": 389,
+  "name": "Arc ring spinner",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": ["button", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/ring.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A booking or order action that needs a small pending state in the same colour as its label.",
+  "changes": [
+    "Pause the rotation under reduced motion while allowing an explicit library preview Play to run it."
+  ]
+}

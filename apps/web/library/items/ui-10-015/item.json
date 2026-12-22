@@ -1,0 +1,30 @@
+{
+  "id": "UI-10-015",
+  "n": 282,
+  "name": "Hand-drawn pointer",
+  "kit": "UI-10",
+  "category": "info",
+  "slots": [
+    "wrapper",
+    "booking"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/squiggle-arrow.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Pointing from a short group-booking note to the phone or booking control it explains.",
+  "changes": [
+    "Copied the upstream squiggly-arrow path data, direction rotations, variants, stroke props and SVG structure into the typed library component, adding only an optional title override so demo use can mark the decorative connector as hidden.",
+    "Mapped the upstream foreground colour token to the site's ink token.",
+    "Used the right direction at a responsive width that is 64px on a 280px-wide card in the demo and increased only the demo stroke width so the hand-drawn pointer remains clear in a compact card."
+  ]
+}

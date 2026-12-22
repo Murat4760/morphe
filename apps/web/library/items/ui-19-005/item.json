@@ -1,0 +1,35 @@
+{
+  "id": "UI-19-005",
+  "n": 246,
+  "name": "Quantity and unit pair",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "input.tsx",
+    "label.tsx",
+    "select-native.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-18.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Ordering a counted food item in pieces or trays without opening a separate quantity control.",
+  "changes": [
+    "Copy the upstream input, label and native select helpers beside the component and localize their registry imports.",
+    "Add the use client directive and expose label, field name, unit label, default quantity and unit list props.",
+    "Change the upstream domain text input to a numeric order quantity with autocomplete off, numeric input mode, a minimum of 1 and a default value.",
+    "Replace the domain suffix options with caller-supplied units and give the native select its own accessible label and name.",
+    "Raise the joined input and select to h-11 so both controls have a 44px target height."
+  ]
+}

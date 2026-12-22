@@ -1,0 +1,28 @@
+{
+  "id": "UI-03-024",
+  "n": 205,
+  "name": "Draped cloth",
+  "kit": "UI-03",
+  "category": "background",
+  "slots": [
+    "background",
+    "hero"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/drape-background.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A tactile table-linen hero background where one fabric surface can carry the whole first screen.",
+  "changes": [
+    "Throw a preview error when the WebGL context, drawing probe or shader renderer cannot be created instead of leaving a blank canvas."
+  ]
+}

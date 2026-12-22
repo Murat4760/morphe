@@ -1,0 +1,36 @@
+{
+  "id": "UI-06-004",
+  "n": 252,
+  "name": "Diagonal carousel",
+  "kit": "UI-06",
+  "category": "gallery",
+  "slots": [
+    "gallery",
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.84.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+    "commit": "bef59e3bc95ee6f4bc17376152e7ff9a567e567b",
+    "path": "src/components/ui/diagonal-carousel.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small menu or gallery carousel where dishes step along a diagonal rather than sliding in a flat row.",
+  "changes": [
+    "Wrapped the carousel in MotionConfig and added a reducedMotion override prop so reduced motion can be instant in standalone use but still run in an explicit library preview.",
+    "Lowered the enforced minimum slide size from 120px to 64px and raised the slide origin from 30 percent to 25 percent so compact cards can show the active dish without clipping.",
+    "Added optional intrinsic image width and height fields and wrote them to the img element.",
+    "Raised previous and next arrow hit targets from 36px to 44px and marked the chevron icons decorative."
+  ]
+}

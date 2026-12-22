@@ -1,0 +1,37 @@
+{
+  "id": "UI-14-015",
+  "n": 314,
+  "name": "Sideways action dial",
+  "kit": "UI-14",
+  "category": "nav",
+  "slots": [
+    "button",
+    "nav"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx",
+    "speed-dial.css"
+  ],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/navigation/speed-dial.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact floating action control on a restaurant page that opens a short sideways row for hours, menu or booking actions.",
+  "changes": [
+    "Include the upstream co-located speed-dial.css and replace its reduced-motion animation and transition shorthands with longhands.",
+    "Strengthen the reduced-motion item selector from .speed-dial-item to [data-direction] .speed-dial-item so it beats the direction-specific animation-name rules.",
+    "Add reduced-motion preview exemptions so an explicitly playing library preview still demonstrates the opening row and trigger rotation, including the full Tailwind transform, translate, scale and rotate transition list, while standalone reduced motion opens instantly.",
+    "Increase each action button from 40px to 44px square to meet the library touch-target minimum.",
+    "Set the demo direction to right and supply two local restaurant actions for hours and menu."
+  ]
+}

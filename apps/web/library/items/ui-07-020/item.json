@@ -1,0 +1,37 @@
+{
+  "id": "UI-07-020",
+  "n": 313,
+  "name": "Hero with preview card",
+  "kit": "UI-07",
+  "category": "gallery",
+  "slots": [
+    "hero",
+    "gallery"
+  ],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "logo-icon.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/hero/hero-21/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant landing hero where a photographic room or dish preview card can lead directly to the menu while the headline establishes the room.",
+  "changes": [
+    "Change the logo helper import from the kit alias to a local file and replace the Watermelon logo asset with a simple Morphe M site mark.",
+    "Keep the upstream nav, blurred photographic background, glow, staggered controls, drop-in headline letters, floating preview card and trust note unchanged.",
+    "Pass local library sample photographs in the demo so the preview makes no network request.",
+    "Wrap the demo in MotionConfig with preview-aware reduced-motion handling, skip all Motion animations in standalone reduced frames and use scoped demo sizing so the full-screen hero reads inside a small library frame.",
+    "Read Motion's reduced-motion configuration and skip the hidden entrance state when it is active, so standalone reduced motion mounts the hero in its final visible state while explicit preview playback keeps the entrance.",
+    "Add a previewImageAlt prop for the content photograph and pass alt text matching the local sample in the demo."
+  ]
+}

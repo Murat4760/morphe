@@ -1,0 +1,19 @@
+@keyframes stamp-ring-enter {
+  from {
+    opacity: 0;
+  }
+}
+
+.stamp-ring .animate-stamp-ring-enter {
+  animation-name: stamp-ring-enter;
+  animation-duration: var(--transition-length);
+  animation-timing-function: linear;
+  animation-delay: var(--delay);
+  animation-fill-mode: both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-ring:not([data-preview-item] *) .animate-stamp-ring-enter {
+    animation-name: none;
+  }
+}

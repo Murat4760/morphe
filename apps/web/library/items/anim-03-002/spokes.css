@@ -1,0 +1,5 @@
+@keyframes loading-ui-spokes-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

@@ -1,0 +1,29 @@
+@keyframes ripple {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(0.9);
+  }
+}
+
+@layer components {
+  .animate-ripple {
+    animation-name: ripple;
+    animation-duration: var(--duration, 2s);
+    animation-timing-function: ease;
+    animation-delay: calc(var(--i, 0) * 0.2s);
+    animation-iteration-count: infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-preview-item] .animate-ripple {
+    animation-name: ripple;
+    animation-duration: var(--duration, 2s);
+    animation-timing-function: ease;
+    animation-delay: calc(var(--i, 0) * 0.2s);
+    animation-iteration-count: infinite;
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "UI-20-025",
+  "n": 326,
+  "name": "Editable visit summary",
+  "kit": "UI-20",
+  "category": "booking",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/details-list/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a guest's booking details with a clear way to correct the date, time or party size.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with title, rows, edit label and onEdit props.",
+    "Changed the Edit action from a placeholder anchor to a button with a minimum height of 44px.",
+    "Added the \"use client\" directive because the action accepts an event handler."
+  ]
+}

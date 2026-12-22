@@ -1,0 +1,26 @@
+{
+  "id": "UI-13-008",
+  "n": 151,
+  "name": "Table",
+  "kit": "UI-13",
+  "category": "info",
+  "slots": [
+    "menu",
+    "wrapper"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/table.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact menu, allergen list, opening-hours table or price comparison.",
+  "changes": []
+}

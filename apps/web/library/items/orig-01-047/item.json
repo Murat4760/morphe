@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-047",
+  "n": 491,
+  "name": "Export queue progress",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "export-queue-progress.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "render queue",
+      "WAI-ARIA progressbar"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing restaurant promo exports as they finish one at a time, with a clear cancel path.",
+  "changes": []
+}

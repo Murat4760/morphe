@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-044",
+  "n": 488,
+  "name": "Glass or bottle toggle",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "glass-bottle-toggle.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "segmented control",
+      "unit price switch"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Switching a short drinks list between glass and bottle prices without hiding bottle-only drinks.",
+  "changes": []
+}

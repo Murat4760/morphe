@@ -1,0 +1,24 @@
+{
+  "id": "UI-03-039",
+  "n": 436,
+  "name": "Sundial shadow heading",
+  "kit": "UI-03",
+  "category": "text",
+  "slots": ["hero", "text"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/shadow-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short opening-hours or evening-service heading with quiet typographic shadow play.",
+  "changes": [
+    "Remove the upstream documentation demo shell and its unused useState import, keeping the ShadowText component.",
+    "Make reduced motion preview-aware, freeze reduced shadows at a readable after-noon angle, disable pointer-driven light in standalone reduced motion, and stop the clock interval for reduced stills."
+  ]
+}

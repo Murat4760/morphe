@@ -1,0 +1,29 @@
+{
+  "id": "UI-11-023",
+  "n": 106,
+  "name": "Orbiting circles",
+  "kit": "UI-11",
+  "category": "proof",
+  "slots": [
+    "gallery",
+    "hero"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "orbiting-circles.css"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/orbiting-circles.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Dish photos circling a central badge, for a brand or signature-dishes block.",
+  "changes": [
+    "Add orbiting-circles.css with the orbit keyframes and animate-orbit class from the kit's stylesheet, written with animation longhands and a reduced-motion rule, and import it from component.tsx."
+  ]
+}

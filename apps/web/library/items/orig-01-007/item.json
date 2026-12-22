@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-007",
+  "n": 451,
+  "name": "Cut approval sheet",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "cut-approval-sheet.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "review and approval workflow",
+      "radio group pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Collecting approve or needs-changes decisions on each cut before a restaurant promo is signed off.",
+  "changes": []
+}

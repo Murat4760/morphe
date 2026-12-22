@@ -1,0 +1,33 @@
+{
+  "id": "CSS-03-017",
+  "n": 319,
+  "name": "Swipe saved dishes",
+  "kit": "CSS-03",
+  "category": "menu",
+  "slots": [
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "swipe-row-actions.css",
+    "inbox.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/swipe-row-actions/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A short list of saved restaurant dishes where Archive and Delete stay hidden behind a touch swipe but remain available as plain buttons for mouse, keyboard and screen-reader users.",
+  "changes": [
+    "Port the upstream swipe row markup, stylesheet and swipe.js behaviour to a typed React component with restaurant dish data, live status text and a restore control.",
+    "Keep the pointer-drag physics, rubber-band ends, open-or-close snap thresholds, full-swipe archive, collapse animation, Escape and arrow-key handling, inert action buttons and no-JavaScript plain-button fallback structure.",
+    "Scope the upstream .swipe selectors under .swipe-inbox so several library items can coexist; copy the shared motion tokens onto the component root and read them from the row instead of document.documentElement.",
+    "Adapt the upstream demo-page inbox layout into inbox.css with container-relative type sizes, site colour tokens, a 44px round action button and no viewport breakpoints; hide the empty status line until the first action.",
+    "Expose optional item, heading, help, reduced-motion, opening and action-callback props; use React state only for count, status and restore while the copied motion code owns the row transforms."
+  ]
+}

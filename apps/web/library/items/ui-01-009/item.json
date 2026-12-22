@@ -1,0 +1,29 @@
+{
+  "id": "UI-01-009",
+  "n": 71,
+  "name": "Morphing dialog",
+  "kit": "UI-01",
+  "category": "menu",
+  "slots": ["menu", "gallery"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx", "useClickOutside.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/morphing-dialog.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Open a dish photo into a detail view with ingredients and a price.",
+  "changes": [
+    "Import the unchanged hooks/useClickOutside.tsx from the item folder.",
+    "Support a local portal target and apply the container className and style to keep overlays inside the preview.",
+    "Track the trigger for focus return and clean up scroll locking on close or unmount without locking the page for embedded dialogs.",
+    "Use a non-submit button named by its content and connect the dialog, title and description IDs to their ARIA references."
+  ]
+}

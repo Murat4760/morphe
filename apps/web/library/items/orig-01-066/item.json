@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-066",
+  "n": 510,
+  "name": "Safe-zone crop guides",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "safe-zone-crop-guides.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "title-safe and action-safe areas",
+      "social video aspect ratios"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Checking how one restaurant photo or promo frame survives vertical and square social crops.",
+  "changes": []
+}

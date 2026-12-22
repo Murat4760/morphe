@@ -1,0 +1,26 @@
+{
+  "id": "UI-03-006",
+  "n": 116,
+  "name": "Slot picker",
+  "kit": "UI-03",
+  "category": "proof",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/slot-picker.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A booking rail for choosing a time slot on a restaurant's open day.",
+  "changes": [
+    "Removed the remote DiceBear avatar overlay so only the host initials render without a network request."
+  ]
+}

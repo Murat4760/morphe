@@ -1,0 +1,30 @@
+{
+  "id": "UI-14-011",
+  "n": 268,
+  "name": "Slanted photo crop",
+  "kit": "UI-14",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/image/skew-image.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Giving one drink or dining-room photograph a small editorial slant on hover.",
+  "changes": [
+    "Added optional active and wrapperClassName props so the demo can hold the hover state and size the crop for its container.",
+    "Changed the empty interface to a type intersection for lint compatibility.",
+    "Replaced transition-all with the clip-path and scale properties used by the effect.",
+    "Disabled hover and held motion in standalone reduced-motion use while keeping the library preview's explicit Play exemption.",
+    "Required a local image through the existing img props; the demo supplies explicit width, height and alt text."
+  ]
+}

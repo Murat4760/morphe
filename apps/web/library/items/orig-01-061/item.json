@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-061",
+  "n": 505,
+  "name": "Printable menu sheet",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "printable-menu-sheet.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "print stylesheet",
+      "CSS @page rule"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant menu that guests can print as a clean one-page sheet.",
+  "changes": []
+}

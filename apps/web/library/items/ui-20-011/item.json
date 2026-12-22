@@ -1,0 +1,28 @@
+{
+  "id": "UI-20-011",
+  "n": 243,
+  "name": "Paired photo invitation",
+  "kit": "UI-20",
+  "category": "gallery",
+  "slots": ["hero", "gallery"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/ctas/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Pairing two food photos with one short invitation and a booking link.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with props for the copy, action and two photos.",
+    "Added w-full inside the text panel so the max-width measure fills the available column instead of shrinking to the longest word.",
+    "Replaced the remote upstream images with required local image sources, explicit width and height, and caller-supplied alt text.",
+    "Converted the responsive spacing, grid and image height variants from viewport breakpoints to container queries.",
+    "Moved the container element outside the responsive section so the ported container-query padding variants can match.",
+    "Replaced the upstream indigo palette with the library plate, ink, white and paper tokens."
+  ]
+}

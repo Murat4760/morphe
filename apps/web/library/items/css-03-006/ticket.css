@@ -1,0 +1,210 @@
+.tear-ticket {
+  container-type: inline-size;
+  width: 100%;
+  color: var(--color-ink);
+}
+
+.tear-ticket .tt {
+  --tt-paper: var(--color-white);
+  --tt-hole: rgb(20 24 26 / 0.3);
+  --tt-ring: var(--color-ink);
+  --tt-notch: 2.2cqw;
+  width: 100%;
+  filter: drop-shadow(0 1.3cqw 2cqw rgb(20 24 26 / 0.16));
+}
+
+.tear-ticket .num {
+  font-variant-numeric: tabular-nums;
+}
+
+.tear-ticket .tt-main {
+  position: relative;
+  display: grid;
+  gap: 1.2cqw;
+  padding: 2.8cqw 3.2cqw 9cqw;
+}
+
+.tear-ticket .tk-co {
+  color: var(--color-steel);
+  font-size: 3.8cqw;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.tear-ticket .tk-route {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.2cqw;
+  font-family: var(--font-display);
+  font-size: 5.8cqw;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+}
+
+.tear-ticket .tk-route svg {
+  width: 4.2cqw;
+  flex: none;
+  fill: none;
+  stroke: var(--color-steel);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tear-ticket .tk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8cqw 2.4cqw;
+}
+
+.tear-ticket .tk-grid dt {
+  color: var(--color-steel);
+  font-size: 3.8cqw;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.tear-ticket .tk-grid dd {
+  margin: 0;
+  font-size: 4.3cqw;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.tear-ticket .tk-ref {
+  color: var(--color-steel);
+  font-size: 3.8cqw;
+  line-height: 1.2;
+}
+
+.tear-ticket .tk-stamp {
+  position: absolute;
+  right: 3cqw;
+  bottom: 2.2cqw;
+  display: flex;
+  align-items: baseline;
+  gap: 1cqw;
+  padding: 0.8cqw 1.4cqw;
+  border: 0.35cqw solid var(--color-ink);
+  border-radius: 1cqw;
+  color: var(--color-ink);
+  font-size: 3.4cqw;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+  rotate: -5deg;
+  opacity: 0;
+}
+
+.tear-ticket .tk-stamp span {
+  font-size: 3.8cqw;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.tear-ticket .tt.is-torn .tk-stamp {
+  opacity: 0.9;
+  animation-name: tk-stamp;
+  animation-duration: 0.35s;
+  animation-timing-function: ease-in;
+  animation-fill-mode: both;
+}
+
+@keyframes tk-stamp {
+  from {
+    opacity: 0;
+    scale: 1.6;
+  }
+}
+
+.tear-ticket .tt-stub {
+  display: grid;
+  align-content: center;
+  gap: 0.7cqw;
+  width: 27%;
+  padding: 2.2cqw 2cqw 2.2cqw 2.8cqw;
+}
+
+.tear-ticket .tk-stub-t {
+  color: var(--color-steel);
+  font-size: 3.5cqw;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.tear-ticket .tk-stub-v {
+  font-family: var(--font-display);
+  font-size: 6.8cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.tear-ticket .tk-stub-l {
+  color: var(--color-steel);
+  font-size: 3.6cqw;
+  line-height: 1.15;
+}
+
+.tear-ticket .tk-stub-tear {
+  margin-top: 0.6cqw;
+  font-size: 3.5cqw;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.tear-ticket .tk-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2.4cqw;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 1.8cqw;
+}
+
+.tear-ticket .tk-status {
+  margin: 0;
+  color: var(--color-steel);
+  font-size: 3.8cqw;
+  line-height: 1.2;
+}
+
+.tear-ticket .tk-reset {
+  flex: none;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.8cqw 2.2cqw;
+  border: 1.5px solid var(--color-ink);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-ink);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.8cqw;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.tear-ticket .tk-reset:hover {
+  background: var(--color-plate);
+}
+
+.tear-ticket .tk-reset:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tear-ticket .tt.is-torn .tk-stamp {
+    animation-name: none;
+  }
+}

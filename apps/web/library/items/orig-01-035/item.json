@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-035",
+  "n": 479,
+  "name": "Message presets",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "message-presets.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["click-to-chat link", "quick reply chips"]
+  },
+  "licence": "MIT",
+  "goodFor": "A contact panel that helps a guest start a short booking question without typing it from scratch.",
+  "changes": []
+}

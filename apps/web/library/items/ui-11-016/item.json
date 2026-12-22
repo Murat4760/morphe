@@ -1,0 +1,23 @@
+{
+  "id": "UI-11-016",
+  "n": 97,
+  "name": "Blur fade",
+  "kit": "UI-11",
+  "category": "nav",
+  "slots": ["nav", "text", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/blur-fade.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small navigation group or headline that should settle in softly when the page opens.",
+  "changes": []
+}

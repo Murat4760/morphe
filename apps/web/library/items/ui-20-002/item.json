@@ -1,0 +1,37 @@
+{
+  "id": "UI-20-002",
+  "n": 176,
+  "name": "Order review",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": [
+    "menu",
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "vaul": "^1.1.2"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/carts/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests check dishes, quantities and allergens before sending a pre-order.",
+  "changes": [
+    "Ported the upstream cart rows and summary markup to a React component inside a vaul bottom drawer.",
+    "Replaced immediate removal with a timed undo window and a visible Undo status.",
+    "Replaced the checkout action with a WhatsApp order link and removed payment and delivery UI.",
+    "Changed the quantity input to labelled minus and plus buttons with a visible quantity.",
+    "Required local image sources with explicit width and height.",
+    "Added container confinement, compact sizing hooks and controlled or uncontrolled open state.",
+    "Sized the sheet proportionally when confined to an embedded container."
+  ]
+}

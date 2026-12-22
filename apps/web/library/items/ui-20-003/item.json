@@ -1,0 +1,31 @@
+{
+  "id": "UI-20-003",
+  "n": 195,
+  "name": "Room fact strip",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": [
+    "location",
+    "booking"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/cards/1.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact private-dining or room-hire card where capacity and floor size decide the enquiry.",
+  "changes": [
+    "Copied the HyperUI card structure, stretched link, focus outline, hover shadow and definition-list fact strip into a typed React component.",
+    "Replaced the remote Unsplash image with a local sample image and added explicit width and height attributes.",
+    "Parametrised the price, link text, href and three facts; the demo uses restaurant private-dining content.",
+    "The demo crops the image to a 60px band and tightens type and spacing so the whole card fits the library frame."
+  ]
+}

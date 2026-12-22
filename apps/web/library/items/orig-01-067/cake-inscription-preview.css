@@ -1,0 +1,271 @@
+.cake-inscription,
+.cake-inscription * {
+  box-sizing: border-box;
+}
+
+.cake-inscription {
+  container-type: inline-size;
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.25;
+}
+
+.cake-inscription__main {
+  display: grid;
+  grid-template-columns: 9.4em minmax(0, 1fr);
+  align-items: start;
+  gap: 0.75em;
+}
+
+.cake-inscription__preview {
+  display: block;
+  min-width: 0;
+}
+
+.cake-inscription__cake {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cake-inscription__edge {
+  fill: var(--color-white, #fff);
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 3.5;
+}
+
+.cake-inscription__top {
+  fill: var(--color-paper, #eef0ec);
+  stroke: var(--color-rail, #c9cec8);
+  stroke-width: 2;
+}
+
+.cake-inscription__inner {
+  fill: var(--color-white, #fff);
+  stroke: var(--color-rail, #c9cec8);
+  stroke-dasharray: 2.5 3.5;
+  stroke-width: 1.4;
+}
+
+.cake-inscription__piping {
+  fill: var(--color-white, #fff);
+  stroke: var(--color-steel, #5c666b);
+  stroke-width: 1.2;
+}
+
+.cake-inscription__copy {
+  animation-name: cake-inscription-copy-in;
+  animation-duration: 180ms;
+  animation-timing-function: ease-out;
+  animation-iteration-count: 1;
+}
+
+.cake-inscription__text {
+  fill: var(--color-ink, #14181a);
+  font-family: var(--font-display, inherit);
+  font-weight: 750;
+  letter-spacing: 0.01em;
+}
+
+.cake-inscription__flourish {
+  fill: none;
+  stroke: var(--color-steel, #5c666b);
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+
+.cake-inscription__plain {
+  display: block;
+  margin: 0.22em 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.67em;
+  line-height: 1.18;
+  overflow-wrap: anywhere;
+}
+
+.cake-inscription__controls {
+  display: grid;
+  min-width: 0;
+  gap: 0.5em;
+}
+
+.cake-inscription__sizes {
+  display: block;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cake-inscription__sizes legend {
+  display: block;
+  margin: 0 0 0.25em;
+  padding: 0;
+  font-size: 0.7em;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.cake-inscription__size-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25em;
+}
+
+.cake-inscription__size-option {
+  position: relative;
+  display: block;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.cake-inscription__size-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  overflow: hidden;
+}
+
+.cake-inscription__size-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 3.2em;
+  padding: 0.25em 0.15em;
+  border: 0.11em solid var(--color-ink, currentColor);
+  border-radius: 0.45em;
+  background: var(--color-white, #fff);
+  line-height: 1.05;
+  text-align: center;
+}
+
+.cake-inscription__size-option input:checked + .cake-inscription__size-box {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.cake-inscription__size-option input:focus-visible + .cake-inscription__size-box {
+  outline: 0.16em solid var(--color-ink, currentColor);
+  outline-offset: 0.12em;
+}
+
+.cake-inscription__size-name {
+  display: block;
+  font-size: 0.71em;
+  font-weight: 800;
+}
+
+.cake-inscription__size-price {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.66em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+}
+
+.cake-inscription__field-wrap {
+  display: block;
+  min-width: 0;
+}
+
+.cake-inscription__label {
+  display: block;
+  margin-bottom: 0.25em;
+  font-size: 0.7em;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.cake-inscription__field {
+  display: block;
+  width: 100%;
+  min-height: 2.9em;
+  padding: 0.32em 0.5em;
+  border: 0.12em solid var(--color-ink, currentColor);
+  border-radius: 0.45em;
+  background: var(--color-white, #fff);
+  color: var(--color-ink, currentColor);
+  font: inherit;
+  font-size: 0.82em;
+  line-height: 1.2;
+}
+
+.cake-inscription__field::placeholder {
+  color: var(--color-steel, #5c666b);
+  opacity: 1;
+}
+
+.cake-inscription__field[aria-invalid="true"] {
+  border-style: double;
+  border-width: 0.2em;
+}
+
+.cake-inscription__meta {
+  display: grid;
+  gap: 0.12em;
+  margin-top: 0.22em;
+}
+
+.cake-inscription__count,
+.cake-inscription__error {
+  display: block;
+  margin: 0;
+  font-size: 0.65em;
+  line-height: 1.15;
+}
+
+.cake-inscription__count {
+  color: var(--color-steel, #5c666b);
+  font-variant-numeric: tabular-nums;
+}
+
+.cake-inscription__count.is-over,
+.cake-inscription__error {
+  color: var(--color-ink, #14181a);
+  font-weight: 750;
+}
+
+.cake-inscription__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.24em 0.7em;
+  margin-top: 0.62em;
+  padding-top: 0.48em;
+  border-top: 0.09em solid var(--color-rail, #c9cec8);
+  color: var(--color-steel, #5c666b);
+  font-size: 0.64em;
+  line-height: 1.2;
+}
+
+.cake-inscription__facts span {
+  display: block;
+}
+
+@keyframes cake-inscription-copy-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@container (max-width: 13rem) {
+  .cake-inscription__main {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cake-inscription__preview {
+    width: 9.4em;
+    margin-inline: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cake-inscription__copy {
+    animation-name: none;
+  }
+}

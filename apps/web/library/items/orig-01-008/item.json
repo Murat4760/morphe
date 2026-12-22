@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-008",
+  "n": 452,
+  "name": "Arrival mode tabs",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "arrival-mode-tabs.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "WAI-ARIA tabs pattern",
+      "multimodal directions"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing concise walk, public transport, ferry and car directions without loading a map.",
+  "changes": []
+}

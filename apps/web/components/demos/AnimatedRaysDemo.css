@@ -1,0 +1,27 @@
+@keyframes demo-aurora {
+  from {
+    background-position: 50% 50%, 50% 50%;
+  }
+  to {
+    background-position: 350% 50%, 350% 50%;
+  }
+}
+
+.demo-rays {
+  --stripe-color: #ffffff;
+}
+
+.demo-rays .animate-aurora-bg {
+  animation: demo-aurora 60s linear infinite;
+  animation-play-state: paused;
+}
+
+.demo-rays[data-playing="true"] .animate-aurora-bg {
+  animation-play-state: running;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demo-rays .animate-aurora-bg {
+    animation: none;
+  }
+}

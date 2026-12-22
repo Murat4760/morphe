@@ -1,0 +1,31 @@
+{
+  "id": "UI-03-026",
+  "n": 249,
+  "name": "Ink in water",
+  "kit": "UI-03",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "hover",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/ink-background.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet hero background where a short restaurant promise appears as ink in water and can be stirred by the guest.",
+  "changes": [
+    "Kept the upstream WebGL2 fluid solver, shaders, interaction and idle sleep behaviour intact, extending only the first automatic run so loop recording captures the full effect.",
+    "Changed WebGL setup failure from a silent text fallback to render-time throws required by the library preview contract.",
+    "Replaced the upstream light and dark theme probes with the site's paper and ink tokens.",
+    "Removed the only responsive fallback text size because the library forbids viewport breakpoints.",
+    "Made reduced motion yield to an explicitly started library preview while standalone reduced-motion use remains a gathered still.",
+    "Released the WebGL context on unmount when the canvas is already disconnected."
+  ]
+}

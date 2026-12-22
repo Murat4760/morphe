@@ -1,0 +1,21 @@
+{
+  "id": "UI-14-018",
+  "n": 347,
+  "name": "Travelling double rule",
+  "kit": "UI-14",
+  "category": "text",
+  "slots": ["text", "footer"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/text/double-underline.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short hours, menu or visit link where a quiet underline should answer hover without taking over the page.",
+  "changes": []
+}

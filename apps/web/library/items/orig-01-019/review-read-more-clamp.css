@@ -1,0 +1,90 @@
+.review-read-more-clamp {
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.4;
+}
+
+.review-read-more-clamp__window {
+  position: relative;
+  overflow: hidden;
+  transition: max-height 240ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.review-read-more-clamp__window.is-measured {
+  max-height: var(--review-full-height);
+}
+
+.review-read-more-clamp__window.is-measured.is-clamped {
+  max-height: var(--review-collapsed-height);
+}
+
+.review-read-more-clamp__text {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.review-read-more-clamp__text.is-clamped {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: var(--review-lines);
+}
+
+.review-read-more-clamp__remainder {
+  border-radius: 0.2em;
+}
+
+.review-read-more-clamp__remainder:focus-visible {
+  outline: 0.14em solid var(--color-ink, currentColor);
+  outline-offset: 0.12em;
+}
+
+.review-read-more-clamp__fade {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1.7em;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--color-white, #fff) 72%);
+  pointer-events: none;
+}
+
+.review-read-more-clamp__button {
+  min-height: 2.75em;
+  margin-top: 0.5em;
+  padding: 0.3em 0.7em;
+  border: 0.12em solid var(--color-ink, currentColor);
+  border-radius: 0.45em;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9em;
+  font-weight: 700;
+  line-height: 1.1;
+  transition: background-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out;
+}
+
+.review-read-more-clamp__button:hover {
+  background: var(--color-plate, #f2c200);
+  color: var(--color-ink, #14181a);
+}
+
+.review-read-more-clamp__button:active {
+  transform: scale(0.98);
+}
+
+.review-read-more-clamp__mirror {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  pointer-events: none;
+  white-space: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .review-read-more-clamp__window,
+  .review-read-more-clamp__button {
+    transition: none;
+  }
+}

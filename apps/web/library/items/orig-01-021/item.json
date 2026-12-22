@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-021",
+  "n": 465,
+  "name": "Delivery area check",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "delivery-area-check.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "WAI-ARIA combobox pattern",
+      "delivery zone lookup"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests check a district for delivery before they start an order.",
+  "changes": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "UI-01-017",
+  "n": 111,
+  "name": "Morphing popover",
+  "kit": "UI-01",
+  "category": "proof",
+  "slots": ["booking", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx", "useClickOutside.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/morphing-popover.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small booking or menu detail that opens from a button and morphs into place.",
+  "changes": [
+    "Import the local useClickOutside helper instead of the kit path alias.",
+    "Type the useClickOutside ref as RefObject<T | null> for React 19 refs.",
+    "Annotate the default transition as Transition so the spring literal type checks under motion 14."
+  ]
+}

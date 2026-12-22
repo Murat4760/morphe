@@ -1,0 +1,234 @@
+.twr,
+.twr * {
+  box-sizing: border-box;
+}
+
+.twr {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 1.5% 2% 20%;
+  background:
+    linear-gradient(90deg, rgba(20, 24, 26, 0.025) 1px, transparent 1px) 0 0 / 12cqw 12cqw,
+    var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.twr__dialog {
+  width: 100%;
+  max-height: 100%;
+  padding: 2.2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.5cqw;
+  background: var(--color-white, #ffffff);
+  box-shadow: 0 1.2cqw 3cqw rgba(20, 24, 26, 0.12);
+}
+
+.twr__topline {
+  display: flex;
+  align-items: center;
+  gap: 2cqw;
+}
+
+.twr__count {
+  position: relative;
+  width: 12cqw;
+  height: 12cqw;
+  min-width: 42px;
+  min-height: 42px;
+  flex: none;
+}
+
+.twr__ring {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.twr__ring circle {
+  fill: none;
+  stroke-width: 7;
+}
+
+.twr__ringTrack {
+  stroke: var(--color-rail, #c9cec8);
+}
+
+.twr__ringProgress {
+  stroke: var(--color-plate, #f2c200);
+  stroke-linecap: round;
+  transition-property: stroke-dashoffset;
+  transition-duration: 880ms;
+  transition-timing-function: linear;
+}
+
+.twr__countText {
+  position: absolute;
+  inset: 16%;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--color-paper, #eef0ec);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  padding-top: 22%;
+}
+
+.twr__countText strong {
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.5cqw;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+.twr__countText span {
+  margin-left: 0.75cqw;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.4cqw;
+  font-weight: 700;
+}
+
+.twr__heading {
+  min-width: 0;
+  flex: 1;
+}
+
+.twr__eyebrow {
+  margin: 0 0 0.45cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.75cqw;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.twr__title {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.8cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.twr__description,
+.twr__cleared p {
+  margin: 1.3cqw 0 0;
+  font-size: 3.4cqw;
+  font-weight: 560;
+  line-height: 1.22;
+  text-wrap: pretty;
+}
+
+.twr__description strong {
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.twr__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1cqw;
+  margin-top: 1.4cqw;
+}
+
+.twr__button {
+  min-height: max(44px, 8.5cqw);
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.5cqw;
+  border: 0.32cqw solid var(--color-ink, #14181a);
+  border-radius: 0.9cqw;
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.2cqw;
+  font-weight: 760;
+  line-height: 1;
+  transition-property: background-color, color, transform;
+  transition-duration: 150ms, 150ms, 100ms;
+  transition-timing-function: ease-out, ease-out, ease-out;
+}
+
+.twr__button--primary {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.twr__button--primary:hover {
+  background: var(--color-plate, #f2c200);
+  color: var(--color-ink, #14181a);
+}
+
+.twr__button--quiet {
+  background: transparent;
+  color: var(--color-ink, #14181a);
+}
+
+.twr__button--quiet:hover {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.twr__button:active {
+  transform: scale(0.98);
+}
+
+.twr__cleared {
+  display: grid;
+  gap: 1.2cqw;
+}
+
+.twr__cleared .twr__button {
+  width: 100%;
+}
+
+.twr__srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .twr__ring {
+    display: none;
+  }
+
+  .twr__countText {
+    position: static;
+    display: inline-flex;
+    padding: 0;
+    background: transparent;
+  }
+
+  .twr__count {
+    width: auto;
+    height: auto;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .twr__ringProgress,
+  .twr__button {
+    transition-property: none !important;
+    transition-duration: 0ms !important;
+  }
+}

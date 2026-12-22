@@ -1,0 +1,23 @@
+{
+  "id": "UI-03-034",
+  "n": 396,
+  "name": "Cradle course letters",
+  "kit": "UI-03",
+  "category": "text",
+  "slots": ["hero", "text"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/cradle-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short playful heading for a tasting menu or evening service hero.",
+  "changes": [
+    "Make the reduced-motion check preview-aware so explicit preview playback can animate while standalone reduced-motion frames stay still."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-019",
+  "n": 463,
+  "name": "Review read-more clamp",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "review-read-more-clamp.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "CSS line-clamp",
+      "WAI-ARIA disclosure pattern",
+      "progressive disclosure"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Long guest reviews that should stay compact until a reader asks for the full text.",
+  "changes": []
+}

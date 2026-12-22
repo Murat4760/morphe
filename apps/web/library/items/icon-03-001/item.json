@@ -1,0 +1,24 @@
+{
+  "id": "ICON-03-001",
+  "n": 190,
+  "name": "Amenity feature icons",
+  "kit": "ICON-03",
+  "category": "info",
+  "slots": ["footer", "menu", "location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/phosphor-icons/core",
+    "commit": "2b75f3ad12b420c9504ef05df8d2564a28f8500e",
+    "path": "assets/duotone/wifi-high-duotone.svg"
+  },
+  "licence": "MIT",
+  "goodFor": "Restaurant information panels that list access, parking, family, dog, wifi and payment amenities as compact recognizable icons.",
+  "changes": [
+    "Converted the upstream SVG assets to React components with size, title and SVG prop forwarding.",
+    "Composed wifi-high with the car, wheelchair, baby, dog and credit-card duotone assets from the same upstream directory to make the amenity set useful as one item."
+  ]
+}

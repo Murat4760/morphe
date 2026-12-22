@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-006",
+  "n": 214,
+  "name": "Kitchen journal row",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["wrapper", "gallery"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/blog-cards/2.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Linking one short kitchen note or menu update with a small food photograph.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with content, link, date and local image props.",
+    "Replaced the remote Unsplash image with a required local image source and explicit width and height.",
+    "Changed the viewport sm row breakpoint to a 240px container query and made the row image width proportional to the card.",
+    "Added a reduced-motion transition override while keeping the upstream horizontal card markup and classes."
+  ]
+}

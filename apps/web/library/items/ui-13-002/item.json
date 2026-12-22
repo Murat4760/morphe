@@ -1,0 +1,33 @@
+{
+  "id": "UI-13-002",
+  "n": 124,
+  "name": "Field",
+  "kit": "UI-13",
+  "category": "booking",
+  "slots": [
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-label": "^2.1.21",
+    "@radix-ui/react-separator": "^1.2.4",
+    "class-variance-authority": "^0.7.1"
+  },
+  "files": [
+    "component.tsx",
+    "label.tsx",
+    "separator.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/field.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Laying out booking form labels, help text and errors in a consistent order.",
+  "changes": [
+    "Use local copies of the upstream label and separator helpers instead of the kit alias imports."
+  ]
+}

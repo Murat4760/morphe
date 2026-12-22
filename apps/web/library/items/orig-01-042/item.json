@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-042",
+  "n": 486,
+  "name": "Chalk lettering title",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "menu"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "chalk-lettering-title.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "SVG feTurbulence texture",
+      "chalkboard specials"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Giving a small specials board a hand-written chalk heading while keeping the text selectable.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-067",
+  "n": 511,
+  "name": "Cake inscription preview",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "cake-inscription-preview.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "SVG textPath",
+      "character counter"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A bakery or restaurant cake order form where the inscription limit depends on the chosen cake size.",
+  "changes": []
+}

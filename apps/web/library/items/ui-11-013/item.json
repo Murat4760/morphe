@@ -1,0 +1,31 @@
+{
+  "id": "UI-11-013",
+  "n": 79,
+  "name": "Bento grid",
+  "kit": "UI-11",
+  "category": "menu",
+  "slots": ["menu", "wrapper"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-icons": "^1.3.2",
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx", "button.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/bento-grid.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact grid of feature cards for menus, clubs and hire information.",
+  "changes": [
+    "Copied the kit's shadcn Button as button.tsx and pointed component.tsx imports at ./button, since @/components/ui/button does not exist here.",
+    "Dropped the unused rainbow button variants in button.tsx: they reference animate-rainbow keyframes that only exist in the kit's own Tailwind setup.",
+    "Reveal the desktop card action while the card has keyboard focus and darkened description text for contrast on white.",
+    "Use explicit transform, opacity and colour transition properties instead of transition-all."
+  ]
+}

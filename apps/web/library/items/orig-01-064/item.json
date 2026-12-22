@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-064",
+  "n": 508,
+  "name": "Data saver photo notice",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["gallery"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "data-saver-photo-notice.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "prefers-reduced-data media query",
+      "Save-Data client hint"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A photo-heavy section that should respect a guest’s reduced-data preference while keeping the choice clear.",
+  "changes": []
+}

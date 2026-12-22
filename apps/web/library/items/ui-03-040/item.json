@@ -1,0 +1,23 @@
+{
+  "id": "UI-03-040",
+  "n": 442,
+  "name": "Signal glitch heading",
+  "kit": "UI-03",
+  "category": "text",
+  "slots": ["hero", "text"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/glitch-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short restaurant special or menu heading that can carry a sharp broken-signal accent.",
+  "changes": [
+    "Pass the component root into each reduced-motion check and exempt explicit library previews, so standalone reduced-motion frames stay still while preview Play can animate."
+  ]
+}

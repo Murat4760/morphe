@@ -1,0 +1,26 @@
+{
+  "id": "UI-11-033",
+  "n": 309,
+  "name": "Pulsing call button",
+  "kit": "UI-11",
+  "category": "nav",
+  "slots": ["button", "nav"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "pulsating-button.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/pulsating-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Drawing attention to one phone or booking action without adding another page element.",
+  "changes": [
+    "Copied the upstream button and its documented keyframes into the item, importing the CSS from the component.",
+    "Renamed the generated animation utilities and keyframes because Tailwind already owns animate-pulse; otherwise its opacity pulse overrides the Magic UI box-shadow pulse outside the original registry theme.",
+    "Added a default type=\"button\" while still allowing callers to override it.",
+    "Added the library reduced-motion rule: standalone reduced-motion frames render a still button, while an explicit preview Play can animate."
+  ]
+}

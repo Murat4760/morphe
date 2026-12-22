@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-023",
+  "n": 315,
+  "name": "Star review stack",
+  "kit": "UI-20",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/testimonials/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact stack of starred guest reviews near the booking section.",
+  "changes": [
+    "Ported the upstream HTML example to a React component while keeping its list, card, star and badge markup.",
+    "Moved review text, ratings and verification state into props so restaurant content can be supplied.",
+    "Render the five repeated star icons from a short helper instead of repeating static SVG markup.",
+    "Changed the verification wording from purchase to booking."
+  ]
+}

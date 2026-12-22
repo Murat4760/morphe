@@ -1,0 +1,45 @@
+{
+  "id": "UI-16-009",
+  "n": 409,
+  "name": "Marble noise field",
+  "kit": "UI-16",
+  "category": "background",
+  "slots": [
+    "background",
+    "menu"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/diffuse.ts",
+    "lib/dither/fill.tsx",
+    "lib/dither/glsl.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/pattern.tsx",
+    "lib/dither/shader.tsx",
+    "lib/dither/style.ts",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/noise-field.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet marble-grain background behind a short menu or story panel.",
+  "changes": [
+    "Point dither-core imports at local relative files so the copied item is self-contained.",
+    "Package the registry dither tokens as dither-tokens.css with site-token fallbacks and import it from the component.",
+    "Replace upstream toSorted with spread-plus-sort in lib/dither/shader.tsx for the ES2022 Vite target.",
+    "Cap the shader device pixel ratio at 2.",
+    "Throw a preview error when WebGL or shader setup fails instead of leaving only the fallback."
+  ]
+}

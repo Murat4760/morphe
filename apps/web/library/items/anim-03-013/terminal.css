@@ -1,0 +1,29 @@
+@keyframes loading-ui-terminal-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+@layer components {
+  .loading-ui-terminal-cursor {
+    animation-name: loading-ui-terminal-blink;
+    animation-duration: var(--duration, 1s);
+    animation-timing-function: step-end;
+    animation-iteration-count: infinite;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-ui-terminal-cursor {
+    animation-name: none;
+  }
+
+  [data-preview-item] .loading-ui-terminal-cursor {
+    animation-name: loading-ui-terminal-blink;
+  }
+}

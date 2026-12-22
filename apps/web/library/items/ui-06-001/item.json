@@ -1,0 +1,34 @@
+{
+  "id": "UI-06-001",
+  "n": 162,
+  "name": "Testimonials card",
+  "kit": "UI-06",
+  "category": "proof",
+  "slots": [
+    "reviews"
+  ],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.84.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+    "commit": "bef59e3bc95ee6f4bc17376152e7ff9a567e567b",
+    "path": "src/components/ui/testimonials-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact rotating set of restaurant guest comments with food or dining room photographs.",
+  "changes": [
+    "Made the two-column grid apply at container width rather than the browser md breakpoint, reduced its horizontal gap, and removed the fixed text-area minimum height so the component fits small library cards and client phones.",
+    "Added an optional alt field for item images so callers can describe the photograph instead of using the reviewer name.",
+    "Replaced transition-all with explicit color transitions and added explicit image dimensions through optional item fields."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "UI-20-032",
+  "n": 368,
+  "name": "Native dish suggestions",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/selects/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests type or choose a dish from the browser's native suggestion list.",
+  "changes": [
+    "Ported the upstream datalist example to a reusable React component with label, placeholder, options, name and controlled or uncontrolled value props.",
+    "Converted HTML attributes to JSX props and changed the small-text breakpoint from the viewport to a container query.",
+    "Kept the upstream visible label, text input, hidden native picker indicator, custom chevron and datalist option markup.",
+    "Added a meaningful input name and autocomplete off by default for a non-authentication field.",
+    "Omitted the upstream datalist name attribute because React's DOM types do not support it; the input keeps its name."
+  ]
+}

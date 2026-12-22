@@ -1,0 +1,23 @@
+.kinetic-text .is-demo-hover {
+  padding-inline: var(--hover-padding);
+  font-weight: 900;
+  -webkit-text-stroke-color: currentcolor;
+  -webkit-text-stroke-width: calc(var(--text-stroke-width) * 2);
+}
+
+.kinetic-text .is-demo-hover + span,
+.kinetic-text span:has(+ span.is-demo-hover) {
+  padding-inline: var(--hover-padding);
+  font-weight: 600;
+}
+
+.kinetic-text .is-demo-hover + span + span,
+.kinetic-text span:has(+ span + span.is-demo-hover) {
+  font-weight: 400;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kinetic-text > span {
+    transition-duration: 0s !important;
+  }
+}

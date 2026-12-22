@@ -1,0 +1,137 @@
+.safe-zone-crop-guides,
+.safe-zone-crop-guides * {
+  box-sizing: border-box;
+}
+
+.safe-zone-crop-guides {
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.2;
+}
+
+.safe-zone-crop-guides__toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55em;
+  margin-bottom: 0.55em;
+}
+
+.safe-zone-crop-guides__group {
+  display: flex;
+  min-width: 0;
+  gap: 0.28em;
+}
+
+.safe-zone-crop-guides__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.55em;
+  padding: 0.2em 0.58em;
+  border: 0.11em solid var(--color-ink, currentColor);
+  border-radius: 0.45em;
+  background: var(--color-white, #fff);
+  color: var(--color-ink, currentColor);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78em;
+  font-weight: 750;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.safe-zone-crop-guides__button:hover,
+.safe-zone-crop-guides__button[data-selected="true"] {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.safe-zone-crop-guides__stage {
+  position: relative;
+  display: block;
+  width: min(100%, 22em);
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 0.12em solid var(--color-ink, #14181a);
+  border-radius: 0.5em;
+  background: var(--color-rail, #c9cec8);
+}
+
+.safe-zone-crop-guides__image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.safe-zone-crop-guides__overlay {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  font-family: inherit;
+}
+
+.safe-zone-crop-guides__shade {
+  fill: var(--color-ink, #14181a);
+  opacity: 0.44;
+}
+
+.safe-zone-crop-guides__crop {
+  fill: none;
+  stroke: var(--color-white, #fff);
+  stroke-width: 0.6;
+  vector-effect: non-scaling-stroke;
+}
+
+.safe-zone-crop-guides__safe {
+  fill: none;
+  stroke-width: 0.42;
+  vector-effect: non-scaling-stroke;
+}
+
+.safe-zone-crop-guides__safe--action {
+  stroke: var(--color-white, #fff);
+  stroke-dasharray: 1.7 1.2;
+}
+
+.safe-zone-crop-guides__safe--title {
+  stroke: var(--color-ink, #14181a);
+  stroke-dasharray: 0.7 0.8;
+}
+
+.safe-zone-crop-guides__caption-band {
+  fill: var(--color-ink, #14181a);
+  opacity: 0.48;
+}
+
+.safe-zone-crop-guides__caption-line {
+  stroke: var(--color-white, #fff);
+  stroke-width: 0.36;
+  vector-effect: non-scaling-stroke;
+}
+
+.safe-zone-crop-guides__label {
+  fill: var(--color-white, #fff);
+  font-size: 3.55px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  paint-order: stroke;
+  stroke: rgba(20, 24, 26, 0.82);
+  stroke-width: 0.5px;
+}
+
+.safe-zone-crop-guides__label--caption {
+  font-size: 3.25px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .safe-zone-crop-guides__button {
+    transition: none;
+  }
+}

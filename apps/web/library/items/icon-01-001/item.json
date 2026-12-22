@@ -1,0 +1,28 @@
+{
+  "id": "ICON-01-001",
+  "n": 186,
+  "name": "Diet badges",
+  "kit": "ICON-01",
+  "category": "menu",
+  "slots": ["menu", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["LICENSE-erudus.md", "assets.ts", "artwork.tsx", "component.tsx"],
+  "source": {
+    "repo": "https://github.com/Erudus/erudus-icons",
+    "commit": "7e25e14a09b1aa0af4f85dc69ebfb03ff99480b7",
+    "path": "src/svg/circle-vegan.svg"
+  },
+  "licence": "MIT",
+  "goodFor": "Menu keys and dish cards that need written vegan or vegetarian badges, with halal or kosher shown only when certification is explicitly supplied.",
+  "changes": [
+    "Embedded only the approved circle-vegan, circle-vegetarian, circle-halal and circle-kosher artwork; coeliac, low-gluten and free-from files remain excluded because they imply different certified claims.",
+    "Kept the Erudus path geometry and group transforms unchanged, removing only XML declarations, Illustrator comments, root ids and non-rendering root attributes and changing the root fill to currentColor.",
+    "Packaged the exact upstream MIT licence as LICENSE-erudus.md.",
+    "Built a React text-first badge API around the static SVG data: written names are primary, artwork is aria-hidden and optional, and entries dedupe in a fixed vegan, vegetarian, halal, kosher order.",
+    "Halal and kosher render only when the certified prop is true for that diet; uncertified entries are omitted rather than shown as unverified claims.",
+    "Demo copy explicitly says the certification is demo data; there is no animation or reduced-motion variant."
+  ]
+}

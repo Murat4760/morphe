@@ -1,0 +1,30 @@
+{
+  "id": "UI-10-004",
+  "n": 57,
+  "name": "Three d carousel",
+  "kit": "UI-10",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/three-d-carousel.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Let diners turn a ring of dish photos and open one for a closer look.",
+  "changes": [
+    "Accept photos with alt text instead of hard-coded remote placeholders, type the animation controls and remove debug logging and unused masks.",
+    "Size the cylinder, faces and perspective by container, hide mirrored backs and keep the enlarged image inside the gallery using theme colors.",
+    "Constrain dragging to rotation, apply each drag delta once and ignore the click generated on drag release.",
+    "Fade the overlay without scaling its parent from zero or delaying the photo so shared images stay visible inside the card.",
+    "Use buttons for photos and dismissal, bring focused faces forward, restore focus, support Escape and disable inertia, blur and zoom with reduced motion.",
+    "Require photo dimensions, render them on both carousel and enlarged images, and move focus to the close button only behind a fine-pointer guard."
+  ]
+}

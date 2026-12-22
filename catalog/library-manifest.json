@@ -1,0 +1,3989 @@
+{
+  "note": "Append only. n and id are permanent.",
+  "count": 409,
+  "items": [
+    {
+      "n": 12,
+      "id": "UI-01-001",
+      "name": "Text effect",
+      "kit": "UI-01",
+      "category": "text",
+      "upstream": "text-effect"
+    },
+    {
+      "n": 13,
+      "id": "UI-01-002",
+      "name": "Text loop",
+      "kit": "UI-01",
+      "category": "text",
+      "upstream": "text-loop"
+    },
+    {
+      "n": 14,
+      "id": "UI-01-003",
+      "name": "Text roll",
+      "kit": "UI-01",
+      "category": "text",
+      "upstream": "text-roll"
+    },
+    {
+      "n": 15,
+      "id": "UI-01-004",
+      "name": "Text shimmer",
+      "kit": "UI-01",
+      "category": "text",
+      "upstream": "text-shimmer"
+    },
+    {
+      "n": 16,
+      "id": "UI-11-001",
+      "name": "Text animate",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "text-animate"
+    },
+    {
+      "n": 17,
+      "id": "UI-11-002",
+      "name": "Highlighter",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "highlighter"
+    },
+    {
+      "n": 18,
+      "id": "UI-11-003",
+      "name": "Line shadow text",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "line-shadow-text"
+    },
+    {
+      "n": 19,
+      "id": "UI-11-004",
+      "name": "Word rotate",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "word-rotate"
+    },
+    {
+      "n": 20,
+      "id": "UI-14-001",
+      "name": "Mask reveal up",
+      "kit": "UI-14",
+      "category": "text",
+      "upstream": "mask-reveal-up"
+    },
+    {
+      "n": 32,
+      "id": "UI-11-005",
+      "name": "Flickering grid",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "flickering-grid"
+    },
+    {
+      "n": 33,
+      "id": "UI-11-006",
+      "name": "Particles",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "particles"
+    },
+    {
+      "n": 34,
+      "id": "UI-11-007",
+      "name": "Retro grid",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "retro-grid"
+    },
+    {
+      "n": 35,
+      "id": "UI-11-008",
+      "name": "Dot pattern",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "dot-pattern"
+    },
+    {
+      "n": 36,
+      "id": "UI-10-001",
+      "name": "Hero dithering",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "hero-dithering"
+    },
+    {
+      "n": 37,
+      "id": "UI-10-002",
+      "name": "Hero liquid metal",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "hero-liquid-metal"
+    },
+    {
+      "n": 38,
+      "id": "UI-10-003",
+      "name": "Bg animated gradient",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "bg-animated-gradient"
+    },
+    {
+      "n": 39,
+      "id": "UI-03-001",
+      "name": "Background paths",
+      "kit": "UI-03",
+      "category": "background",
+      "upstream": "background-paths"
+    },
+    {
+      "n": 40,
+      "id": "UI-03-002",
+      "name": "Shape hero",
+      "kit": "UI-03",
+      "category": "background",
+      "upstream": "shape-hero"
+    },
+    {
+      "n": 52,
+      "id": "UI-01-005",
+      "name": "Image comparison",
+      "kit": "UI-01",
+      "category": "gallery",
+      "upstream": "image-comparison"
+    },
+    {
+      "n": 53,
+      "id": "UI-01-006",
+      "name": "Carousel",
+      "kit": "UI-01",
+      "category": "gallery",
+      "upstream": "carousel"
+    },
+    {
+      "n": 54,
+      "id": "UI-11-009",
+      "name": "Lens",
+      "kit": "UI-11",
+      "category": "gallery",
+      "upstream": "lens"
+    },
+    {
+      "n": 55,
+      "id": "UI-11-010",
+      "name": "Pixel image",
+      "kit": "UI-11",
+      "category": "gallery",
+      "upstream": "pixel-image"
+    },
+    {
+      "n": 56,
+      "id": "UI-11-011",
+      "name": "Hero video dialog",
+      "kit": "UI-11",
+      "category": "gallery",
+      "upstream": "hero-video-dialog"
+    },
+    {
+      "n": 57,
+      "id": "UI-10-004",
+      "name": "Three d carousel",
+      "kit": "UI-10",
+      "category": "gallery",
+      "upstream": "three-d-carousel"
+    },
+    {
+      "n": 58,
+      "id": "UI-10-005",
+      "name": "Feature carousel",
+      "kit": "UI-10",
+      "category": "gallery",
+      "upstream": "feature-carousel"
+    },
+    {
+      "n": 59,
+      "id": "UI-03-003",
+      "name": "Lightbox grid",
+      "kit": "UI-03",
+      "category": "gallery",
+      "upstream": "lightbox-grid"
+    },
+    {
+      "n": 60,
+      "id": "UI-14-002",
+      "name": "Image carousel",
+      "kit": "UI-14",
+      "category": "gallery",
+      "upstream": "image-carousel"
+    },
+    {
+      "n": 69,
+      "id": "UI-01-007",
+      "name": "Accordion",
+      "kit": "UI-01",
+      "category": "menu",
+      "upstream": "accordion"
+    },
+    {
+      "n": 70,
+      "id": "UI-01-008",
+      "name": "Animated background",
+      "kit": "UI-01",
+      "category": "menu",
+      "upstream": "animated-background"
+    },
+    {
+      "n": 71,
+      "id": "UI-01-009",
+      "name": "Morphing dialog",
+      "kit": "UI-01",
+      "category": "menu",
+      "upstream": "morphing-dialog"
+    },
+    {
+      "n": 72,
+      "id": "UI-01-010",
+      "name": "Transition panel",
+      "kit": "UI-01",
+      "category": "menu",
+      "upstream": "transition-panel"
+    },
+    {
+      "n": 73,
+      "id": "UI-01-011",
+      "name": "Tilt",
+      "kit": "UI-01",
+      "category": "menu",
+      "upstream": "tilt"
+    },
+    {
+      "n": 76,
+      "id": "UI-10-006",
+      "name": "Expandable card",
+      "kit": "UI-10",
+      "category": "menu",
+      "upstream": "expandable-card"
+    },
+    {
+      "n": 77,
+      "id": "UI-10-007",
+      "name": "Direction aware tabs",
+      "kit": "UI-10",
+      "category": "menu",
+      "upstream": "direction-aware-tabs"
+    },
+    {
+      "n": 78,
+      "id": "UI-11-012",
+      "name": "Magic card",
+      "kit": "UI-11",
+      "category": "menu",
+      "upstream": "magic-card"
+    },
+    {
+      "n": 79,
+      "id": "UI-11-013",
+      "name": "Bento grid",
+      "kit": "UI-11",
+      "category": "menu",
+      "upstream": "bento-grid"
+    },
+    {
+      "n": 80,
+      "id": "UI-03-004",
+      "name": "Card flip",
+      "kit": "UI-03",
+      "category": "menu",
+      "upstream": "card-flip"
+    },
+    {
+      "n": 92,
+      "id": "UI-01-012",
+      "name": "In view",
+      "kit": "UI-01",
+      "category": "nav",
+      "upstream": "in-view"
+    },
+    {
+      "n": 93,
+      "id": "UI-01-013",
+      "name": "Magnetic",
+      "kit": "UI-01",
+      "category": "nav",
+      "upstream": "magnetic"
+    },
+    {
+      "n": 94,
+      "id": "UI-01-014",
+      "name": "Scroll progress",
+      "kit": "UI-01",
+      "category": "nav",
+      "upstream": "scroll-progress"
+    },
+    {
+      "n": 95,
+      "id": "UI-11-014",
+      "name": "Shimmer button",
+      "kit": "UI-11",
+      "category": "nav",
+      "upstream": "shimmer-button"
+    },
+    {
+      "n": 96,
+      "id": "UI-11-015",
+      "name": "Interactive hover button",
+      "kit": "UI-11",
+      "category": "nav",
+      "upstream": "interactive-hover-button"
+    },
+    {
+      "n": 97,
+      "id": "UI-11-016",
+      "name": "Blur fade",
+      "kit": "UI-11",
+      "category": "nav",
+      "upstream": "blur-fade"
+    },
+    {
+      "n": 98,
+      "id": "UI-11-017",
+      "name": "Border beam",
+      "kit": "UI-11",
+      "category": "nav",
+      "upstream": "border-beam"
+    },
+    {
+      "n": 99,
+      "id": "UI-03-005",
+      "name": "Morphic navbar",
+      "kit": "UI-03",
+      "category": "nav",
+      "upstream": "morphic-navbar"
+    },
+    {
+      "n": 100,
+      "id": "UI-10-008",
+      "name": "Family drawer",
+      "kit": "UI-10",
+      "category": "nav",
+      "upstream": "family-drawer"
+    },
+    {
+      "n": 101,
+      "id": "UI-11-018",
+      "name": "Marquee",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "marquee"
+    },
+    {
+      "n": 102,
+      "id": "UI-11-019",
+      "name": "Number ticker",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "number-ticker"
+    },
+    {
+      "n": 103,
+      "id": "UI-11-020",
+      "name": "Avatar circles",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "avatar-circles"
+    },
+    {
+      "n": 104,
+      "id": "UI-11-021",
+      "name": "Globe",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "globe"
+    },
+    {
+      "n": 105,
+      "id": "UI-11-022",
+      "name": "Dotted map",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "dotted-map"
+    },
+    {
+      "n": 106,
+      "id": "UI-11-023",
+      "name": "Orbiting circles",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "orbiting-circles"
+    },
+    {
+      "n": 107,
+      "id": "UI-11-024",
+      "name": "Animated list",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "animated-list"
+    },
+    {
+      "n": 108,
+      "id": "UI-11-025",
+      "name": "Confetti",
+      "kit": "UI-11",
+      "category": "proof",
+      "upstream": "confetti"
+    },
+    {
+      "n": 109,
+      "id": "UI-01-015",
+      "name": "Infinite slider",
+      "kit": "UI-01",
+      "category": "proof",
+      "upstream": "infinite-slider"
+    },
+    {
+      "n": 110,
+      "id": "UI-01-016",
+      "name": "Sliding number",
+      "kit": "UI-01",
+      "category": "proof",
+      "upstream": "sliding-number"
+    },
+    {
+      "n": 111,
+      "id": "UI-01-017",
+      "name": "Morphing popover",
+      "kit": "UI-01",
+      "category": "proof",
+      "upstream": "morphing-popover"
+    },
+    {
+      "n": 116,
+      "id": "UI-03-006",
+      "name": "Slot picker",
+      "kit": "UI-03",
+      "category": "proof",
+      "upstream": "slot-picker"
+    },
+    {
+      "n": 117,
+      "id": "UI-03-007",
+      "name": "Location picker",
+      "kit": "UI-03",
+      "category": "proof",
+      "upstream": "location-picker"
+    },
+    {
+      "n": 118,
+      "id": "UI-03-008",
+      "name": "Stay picker",
+      "kit": "UI-03",
+      "category": "proof",
+      "upstream": "stay-picker"
+    },
+    {
+      "n": 119,
+      "id": "UI-03-009",
+      "name": "Seat map",
+      "kit": "UI-03",
+      "category": "proof",
+      "upstream": "seat-map"
+    },
+    {
+      "n": 121,
+      "id": "UI-13-001",
+      "name": "Calendar",
+      "kit": "UI-13",
+      "category": "booking",
+      "upstream": "src/components/ui/calendar.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 123,
+      "id": "UI-03-010",
+      "name": "Tip selector",
+      "kit": "UI-03",
+      "category": "booking",
+      "upstream": "components/kokonutui/tip-selector.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 124,
+      "id": "UI-13-002",
+      "name": "Field",
+      "kit": "UI-13",
+      "category": "booking",
+      "upstream": "src/components/ui/field.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 129,
+      "id": "UI-13-003",
+      "name": "Input",
+      "kit": "UI-13",
+      "category": "booking",
+      "upstream": "src/components/ui/input.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 130,
+      "id": "UI-13-004",
+      "name": "Textarea",
+      "kit": "UI-13",
+      "category": "booking",
+      "upstream": "src/components/ui/textarea.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 132,
+      "id": "UI-03-011",
+      "name": "Smooth drawer",
+      "kit": "UI-03",
+      "category": "booking",
+      "upstream": "components/kokonutui/smooth-drawer.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 133,
+      "id": "UI-10-010",
+      "name": "Wizard expandable",
+      "kit": "UI-10",
+      "category": "booking",
+      "upstream": "apps/www/registry/default/ui/wizard-expandable.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 134,
+      "id": "UI-07-001",
+      "name": "Enquiry form",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/blocks/contact (compact enquiry form, see scout-b row 4)",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 135,
+      "id": "UI-15-001",
+      "name": "Autocomplete",
+      "kit": "UI-15",
+      "category": "booking",
+      "upstream": "packages/ui/src/components/autocomplete",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 136,
+      "id": "UI-07-002",
+      "name": "Option picker",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/animated-components (OptionPicker, see scout-b row 23)",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 138,
+      "id": "UI-03-012",
+      "name": "Promise toast",
+      "kit": "UI-03",
+      "category": "status",
+      "upstream": "components/kokonutui/promise-toast.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 139,
+      "id": "UI-13-005",
+      "name": "Empty",
+      "kit": "UI-13",
+      "category": "status",
+      "upstream": "src/components/ui/empty.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 140,
+      "id": "UI-03-013",
+      "name": "Stacked empty state",
+      "kit": "UI-03",
+      "category": "status",
+      "upstream": "components/kokonutui/stacked-empty-state.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 141,
+      "id": "UI-13-006",
+      "name": "Skeleton",
+      "kit": "UI-13",
+      "category": "status",
+      "upstream": "src/components/ui/skeleton.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 142,
+      "id": "UI-13-007",
+      "name": "Alert",
+      "kit": "UI-13",
+      "category": "status",
+      "upstream": "src/components/ui/alert.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 144,
+      "id": "ANIM-01-001",
+      "name": "Thinking orb",
+      "kit": "ANIM-01",
+      "category": "status",
+      "upstream": "src/ThinkingOrb.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 146,
+      "id": "UI-07-003",
+      "name": "Contact cards",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/contact (contact methods cards, see scout-b row 1)",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 147,
+      "id": "UI-07-004",
+      "name": "Footer",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/footer/footer-5/index.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 149,
+      "id": "UI-07-005",
+      "name": "FAQ",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/faq/faq-5/index.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 150,
+      "id": "UI-14-003",
+      "name": "Calendar event",
+      "kit": "UI-14",
+      "category": "info",
+      "upstream": "animata/widget/calendar-event.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 151,
+      "id": "UI-13-008",
+      "name": "Table",
+      "kit": "UI-13",
+      "category": "info",
+      "upstream": "src/components/ui/table.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 152,
+      "id": "UI-13-009",
+      "name": "Badge",
+      "kit": "UI-13",
+      "category": "info",
+      "upstream": "src/components/ui/badge.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 154,
+      "id": "UI-07-006",
+      "name": "Announcement bar",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/announcement (announcement 4, see scout-b row 17)",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 155,
+      "id": "UI-03-015",
+      "name": "Page flip menu",
+      "kit": "UI-03",
+      "category": "menu",
+      "upstream": "components/kokonutui/page-flip.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 156,
+      "id": "UI-03-016",
+      "name": "Add to cart button",
+      "kit": "UI-03",
+      "category": "menu",
+      "upstream": "components/kokonutui/cart-button.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 157,
+      "id": "UI-03-017",
+      "name": "Action search bar",
+      "kit": "UI-03",
+      "category": "menu",
+      "upstream": "components/kokonutui/action-search-bar.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 158,
+      "id": "UI-13-010",
+      "name": "Navigation menu",
+      "kit": "UI-13",
+      "category": "nav",
+      "upstream": "src/components/ui/navigation-menu.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 159,
+      "id": "UI-13-011",
+      "name": "Split showcase",
+      "kit": "UI-13",
+      "category": "nav",
+      "upstream": "src/components/block/split-showcase.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 161,
+      "id": "UI-03-018",
+      "name": "Helpful rating",
+      "kit": "UI-03",
+      "category": "proof",
+      "upstream": "components/kokonutui/helpful-rating.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 162,
+      "id": "UI-06-001",
+      "name": "Testimonials card",
+      "kit": "UI-06",
+      "category": "proof",
+      "upstream": "src/components/ui/testimonials-card.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 163,
+      "id": "UI-06-002",
+      "name": "Interactive book",
+      "kit": "UI-06",
+      "category": "3d",
+      "upstream": "src/components/ui/interactive-book.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 167,
+      "id": "UI-15-003",
+      "name": "Reflection carousel",
+      "kit": "UI-15",
+      "category": "3d",
+      "upstream": "packages/ui/src/components/3d-reflection (see scout-b row 29)",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 168,
+      "id": "UI-15-004",
+      "name": "Liquid glass carousel",
+      "kit": "UI-15",
+      "category": "3d",
+      "upstream": "packages/ui/src/components/liquid-glass (see scout-b row 30)",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 169,
+      "id": "UI-15-005",
+      "name": "Image ripple",
+      "kit": "UI-15",
+      "category": "3d",
+      "upstream": "packages/ui/src/components/image-ripple-effect (see scout-b row 31)",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 174,
+      "id": "UI-19-001",
+      "name": "Appointment picker",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-505.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 175,
+      "id": "UI-20-001",
+      "name": "Staff directory",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/team-sections/1.html",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 176,
+      "id": "UI-20-002",
+      "name": "Order review",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/marketing/carts/2.html",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 177,
+      "id": "UI-14-004",
+      "name": "Event timeline",
+      "kit": "UI-14",
+      "category": "info",
+      "upstream": "animata/list/animatedtimeline.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 178,
+      "id": "UI-21-001",
+      "name": "Sticky story",
+      "kit": "UI-21",
+      "category": "gallery",
+      "upstream": "library/effects/StickyStorytelling.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 179,
+      "id": "CSS-03-001",
+      "name": "Menu filter chips",
+      "kit": "CSS-03",
+      "category": "menu",
+      "upstream": "patterns/filter-chips/style.css",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 180,
+      "id": "UI-16-001",
+      "name": "Dithered print photo",
+      "kit": "UI-16",
+      "category": "gallery",
+      "upstream": "components/dithercn/dither-image.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 181,
+      "id": "VGPU-01-001",
+      "name": "Food photo finish",
+      "kit": "VGPU-01",
+      "category": "gallery",
+      "upstream": "apps/docs/registry/filmic-tone-curves/filmic-tone-curves.ts",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 182,
+      "id": "VGPU-01-002",
+      "name": "Liquid menu cards",
+      "kit": "VGPU-01",
+      "category": "menu",
+      "upstream": "apps/docs/registry/examples/liquid-layout/liquid-cards.tsx",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 183,
+      "id": "VGPU-01-003",
+      "name": "Honey pour",
+      "kit": "VGPU-01",
+      "category": "3d",
+      "upstream": "apps/docs/registry/examples/honey-pancakes/scene.ts",
+      "added": "2026-12-18"
+    },
+    {
+      "n": 184,
+      "id": "ANIM-04-001",
+      "name": "Icon motion runtime",
+      "kit": "ANIM-04",
+      "category": "nav",
+      "upstream": "src/make-icon.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 185,
+      "id": "DATA-01-001",
+      "name": "Allergen badges and legend",
+      "kit": "DATA-01",
+      "category": "menu",
+      "upstream": "data/allergens.json",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 186,
+      "id": "ICON-01-001",
+      "name": "Diet badges",
+      "kit": "ICON-01",
+      "category": "menu",
+      "upstream": "src/svg/circle-vegan.svg",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 187,
+      "id": "ICON-02-001",
+      "name": "Social and review link icons",
+      "kit": "ICON-02",
+      "category": "info",
+      "upstream": "icons/outline/brand-instagram.svg",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 188,
+      "id": "ANIM-04-002",
+      "name": "Booking and contact icons",
+      "kit": "ANIM-04",
+      "category": "booking",
+      "upstream": "src/icons/calendar-check.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 189,
+      "id": "UI-22-001",
+      "name": "State morph icons",
+      "kit": "UI-22",
+      "category": "nav",
+      "upstream": "registry/components/icon-morph/icon-morph.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 190,
+      "id": "ICON-03-001",
+      "name": "Amenity feature icons",
+      "kit": "ICON-03",
+      "category": "info",
+      "upstream": "assets/duotone/wifi-high-duotone.svg",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 191,
+      "id": "ICON-04-001",
+      "name": "Hand-drawn artisan icons",
+      "kit": "ICON-04",
+      "category": "menu",
+      "upstream": "src/react/sketch-icon.js",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 192,
+      "id": "UI-03-021",
+      "name": "Kitchen transcript",
+      "kit": "UI-03",
+      "category": "text",
+      "upstream": "components/kokonutui/synced-transcript.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 193,
+      "id": "UI-03-022",
+      "name": "Package explorer",
+      "kit": "UI-03",
+      "category": "menu",
+      "upstream": "components/kokonutui/stack-panel.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 194,
+      "id": "UI-03-023",
+      "name": "Reservation pass",
+      "kit": "UI-03",
+      "category": "booking",
+      "upstream": "components/kokonutui/boarding-pass.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 195,
+      "id": "UI-20-003",
+      "name": "Room fact strip",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/cards/1.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 196,
+      "id": "CSS-03-002",
+      "name": "Fold-out directions",
+      "kit": "CSS-03",
+      "category": "info",
+      "upstream": "patterns/panel-map-fold/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 197,
+      "id": "UI-07-007",
+      "name": "Split button",
+      "kit": "UI-07",
+      "category": "nav",
+      "upstream": "src/data/contents/animated-components/split-button/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 199,
+      "id": "UI-14-005",
+      "name": "Turn instruction widget",
+      "kit": "UI-14",
+      "category": "info",
+      "upstream": "animata/widget/direction-card.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 200,
+      "id": "UI-19-002",
+      "name": "Weekday availability row",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-149.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 201,
+      "id": "UI-21-002",
+      "name": "Coffee grind price sheet",
+      "kit": "UI-21",
+      "category": "menu",
+      "upstream": "library/pricing/MenuPricing.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 202,
+      "id": "UI-20-004",
+      "name": "Destination postcard",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/cards/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 203,
+      "id": "UI-11-027",
+      "name": "Paper grain",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "apps/www/registry/magicui/noise-texture.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 204,
+      "id": "UI-10-011",
+      "name": "Next special ballot",
+      "kit": "UI-10",
+      "category": "proof",
+      "upstream": "apps/www/registry/default/ui/choice-poll.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 205,
+      "id": "UI-03-024",
+      "name": "Draped cloth",
+      "kit": "UI-03",
+      "category": "background",
+      "upstream": "components/kokonutui/drape-background.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 206,
+      "id": "CSS-03-003",
+      "name": "Window hours neon",
+      "kit": "CSS-03",
+      "category": "info",
+      "upstream": "patterns/light-open-sign/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 207,
+      "id": "UI-07-008",
+      "name": "Stacked list",
+      "kit": "UI-07",
+      "category": "menu",
+      "upstream": "src/data/contents/animated-components/list-stack/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 209,
+      "id": "UI-20-005",
+      "name": "Workshop date tile",
+      "kit": "UI-20",
+      "category": "booking",
+      "upstream": "public/examples/marketing/cards/6.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 211,
+      "id": "UI-14-006",
+      "name": "Kitchen note widget",
+      "kit": "UI-14",
+      "category": "info",
+      "upstream": "animata/widget/notes.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 212,
+      "id": "UI-06-003",
+      "name": "Tap to reveal",
+      "kit": "UI-06",
+      "category": "menu",
+      "upstream": "src/components/ui/tap-reveal.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 213,
+      "id": "CSS-03-004",
+      "name": "Concertina link strip",
+      "kit": "CSS-03",
+      "category": "nav",
+      "upstream": "patterns/panel-shutter-menu/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 214,
+      "id": "UI-20-006",
+      "name": "Kitchen journal row",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/blog-cards/2.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 215,
+      "id": "UI-07-009",
+      "name": "Category grid",
+      "kit": "UI-07",
+      "category": "menu",
+      "upstream": "src/data/contents/animated-components/collection-grid-disclosure/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 216,
+      "id": "UI-19-003",
+      "name": "Nested catering choices",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-148.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 217,
+      "id": "UI-21-003",
+      "name": "Sleeved photo albums",
+      "kit": "UI-21",
+      "category": "gallery",
+      "upstream": "library/micro-interactions/PhotoSleeves.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 219,
+      "id": "UI-01-018",
+      "name": "Glow behind",
+      "kit": "UI-01",
+      "category": "nav",
+      "upstream": "components/core/glow-effect.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 220,
+      "id": "UI-13-012",
+      "name": "Raised button",
+      "kit": "UI-13",
+      "category": "nav",
+      "upstream": "src/components/ui/raised-button.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 221,
+      "id": "UI-20-007",
+      "name": "Photo essay cover",
+      "kit": "UI-20",
+      "category": "gallery",
+      "upstream": "public/examples/marketing/blog-cards/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 222,
+      "id": "UI-11-028",
+      "name": "Pin ripple",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "apps/www/registry/magicui/ripple.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 223,
+      "id": "CSS-03-005",
+      "name": "Trifold set menus",
+      "kit": "CSS-03",
+      "category": "menu",
+      "upstream": "patterns/panel-trifold-pricing/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 224,
+      "id": "UI-14-007",
+      "name": "Guest reply preview",
+      "kit": "UI-14",
+      "category": "proof",
+      "upstream": "animata/card/card-comment.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 225,
+      "id": "UI-10-012",
+      "name": "Notched dish photo",
+      "kit": "UI-10",
+      "category": "gallery",
+      "upstream": "apps/www/registry/default/ui/cutout-card.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 226,
+      "id": "UI-07-010",
+      "name": "Frequency selector",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/animated-components/frequency-selector/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 227,
+      "id": "UI-20-008",
+      "name": "Tagged story digest",
+      "kit": "UI-20",
+      "category": "text",
+      "upstream": "public/examples/marketing/blog-cards/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 228,
+      "id": "UI-03-025",
+      "name": "Halftone dots",
+      "kit": "UI-03",
+      "category": "background",
+      "upstream": "components/kokonutui/halftone-background.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 230,
+      "id": "CSS-03-006",
+      "name": "Tearable class ticket",
+      "kit": "CSS-03",
+      "category": "booking",
+      "upstream": "patterns/tear-ticket/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 231,
+      "id": "UI-19-004",
+      "name": "Service window select",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-191.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 232,
+      "id": "UI-21-004",
+      "name": "Drag-through tile wall",
+      "kit": "UI-21",
+      "category": "gallery",
+      "upstream": "library/interactions/FisheyeGrid.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 233,
+      "id": "UI-20-009",
+      "name": "Guide entry card",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/blog-cards/6.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 234,
+      "id": "UI-07-011",
+      "name": "Voucher code field",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/animated-components/licence-key/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 235,
+      "id": "UI-14-008",
+      "name": "Question to answer tile",
+      "kit": "UI-14",
+      "category": "text",
+      "upstream": "animata/card/swap-text-card.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 237,
+      "id": "UI-20-010",
+      "name": "Offset tasting invitation",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/ctas/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 238,
+      "id": "UI-11-029",
+      "name": "Awning stripes",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "apps/www/registry/magicui/striped-pattern.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 239,
+      "id": "CSS-03-007",
+      "name": "Peel-back special",
+      "kit": "CSS-03",
+      "category": "menu",
+      "upstream": "patterns/sticker-peel/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 240,
+      "id": "UI-10-013",
+      "name": "Guest speech balloon",
+      "kit": "UI-10",
+      "category": "proof",
+      "upstream": "apps/www/registry/default/ui/speech-bubble.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 242,
+      "id": "UI-07-012",
+      "name": "Labelled progress",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/animated-components/labeled-progress-indicator/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 243,
+      "id": "UI-20-011",
+      "name": "Paired photo invitation",
+      "kit": "UI-20",
+      "category": "gallery",
+      "upstream": "public/examples/marketing/ctas/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 245,
+      "id": "UI-14-009",
+      "name": "Twin photo booth",
+      "kit": "UI-14",
+      "category": "gallery",
+      "upstream": "animata/image/photo-booth.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 246,
+      "id": "UI-19-005",
+      "name": "Quantity and unit pair",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-18.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 247,
+      "id": "UI-21-005",
+      "name": "Pinned horizontal exhibit",
+      "kit": "UI-21",
+      "category": "gallery",
+      "upstream": "library/effects/HorizontalPinGallery.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 248,
+      "id": "CSS-03-008",
+      "name": "Ink batch stamp",
+      "kit": "CSS-03",
+      "category": "status",
+      "upstream": "patterns/stamp/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 249,
+      "id": "UI-03-026",
+      "name": "Ink in water",
+      "kit": "UI-03",
+      "category": "background",
+      "upstream": "components/kokonutui/ink-background.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 250,
+      "id": "UI-20-012",
+      "name": "Amenities square",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/feature-grids/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 251,
+      "id": "UI-07-013",
+      "name": "QR reveal",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/animated-components/show-qr/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 252,
+      "id": "UI-06-004",
+      "name": "Diagonal carousel",
+      "kit": "UI-06",
+      "category": "gallery",
+      "upstream": "src/components/ui/diagonal-carousel.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 254,
+      "id": "CSS-03-009",
+      "name": "Double door reveal",
+      "kit": "CSS-03",
+      "category": "info",
+      "upstream": "patterns/panel-door-reveal/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 255,
+      "id": "UI-20-013",
+      "name": "Numbered pickup guide",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/feature-grids/5.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 256,
+      "id": "UI-11-030",
+      "name": "Meteor streaks",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "apps/www/registry/magicui/meteors.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 257,
+      "id": "UI-14-010",
+      "name": "Opening photo jacket",
+      "kit": "UI-14",
+      "category": "gallery",
+      "upstream": "animata/image/tilted-cover.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 258,
+      "id": "UI-07-014",
+      "name": "Ruler picker",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/animated-components/fractional-picker/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 259,
+      "id": "UI-19-006",
+      "name": "Request character budget",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-74.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 260,
+      "id": "UI-21-006",
+      "name": "Seven-photo pullback",
+      "kit": "UI-21",
+      "category": "gallery",
+      "upstream": "library/effects/ZoomParallax.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 261,
+      "id": "UI-20-014",
+      "name": "Address and hours footer",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/footers/5.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 262,
+      "id": "UI-10-014",
+      "name": "Draft completion track",
+      "kit": "UI-10",
+      "category": "status",
+      "upstream": "apps/www/registry/default/ui/halo-progress.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 263,
+      "id": "CSS-03-010",
+      "name": "Pull-cord lighting",
+      "kit": "CSS-03",
+      "category": "nav",
+      "upstream": "patterns/light-pull-cord/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 265,
+      "id": "UI-01-019",
+      "name": "Edge blur",
+      "kit": "UI-01",
+      "category": "gallery",
+      "upstream": "components/core/progressive-blur.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 266,
+      "id": "UI-13-013",
+      "name": "Parallax slider",
+      "kit": "UI-13",
+      "category": "gallery",
+      "upstream": "src/components/block/parallax-slider.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 267,
+      "id": "UI-20-015",
+      "name": "Legal return strip",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/footers/6.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 268,
+      "id": "UI-14-011",
+      "name": "Slanted photo crop",
+      "kit": "UI-14",
+      "category": "gallery",
+      "upstream": "animata/image/skew-image.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 269,
+      "id": "UI-07-015",
+      "name": "Tooltip icon bar",
+      "kit": "UI-07",
+      "category": "nav",
+      "upstream": "src/data/contents/animated-components/tooltip-navbar/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 270,
+      "id": "UI-03-027",
+      "name": "Rainy window",
+      "kit": "UI-03",
+      "category": "background",
+      "upstream": "components/kokonutui/rain-glass-background.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 271,
+      "id": "CSS-03-011",
+      "name": "Roast dial",
+      "kit": "CSS-03",
+      "category": "menu",
+      "upstream": "patterns/form-rotary-knob/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 273,
+      "id": "UI-20-016",
+      "name": "Centred links header",
+      "kit": "UI-20",
+      "category": "nav",
+      "upstream": "public/examples/marketing/headers/2.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 274,
+      "id": "UI-11-031",
+      "name": "Comic lettering",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "apps/www/registry/magicui/comic-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 276,
+      "id": "UI-19-007",
+      "name": "Clearable dish query",
+      "kit": "UI-19",
+      "category": "menu",
+      "upstream": "apps/origin/registry/default/components/comp-24.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 277,
+      "id": "UI-21-007",
+      "name": "Colour iris reveal",
+      "kit": "UI-21",
+      "category": "gallery",
+      "upstream": "library/effects/HoverTransitions.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 278,
+      "id": "UI-07-016",
+      "name": "Category and search bar",
+      "kit": "UI-07",
+      "category": "nav",
+      "upstream": "src/data/contents/animated-components/morphing-discovery-bar/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 279,
+      "id": "CSS-03-012",
+      "name": "Shortcut key press",
+      "kit": "CSS-03",
+      "category": "nav",
+      "upstream": "patterns/form-keycap/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 280,
+      "id": "UI-20-017",
+      "name": "Catering comparison",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/marketing/pricing/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 281,
+      "id": "UI-14-012",
+      "name": "Paired dish preview",
+      "kit": "UI-14",
+      "category": "menu",
+      "upstream": "animata/list/reveal-image.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 282,
+      "id": "UI-10-015",
+      "name": "Hand-drawn pointer",
+      "kit": "UI-10",
+      "category": "info",
+      "upstream": "apps/www/registry/default/ui/squiggle-arrow.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 284,
+      "id": "UI-20-018",
+      "name": "Rated dish tile",
+      "kit": "UI-20",
+      "category": "proof",
+      "upstream": "public/examples/marketing/product-cards/2.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 285,
+      "id": "UI-07-017",
+      "name": "Centred photo hero",
+      "kit": "UI-07",
+      "category": "nav",
+      "upstream": "src/data/contents/blocks/hero/hero-6/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 286,
+      "id": "CSS-03-013",
+      "name": "Photo tile assembly",
+      "kit": "CSS-03",
+      "category": "gallery",
+      "upstream": "patterns/tile-image-assemble/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 287,
+      "id": "UI-20-019",
+      "name": "Flavour swatch tile",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/marketing/product-cards/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 288,
+      "id": "UI-19-008",
+      "name": "Two-ended price range",
+      "kit": "UI-19",
+      "category": "menu",
+      "upstream": "apps/origin/registry/default/components/comp-251.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 289,
+      "id": "UI-14-013",
+      "name": "Arrow indent menu",
+      "kit": "UI-14",
+      "category": "nav",
+      "upstream": "animata/list/menu-animation.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 290,
+      "id": "UI-21-008",
+      "name": "Expandable service rates",
+      "kit": "UI-21",
+      "category": "menu",
+      "upstream": "library/tables/ExpandableTable.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 291,
+      "id": "UI-11-032",
+      "name": "Colour sweep reveal",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "apps/www/registry/magicui/dia-text-reveal.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 292,
+      "id": "UI-03-028",
+      "name": "Extruded headline",
+      "kit": "UI-03",
+      "category": "text",
+      "upstream": "components/kokonutui/extruded-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 293,
+      "id": "UI-06-005",
+      "name": "Photo collage",
+      "kit": "UI-06",
+      "category": "gallery",
+      "upstream": "src/components/ui/image-collage.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 294,
+      "id": "UI-15-006",
+      "name": "Opening clock",
+      "kit": "UI-15",
+      "category": "info",
+      "upstream": "packages/ui/src/components/lens-clock.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 296,
+      "id": "CSS-03-014",
+      "name": "Frosted plate caption",
+      "kit": "CSS-03",
+      "category": "gallery",
+      "upstream": "patterns/glass-caption/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 297,
+      "id": "UI-07-018",
+      "name": "Serif heritage hero",
+      "kit": "UI-07",
+      "category": "nav",
+      "upstream": "src/data/contents/blocks/hero/hero-11/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 298,
+      "id": "UI-20-020",
+      "name": "Was and now tag",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/marketing/product-cards/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 300,
+      "id": "UI-10-016",
+      "name": "Canvas marquee sign",
+      "kit": "UI-10",
+      "category": "text",
+      "upstream": "apps/www/registry/default/ui/lightboard.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 301,
+      "id": "UI-14-014",
+      "name": "Petal shortcuts",
+      "kit": "UI-14",
+      "category": "nav",
+      "upstream": "animata/navigation/flower-menu.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 302,
+      "id": "UI-20-021",
+      "name": "Bakery stock row",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/marketing/product-cards/6.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 303,
+      "id": "CSS-03-015",
+      "name": "Language pennants",
+      "kit": "CSS-03",
+      "category": "nav",
+      "upstream": "patterns/wave-flag-picker/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 304,
+      "id": "UI-07-019",
+      "name": "Hero with inline form",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/blocks/hero/hero-18/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 305,
+      "id": "UI-19-009",
+      "name": "Custom blend adjustment",
+      "kit": "UI-19",
+      "category": "menu",
+      "upstream": "apps/origin/registry/default/components/comp-254.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 306,
+      "id": "UI-21-009",
+      "name": "Hold to clear draft",
+      "kit": "UI-21",
+      "category": "booking",
+      "upstream": "library/buttons/HoldToConfirm.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 308,
+      "id": "UI-20-022",
+      "name": "Centred guest quotation",
+      "kit": "UI-20",
+      "category": "proof",
+      "upstream": "public/examples/marketing/testimonials/1.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 309,
+      "id": "UI-11-033",
+      "name": "Pulsing call button",
+      "kit": "UI-11",
+      "category": "nav",
+      "upstream": "apps/www/registry/magicui/pulsating-button.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 311,
+      "id": "CSS-03-016",
+      "name": "Cup fill gauge",
+      "kit": "CSS-03",
+      "category": "status",
+      "upstream": "patterns/wave-liquid-fill/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 312,
+      "id": "UI-03-029",
+      "name": "Split-flap board",
+      "kit": "UI-03",
+      "category": "text",
+      "upstream": "components/kokonutui/split-flap-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 313,
+      "id": "UI-07-020",
+      "name": "Hero with preview card",
+      "kit": "UI-07",
+      "category": "gallery",
+      "upstream": "src/data/contents/blocks/hero/hero-21/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 314,
+      "id": "UI-14-015",
+      "name": "Sideways action dial",
+      "kit": "UI-14",
+      "category": "nav",
+      "upstream": "animata/navigation/speed-dial.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 315,
+      "id": "UI-20-023",
+      "name": "Star review stack",
+      "kit": "UI-20",
+      "category": "proof",
+      "upstream": "public/examples/marketing/testimonials/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 316,
+      "id": "UI-01-020",
+      "name": "Label morph",
+      "kit": "UI-01",
+      "category": "text",
+      "upstream": "components/core/text-morph.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 317,
+      "id": "UI-13-014",
+      "name": "Item row",
+      "kit": "UI-13",
+      "category": "menu",
+      "upstream": "src/components/ui/item.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 319,
+      "id": "CSS-03-017",
+      "name": "Swipe saved dishes",
+      "kit": "CSS-03",
+      "category": "menu",
+      "upstream": "patterns/swipe-row-actions/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 320,
+      "id": "UI-10-017",
+      "name": "Moving column guides",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "apps/www/registry/default/ui/stripe-bg-guides.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 321,
+      "id": "UI-20-024",
+      "name": "Vertical story split",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/marketing/sections/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 322,
+      "id": "UI-19-010",
+      "name": "Service sentiment scale",
+      "kit": "UI-19",
+      "category": "proof",
+      "upstream": "apps/origin/registry/default/components/comp-256.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 323,
+      "id": "UI-21-010",
+      "name": "Booking split action",
+      "kit": "UI-21",
+      "category": "nav",
+      "upstream": "library/buttons/SplitButton.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 324,
+      "id": "UI-07-021",
+      "name": "Hero with guest quote",
+      "kit": "UI-07",
+      "category": "proof",
+      "upstream": "src/data/contents/blocks/hero/hero-23/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 325,
+      "id": "UI-14-016",
+      "name": "Sibling focus links",
+      "kit": "UI-14",
+      "category": "nav",
+      "upstream": "animata/navigation/sibling-focus-nav.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 326,
+      "id": "UI-20-025",
+      "name": "Editable visit summary",
+      "kit": "UI-20",
+      "category": "booking",
+      "upstream": "public/examples/application/details-list/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 327,
+      "id": "UI-11-034",
+      "name": "Step connector beam",
+      "kit": "UI-11",
+      "category": "info",
+      "upstream": "apps/www/registry/magicui/animated-beam.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 328,
+      "id": "CSS-03-018",
+      "name": "Price sort motion",
+      "kit": "CSS-03",
+      "category": "menu",
+      "upstream": "patterns/reorder/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 330,
+      "id": "UI-06-006",
+      "name": "Line hover links",
+      "kit": "UI-06",
+      "category": "nav",
+      "upstream": "src/components/ui/line-hover-link.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 331,
+      "id": "UI-07-022",
+      "name": "Pill-nav hero",
+      "kit": "UI-07",
+      "category": "nav",
+      "upstream": "src/data/contents/blocks/hero/hero-24/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 332,
+      "id": "UI-20-026",
+      "name": "Compact pickup facts",
+      "kit": "UI-20",
+      "category": "info",
+      "upstream": "public/examples/application/details-list/7.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 333,
+      "id": "UI-03-030",
+      "name": "Contact sheet",
+      "kit": "UI-03",
+      "category": "gallery",
+      "upstream": "components/kokonutui/contact-sheet.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 334,
+      "id": "CSS-03-019",
+      "name": "Growing category trail",
+      "kit": "CSS-03",
+      "category": "nav",
+      "upstream": "patterns/breadcrumbs/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 335,
+      "id": "UI-19-011",
+      "name": "Clear updates bell",
+      "kit": "UI-19",
+      "category": "status",
+      "upstream": "apps/origin/registry/default/components/comp-129.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 336,
+      "id": "UI-21-011",
+      "name": "Grouped photo tools",
+      "kit": "UI-21",
+      "category": "nav",
+      "upstream": "library/buttons/IconButtonGroup.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 337,
+      "id": "UI-14-017",
+      "name": "Clipped type echo",
+      "kit": "UI-14",
+      "category": "text",
+      "upstream": "animata/text/mirror-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 339,
+      "id": "UI-20-027",
+      "name": "Course title rule",
+      "kit": "UI-20",
+      "category": "text",
+      "upstream": "public/examples/application/dividers/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 340,
+      "id": "UI-10-018",
+      "name": "Paper grain overlay",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "apps/www/registry/default/ui/texture-overlay.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 342,
+      "id": "UI-07-023",
+      "name": "Action banner",
+      "kit": "UI-07",
+      "category": "booking",
+      "upstream": "src/data/contents/blocks/cta/cta-1/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 343,
+      "id": "CSS-03-020",
+      "name": "Ink fill links",
+      "kit": "CSS-03",
+      "category": "text",
+      "upstream": "patterns/stroke-fill-text/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 344,
+      "id": "UI-20-028",
+      "name": "Gallery layout pair",
+      "kit": "UI-20",
+      "category": "nav",
+      "upstream": "public/examples/application/button-groups/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 345,
+      "id": "UI-11-035",
+      "name": "Photo backlight",
+      "kit": "UI-11",
+      "category": "gallery",
+      "upstream": "apps/www/registry/magicui/backlight.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 347,
+      "id": "UI-14-018",
+      "name": "Travelling double rule",
+      "kit": "UI-14",
+      "category": "text",
+      "upstream": "animata/text/double-underline.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 348,
+      "id": "UI-07-024",
+      "name": "Feedback faces",
+      "kit": "UI-07",
+      "category": "proof",
+      "upstream": "src/data/contents/animated-components/feedback/base.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 349,
+      "id": "UI-20-029",
+      "name": "Disclosure filters",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/application/filters/2.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 350,
+      "id": "UI-19-012",
+      "name": "Checkable options menu",
+      "kit": "UI-19",
+      "category": "menu",
+      "upstream": "apps/origin/registry/default/components/comp-371.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 351,
+      "id": "UI-21-012",
+      "name": "Decoding special",
+      "kit": "UI-21",
+      "category": "text",
+      "upstream": "library/text/ScrambleText.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 352,
+      "id": "CSS-03-021",
+      "name": "Folded paper title",
+      "kit": "CSS-03",
+      "category": "text",
+      "upstream": "patterns/fold-text/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 353,
+      "id": "UI-20-030",
+      "name": "Delivery choice rows",
+      "kit": "UI-20",
+      "category": "booking",
+      "upstream": "public/examples/application/radio-groups/2.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 354,
+      "id": "UI-03-031",
+      "name": "Party size seats",
+      "kit": "UI-03",
+      "category": "booking",
+      "upstream": "components/kokonutui/team-selector.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 356,
+      "id": "UI-07-025",
+      "name": "Footer with signup",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/footer/footer-1/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 357,
+      "id": "UI-10-019",
+      "name": "Graduated edge blur",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "apps/www/registry/default/ui/edge-blur.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 358,
+      "id": "UI-14-019",
+      "name": "Zigzag paper edge",
+      "kit": "UI-14",
+      "category": "background",
+      "upstream": "animata/background/zigzag.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 359,
+      "id": "CSS-03-022",
+      "name": "Recipe shape wipe",
+      "kit": "CSS-03",
+      "category": "gallery",
+      "upstream": "patterns/shape-transition/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 360,
+      "id": "UI-20-031",
+      "name": "Grouped pickup selector",
+      "kit": "UI-20",
+      "category": "booking",
+      "upstream": "public/examples/application/selects/2.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 361,
+      "id": "UI-11-036",
+      "name": "Phone frame",
+      "kit": "UI-11",
+      "category": "gallery",
+      "upstream": "apps/www/registry/magicui/iphone.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 362,
+      "id": "UI-01-021",
+      "name": "Expanding toolbar",
+      "kit": "UI-01",
+      "category": "nav",
+      "upstream": "components/core/toolbar-expandable.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 363,
+      "id": "UI-13-015",
+      "name": "Input group",
+      "kit": "UI-13",
+      "category": "booking",
+      "upstream": "src/components/ui/input-group.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 365,
+      "id": "UI-19-013",
+      "name": "Collapsed path menu",
+      "kit": "UI-19",
+      "category": "nav",
+      "upstream": "apps/origin/registry/default/components/comp-447.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 366,
+      "id": "UI-21-013",
+      "name": "Spring letter scatter",
+      "kit": "UI-21",
+      "category": "text",
+      "upstream": "library/text/TextRepel.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 367,
+      "id": "UI-07-026",
+      "name": "Compact link footer",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/footer/footer-20/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 368,
+      "id": "UI-20-032",
+      "name": "Native dish suggestions",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/application/selects/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 369,
+      "id": "CSS-03-023",
+      "name": "Film edge wash",
+      "kit": "CSS-03",
+      "category": "background",
+      "upstream": "patterns/light-leak/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 370,
+      "id": "UI-06-007",
+      "name": "Social flip buttons",
+      "kit": "UI-06",
+      "category": "info",
+      "upstream": "src/components/ui/social-flip-button.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 371,
+      "id": "UI-14-020",
+      "name": "Spaced rule divider",
+      "kit": "UI-14",
+      "category": "background",
+      "upstream": "animata/motion/fibonacci-lines.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 373,
+      "id": "UI-20-033",
+      "name": "Skip destination panel",
+      "kit": "UI-20",
+      "category": "nav",
+      "upstream": "public/examples/application/skip-links/2.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 375,
+      "id": "UI-07-027",
+      "name": "Bordered grid footer",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/footer/footer-21/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 376,
+      "id": "CSS-03-024",
+      "name": "Crumpled request note",
+      "kit": "CSS-03",
+      "category": "booking",
+      "upstream": "patterns/paper-crumple/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 377,
+      "id": "UI-03-032",
+      "name": "Status island",
+      "kit": "UI-03",
+      "category": "nav",
+      "upstream": "components/kokonutui/status-island.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 378,
+      "id": "UI-10-020",
+      "name": "Photo scrim wrapper",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "apps/www/registry/default/ui/bg-media.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 379,
+      "id": "UI-20-034",
+      "name": "Counted category tabs",
+      "kit": "UI-20",
+      "category": "nav",
+      "upstream": "public/examples/application/tabs/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 380,
+      "id": "UI-11-037",
+      "name": "Stamp ring",
+      "kit": "UI-11",
+      "category": "booking",
+      "upstream": "apps/www/registry/magicui/animated-circular-progress-bar.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 381,
+      "id": "UI-19-014",
+      "name": "Jump to gallery page",
+      "kit": "UI-19",
+      "category": "nav",
+      "upstream": "apps/origin/registry/default/components/comp-465.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 382,
+      "id": "UI-21-014",
+      "name": "Split-flap service board",
+      "kit": "UI-21",
+      "category": "text",
+      "upstream": "library/text/SplitFlap.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 383,
+      "id": "UI-14-021",
+      "name": "Type aperture reveal",
+      "kit": "UI-14",
+      "category": "gallery",
+      "upstream": "animata/scroll/aperture-reveal.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 385,
+      "id": "UI-07-028",
+      "name": "Offers signup",
+      "kit": "UI-07",
+      "category": "info",
+      "upstream": "src/data/contents/blocks/newsletter/newsletter-3/index.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 386,
+      "id": "CSS-03-025",
+      "name": "Room slat transition",
+      "kit": "CSS-03",
+      "category": "gallery",
+      "upstream": "patterns/blinds/style.css",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 387,
+      "id": "UI-20-035",
+      "name": "Photo fraction pager",
+      "kit": "UI-20",
+      "category": "nav",
+      "upstream": "public/examples/application/pagination/3.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 388,
+      "id": "UI-16-002",
+      "name": "Ember fire field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/fire.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 389,
+      "id": "ANIM-03-001",
+      "name": "Arc ring spinner",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/ring.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 390,
+      "id": "UI-03-033",
+      "name": "Iron-filing booking button",
+      "kit": "UI-03",
+      "category": "nav",
+      "upstream": "components/kokonutui/attract-button.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 391,
+      "id": "UI-16-003",
+      "name": "Kitchen smoke field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/smoke.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 392,
+      "id": "UI-11-038",
+      "name": "Warped light card",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "apps/www/registry/magicui/warp-background.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 393,
+      "id": "ANIM-03-002",
+      "name": "Blade spokes spinner",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/spokes.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 394,
+      "id": "UI-16-004",
+      "name": "Eclipse rim field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/eclipse.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 395,
+      "id": "UI-10-021",
+      "name": "Nested texture card",
+      "kit": "UI-10",
+      "category": "menu",
+      "upstream": "apps/www/registry/default/ui/texture-card.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 396,
+      "id": "UI-03-034",
+      "name": "Cradle course letters",
+      "kit": "UI-03",
+      "category": "text",
+      "upstream": "components/kokonutui/cradle-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 397,
+      "id": "ANIM-03-003",
+      "name": "Clock wait ring",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/clock-ring.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 398,
+      "id": "UI-16-005",
+      "name": "Planet horizon field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/horizon.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 399,
+      "id": "UI-11-039",
+      "name": "Honeycomb paper",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "apps/www/registry/magicui/hexagon-pattern.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 400,
+      "id": "UI-16-006",
+      "name": "Wind streak field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/flow-field.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 401,
+      "id": "UI-19-015",
+      "name": "Expandable detail checkbox",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-142.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 402,
+      "id": "UI-15-007",
+      "name": "Menu scroll area",
+      "kit": "UI-15",
+      "category": "menu",
+      "upstream": "packages/ui/src/components/scroll-area.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 403,
+      "id": "ANIM-03-004",
+      "name": "Inline loading dots",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/dots.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 404,
+      "id": "UI-16-007",
+      "name": "Metaball blobs field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/metaballs.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 405,
+      "id": "UI-03-035",
+      "name": "Pool-light hero",
+      "kit": "UI-03",
+      "category": "background",
+      "upstream": "components/kokonutui/caustics-background.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 406,
+      "id": "ANIM-03-005",
+      "name": "Open now pulse",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/pulse-dot.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 407,
+      "id": "UI-16-008",
+      "name": "Moire print field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/moire.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 408,
+      "id": "UI-11-040",
+      "name": "Sparkled occasion heading",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "apps/www/registry/magicui/sparkles-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 409,
+      "id": "UI-16-009",
+      "name": "Marble noise field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/noise-field.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 410,
+      "id": "ANIM-03-006",
+      "name": "Equalizer bars loader",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/bars.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 411,
+      "id": "UI-03-036",
+      "name": "Liquid portion slider",
+      "kit": "UI-03",
+      "category": "booking",
+      "upstream": "components/kokonutui/liquid-slider.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 412,
+      "id": "UI-16-010",
+      "name": "Voronoi mosaic field",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/voronoi.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 413,
+      "id": "ANIM-03-007",
+      "name": "Wave line loader",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/wave.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 414,
+      "id": "UI-10-022",
+      "name": "Extruded shadow card",
+      "kit": "UI-10",
+      "category": "menu",
+      "upstream": "apps/www/registry/default/ui/shadow-card.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 415,
+      "id": "CSS-02-001",
+      "name": "Hover dish row actions",
+      "kit": "CSS-02",
+      "category": "menu",
+      "upstream": "scss/core/_show-on-parent.scss",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 416,
+      "id": "ENG-01-001",
+      "name": "Wavy menu link",
+      "kit": "ENG-01",
+      "category": "text",
+      "upstream": "examples/text/hover-effects/index.js",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 417,
+      "id": "UI-20-036",
+      "name": "Retro window notice",
+      "kit": "UI-20",
+      "category": "menu",
+      "upstream": "public/examples/neobrutalism/cards/4.html",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 418,
+      "id": "UI-14-022",
+      "name": "VHS room frame",
+      "kit": "UI-14",
+      "category": "gallery",
+      "upstream": "animata/image/vhs-tape.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 419,
+      "id": "UI-21-015",
+      "name": "Floating-label booking field",
+      "kit": "UI-21",
+      "category": "booking",
+      "upstream": "library/forms/InputField.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 420,
+      "id": "UI-16-011",
+      "name": "Dithered gradient wash",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/dither-gradient.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 421,
+      "id": "UI-03-037",
+      "name": "Plucked special heading",
+      "kit": "UI-03",
+      "category": "text",
+      "upstream": "components/kokonutui/plucked-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 422,
+      "id": "ANIM-03-008",
+      "name": "Pixel grid loader",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/square-grid.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 423,
+      "id": "UI-16-012",
+      "name": "Floating dither orb",
+      "kit": "UI-16",
+      "category": "background",
+      "upstream": "components/dithercn/dither-orb.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 424,
+      "id": "UI-11-041",
+      "name": "Desktop menu frame",
+      "kit": "UI-11",
+      "category": "gallery",
+      "upstream": "apps/www/registry/magicui/safari.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 425,
+      "id": "UI-16-013",
+      "name": "Ink dissolve headline",
+      "kit": "UI-16",
+      "category": "text",
+      "upstream": "components/dithercn/dissolve-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 426,
+      "id": "ANIM-03-009",
+      "name": "Infinity loop loader",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/infinity.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 427,
+      "id": "UI-03-038",
+      "name": "Collection save button",
+      "kit": "UI-03",
+      "category": "nav",
+      "upstream": "components/kokonutui/save-button.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 428,
+      "id": "UI-16-014",
+      "name": "Textured ink type",
+      "kit": "UI-16",
+      "category": "text",
+      "upstream": "components/dithercn/dither-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 429,
+      "id": "ANIM-03-010",
+      "name": "Kitchen pass conveyor",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/conveyor-loop.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 430,
+      "id": "UI-16-015",
+      "name": "Glow rim dish card",
+      "kit": "UI-16",
+      "category": "menu",
+      "upstream": "components/dithercn/dither-card.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 431,
+      "id": "UI-11-042",
+      "name": "Weighted letter heading",
+      "kit": "UI-11",
+      "category": "text",
+      "upstream": "apps/www/registry/magicui/kinetic-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 432,
+      "id": "UI-19-016",
+      "name": "Seasonal countdown strip",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-310.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 433,
+      "id": "UI-15-008",
+      "name": "Polished primitive button",
+      "kit": "UI-15",
+      "category": "nav",
+      "upstream": "packages/ui/src/components/coss-button.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 434,
+      "id": "UI-16-016",
+      "name": "Dithered cell loader",
+      "kit": "UI-16",
+      "category": "status",
+      "upstream": "components/dithercn/loader.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 435,
+      "id": "ANIM-03-011",
+      "name": "Wandering eyes",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/wandering-eyes.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 436,
+      "id": "UI-03-039",
+      "name": "Sundial shadow heading",
+      "kit": "UI-03",
+      "category": "text",
+      "upstream": "components/kokonutui/shadow-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 437,
+      "id": "UI-10-023",
+      "name": "Kitchen timer pill",
+      "kit": "UI-10",
+      "category": "booking",
+      "upstream": "apps/www/registry/default/ui/timer.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 438,
+      "id": "UI-16-017",
+      "name": "Pixel brand mark",
+      "kit": "UI-16",
+      "category": "nav",
+      "upstream": "components/dithercn/dithered-logo.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 439,
+      "id": "ANIM-03-012",
+      "name": "Photo scan loader",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/analyzing-image.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 440,
+      "id": "UI-16-018",
+      "name": "Pixel error digits",
+      "kit": "UI-16",
+      "category": "status",
+      "upstream": "components/dithercn/not-found.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 441,
+      "id": "UI-11-043",
+      "name": "Graph paper backdrop",
+      "kit": "UI-11",
+      "category": "background",
+      "upstream": "apps/www/registry/magicui/grid-pattern.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 442,
+      "id": "UI-03-040",
+      "name": "Signal glitch heading",
+      "kit": "UI-03",
+      "category": "text",
+      "upstream": "components/kokonutui/glitch-text.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 443,
+      "id": "ANIM-03-013",
+      "name": "Ticket cursor blink",
+      "kit": "ANIM-03",
+      "category": "status",
+      "upstream": "src/registry/components/loading-ui/terminal.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 444,
+      "id": "UI-16-019",
+      "name": "Monogram avatar row",
+      "kit": "UI-16",
+      "category": "proof",
+      "upstream": "components/dithercn/avatar.tsx",
+      "added": "2026-12-21"
+    },
+    {
+      "n": 445,
+      "id": "ORIG-01-001",
+      "name": "Connection notice",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "navigator.onLine",
+        "online and offline events",
+        "ARIA live region"
+      ],
+      "note": "Offline notice on the offline event, Back online for 3 s on return; entries kept; demo has a Simulate offline button, no requests. Reduced: no slide."
+    },
+    {
+      "n": 446,
+      "id": "ORIG-01-002",
+      "name": "Special days strip",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "date strip",
+        "special opening hours",
+        "roving tabindex"
+      ],
+      "note": "Next 14 days as chips with closed and short-hours days marked in words; choosing one shows its note. Reduced: no slide."
+    },
+    {
+      "n": 447,
+      "id": "ORIG-01-003",
+      "name": "Score breakdown bars",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "score distribution histogram",
+        "HTML meter element",
+        "tabular figures"
+      ],
+      "note": "Score histogram (5 to 1) under the average and total; bars grow once on mount, rows are labelled meters, figures marked as samples. Reduced: full bars at once."
+    },
+    {
+      "n": 448,
+      "id": "ORIG-01-004",
+      "name": "Cancellation window bar",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "timeline bar",
+        "plain-language policy summary"
+      ],
+      "note": "Bar from now to the booking marks free-cancel and late-fee spans with a now marker; a sentence states the deadline. Reduced: no travel."
+    },
+    {
+      "n": 449,
+      "id": "ORIG-01-005",
+      "name": "Promo timeline scrubber",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "non-linear editor timeline",
+        "SMPTE timecode",
+        "WAI-ARIA slider pattern"
+      ],
+      "note": "Thumbnail timeline with draggable playhead, chapter markers and mm:ss:ff readout; arrows step frames, Shift seconds. Reduced: no easing."
+    },
+    {
+      "n": 450,
+      "id": "ORIG-01-006",
+      "name": "Dot leader price line",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "tab leaders in menu typesetting",
+        "Intl.NumberFormat currency",
+        "tabular figures"
+      ],
+      "note": "Dish name, dot leader and locale-formatted price on one line; long names wrap with the leader on the last line. Nothing animates."
+    },
+    {
+      "n": 451,
+      "id": "ORIG-01-007",
+      "name": "Cut approval sheet",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "review and approval workflow",
+        "radio group pattern"
+      ],
+      "note": "Promo cuts each get Approve or Needs changes plus a note; header counts decisions, Sign off unlocks when all are decided. Reduced: no draw."
+    },
+    {
+      "n": 452,
+      "id": "ORIG-01-008",
+      "name": "Arrival mode tabs",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "WAI-ARIA tabs pattern",
+        "multimodal directions"
+      ],
+      "note": "Tabs for walk, metro, ferry and car with time from a landmark and the last-leg step; car adds parking. Reduced: no fade."
+    },
+    {
+      "n": 453,
+      "id": "ORIG-01-009",
+      "name": "Guestbook pinboard",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "guest book",
+        "pinned notes board",
+        "roving tabindex"
+      ],
+      "note": "Guest notes pinned at angles on a board; hover or focus lifts and straightens one, Enter opens it in the card. Reduced: straight notes, no lift."
+    },
+    {
+      "n": 454,
+      "id": "ORIG-01-010",
+      "name": "Weekly dish rotation",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "WAI-ARIA tabs pattern",
+        "daily rotating set menu"
+      ],
+      "note": "Monday to Sunday tabs open on today and list that day's dishes; arrow keys change day. Reduced: no fade."
+    },
+    {
+      "n": 455,
+      "id": "ORIG-01-011",
+      "name": "Error summary",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "GOV.UK error summary pattern",
+        "WCAG 3.3.1 error identification"
+      ],
+      "note": "On a failed submit, a focused summary box lists each error as a link to its field; messages match the field text. Nothing animates."
+    },
+    {
+      "n": 456,
+      "id": "ORIG-01-012",
+      "name": "Promo shot list",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "production shot list",
+        "responsive table to cards"
+      ],
+      "note": "Planned shots table (subject, shot size, seconds, status) with a status filter and running total against target. Reduced: no fade."
+    },
+    {
+      "n": 457,
+      "id": "ORIG-01-013",
+      "name": "Per-guest dietary rows",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "repeating field groups",
+        "toggle chips"
+      ],
+      "note": "Party size sets one row per guest with diet chips and a note; a summary counts needs; no allergen-free promise. Reduced: no height animation."
+    },
+    {
+      "n": 458,
+      "id": "ORIG-01-014",
+      "name": "Mentioned dishes tally",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "word frequency bars",
+        "keyword in context",
+        "radio group pattern"
+      ],
+      "note": "Bars count dish mentions in sample reviews; picking a dish lists the quotes that name it, with the name marked. Reduced: list swaps instantly."
+    },
+    {
+      "n": 459,
+      "id": "ORIG-01-015",
+      "name": "Plate hotspots",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "image hotspots",
+        "annotated diagram"
+      ],
+      "note": "Numbered dots on a dish photo show each part's name on hover or focus, mirrored in a list below. Reduced: no scale."
+    },
+    {
+      "n": 460,
+      "id": "ORIG-01-016",
+      "name": "Waitlist position",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "queue position display",
+        "odometer number roll",
+        "aria-live polite"
+      ],
+      "note": "Walk-in waitlist card: place in line, estimated wait and a dial; the number rolls down and is announced. Reduced: instant swap."
+    },
+    {
+      "n": 461,
+      "id": "ORIG-01-017",
+      "name": "Payment options row",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "accepted payments row",
+        "icons with visible labels"
+      ],
+      "note": "Footer row of accepted payment types as local icons with text labels, no brand logos; wraps to two rows. Nothing animates."
+    },
+    {
+      "n": 462,
+      "id": "ORIG-01-018",
+      "name": "Caption cue track",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "WebVTT cues",
+        "subtitle reading-speed guideline"
+      ],
+      "note": "Caption cues on a mini timeline and list; Play lights the current cue; cues over 17 chars/s get a warning. Reduced: step by hand."
+    },
+    {
+      "n": 463,
+      "id": "ORIG-01-019",
+      "name": "Review read-more clamp",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "CSS line-clamp",
+        "WAI-ARIA disclosure pattern",
+        "progressive disclosure"
+      ],
+      "note": "Long review clamps to four lines with a fade and Read more; expands, moves focus to the new text, Read less returns. Reduced: instant expand."
+    },
+    {
+      "n": 464,
+      "id": "ORIG-01-020",
+      "name": "Promo QA panel",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "pre-flight checklist",
+        "LUFS loudness targets"
+      ],
+      "note": "Run checks marks length, aspect, captions, loudness and end card as pass, warn or fail from props, with reasons. Reduced: results at once."
+    },
+    {
+      "n": 465,
+      "id": "ORIG-01-021",
+      "name": "Delivery area check",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "WAI-ARIA combobox pattern",
+        "delivery zone lookup"
+      ],
+      "note": "District combobox over local data answers in zone or not, with fee and minimum, or nearest pickup point. Reduced: no fade."
+    },
+    {
+      "n": 466,
+      "id": "ORIG-01-022",
+      "name": "Quiet hours chart",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "hourly busyness bar chart",
+        "accessible chart with text values"
+      ],
+      "note": "Bars of usual busyness per hour for a weekday (sample data); choosing a quiet hour offers it for booking. Reduced: no grow."
+    },
+    {
+      "n": 467,
+      "id": "ORIG-01-023",
+      "name": "Comfort controls",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "user preference controls",
+        "prefers-reduced-motion"
+      ],
+      "note": "Text size (A, A+, A++) and a Calm motion switch set attributes on a scoped container and are remembered. Reduced: Calm motion starts on."
+    },
+    {
+      "n": 468,
+      "id": "ORIG-01-024",
+      "name": "Sold-out state",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "out-of-stock state",
+        "WCAG 1.4.1 use of colour"
+      ],
+      "note": "Dish card wrapper: soldOut greys the photo, adds a Sold out today band and turns the button into a disabled Back tomorrow. Reduced: no fade."
+    },
+    {
+      "n": 469,
+      "id": "ORIG-01-025",
+      "name": "Original-language review toggle",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "show original translation toggle",
+        "HTML lang attribute"
+      ],
+      "note": "Review in the page language with Show original to swap to the guest's own words; both texts are props, lang set on each. Reduced: instant swap."
+    },
+    {
+      "n": 470,
+      "id": "ORIG-01-026",
+      "name": "Interval frame grid",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "thumbnails at fixed intervals",
+        "poster frame selection"
+      ],
+      "note": "Frames every 1, 2 or 4 s in a timecoded grid; the interval resamples it, one frame is chosen as cover. Reduced: no fade."
+    },
+    {
+      "n": 471,
+      "id": "ORIG-01-027",
+      "name": "Hours-aware contact switch",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "time-aware call to action",
+        "Intl.DateTimeFormat time zones"
+      ],
+      "note": "One contact button: Call now in phone hours, Send a message outside them, next hours below; device clock or time prop. Reduced: no fade."
+    },
+    {
+      "n": 472,
+      "id": "ORIG-01-028",
+      "name": "Time-aware menu sections",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "daypart menus",
+        "time-based content"
+      ],
+      "note": "Menu sections fold outside their serving window with Served from HH:MM and a Show anyway control. Reduced: no height animation."
+    },
+    {
+      "n": 473,
+      "id": "ORIG-01-029",
+      "name": "Autosave and restore",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "autosave indicator",
+        "localStorage draft"
+      ],
+      "note": "Form status line Saving..., Saved on this device; on return a banner offers Restore or Start again; localStorage only. Reduced: no spinner."
+    },
+    {
+      "n": 474,
+      "id": "ORIG-01-030",
+      "name": "Drop cap story opener",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "drop cap",
+        "CSS initial-letter",
+        "small caps lead-in"
+      ],
+      "note": "Story paragraph with a three-line drop cap and small-caps lead-in; initial-letter with a float fallback. Nothing animates."
+    },
+    {
+      "n": 475,
+      "id": "ORIG-01-031",
+      "name": "Review photo strip",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "inline lightbox",
+        "focus return after dialog"
+      ],
+      "note": "Review card with up to three guest photo thumbnails that open large inside the card; arrows, Escape, focus returns. Reduced: no zoom."
+    },
+    {
+      "n": 476,
+      "id": "ORIG-01-032",
+      "name": "Timecoded review notes",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "frame-accurate review comments",
+        "SMPTE timecode"
+      ],
+      "note": "Review notes pinned to timecodes; choosing one moves a mini playhead, Add note stamps the time, Resolve strikes through. Reduced: jump."
+    },
+    {
+      "n": 477,
+      "id": "ORIG-01-033",
+      "name": "Gift card builder",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "gift card purchase flow",
+        "live preview"
+      ],
+      "note": "Amount chips, custom amount, name and message update a live gift card preview that flips once. Reduced: both sides, no flip."
+    },
+    {
+      "n": 478,
+      "id": "ORIG-01-034",
+      "name": "Voice and music waveform",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "audio waveform display",
+        "peak clipping indicator"
+      ],
+      "note": "Voice and music waveform rows from sample peaks with a shared playhead; loud peaks marked red; click to seek; no audio. Reduced: no glide."
+    },
+    {
+      "n": 479,
+      "id": "ORIG-01-035",
+      "name": "Message presets",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "click-to-chat link",
+        "quick reply chips"
+      ],
+      "note": "Preset chips fill an editable message preview for a click-to-chat link; the demo shows the link, sends nothing. Reduced: no fade."
+    },
+    {
+      "n": 480,
+      "id": "ORIG-01-036",
+      "name": "Supplier trail",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "farm-to-table provenance",
+        "scroll-driven line drawing",
+        "vertical timeline"
+      ],
+      "note": "Producer-to-plate trail with producer type, km and days to the kitchen; a line draws as the inner list scrolls. Reduced: line fully drawn."
+    },
+    {
+      "n": 481,
+      "id": "ORIG-01-037",
+      "name": "Storyboard strip",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "film storyboard",
+        "accessible reorder buttons"
+      ],
+      "note": "Ordered promo panels with frame, action and duration; Move earlier or later reorders, total updates and is announced. Reduced: no slide."
+    },
+    {
+      "n": 482,
+      "id": "ORIG-01-038",
+      "name": "Pickup delay notice",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "service status levels",
+        "aria-live polite"
+      ],
+      "note": "Kitchen load level from a prop sets the pickup estimate (15, 25, 40 min) with a reason, announced on change. Reduced: no fade."
+    },
+    {
+      "n": 483,
+      "id": "ORIG-01-039",
+      "name": "Code entry boxes",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "one-time code input",
+        "autocomplete one-time-code"
+      ],
+      "note": "Six digit boxes with auto-advance, Backspace back, paste fills all, one-time-code autocomplete; demo sends nothing. Reduced: no shake."
+    },
+    {
+      "n": 484,
+      "id": "ORIG-01-040",
+      "name": "Floor-by-floor guide",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "building section diagram",
+        "radio group pattern"
+      ],
+      "note": "Stacked-floor building section; choosing a floor lists what is there, seats and step-free access. Reduced: no slide."
+    },
+    {
+      "n": 485,
+      "id": "ORIG-01-041",
+      "name": "Press clipping card",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "newspaper clipping",
+        "paper fold reveal"
+      ],
+      "note": "Newsprint clipping with torn edge, pull quote and month; Unfold opens the paragraph with a paper fold; generic source line. Reduced: instant."
+    },
+    {
+      "n": 486,
+      "id": "ORIG-01-042",
+      "name": "Chalk lettering title",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "SVG feTurbulence texture",
+        "chalkboard specials"
+      ],
+      "note": "Specials heading on a dark board with a chalk texture from an SVG turbulence filter; one faint smudge. Reduced: static."
+    },
+    {
+      "n": 487,
+      "id": "ORIG-01-043",
+      "name": "Timeout warning",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "WCAG 2.2.1 timing adjustable",
+        "session timeout warning"
+      ],
+      "note": "Dialog warns a form will clear in 60 s with Keep my details or Clear now; announced at 60, 30, 10 s; never a held table. Reduced: no ring."
+    },
+    {
+      "n": 488,
+      "id": "ORIG-01-044",
+      "name": "Glass or bottle toggle",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "segmented control",
+        "unit price switch"
+      ],
+      "note": "Glass or Bottle switch changes every drinks price at once; bottle-only drinks say so. Reduced: no roll."
+    },
+    {
+      "n": 489,
+      "id": "ORIG-01-045",
+      "name": "Frame palette swatches",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "colour quantisation",
+        "WCAG contrast ratio"
+      ],
+      "note": "Pulls five main colours from a local frame on a canvas; each swatch shows hex and text contrast and copies on click. Nothing animates."
+    },
+    {
+      "n": 490,
+      "id": "ORIG-01-046",
+      "name": "Blur-up photo",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "blur-up image placeholder (LQIP)",
+        "HTMLImageElement.decode()",
+        "layout shift prevention"
+      ],
+      "note": "Blurred placeholder at the right ratio crossfades to the decoded photo; on error a plain tile with the dish name. Reduced: no crossfade."
+    },
+    {
+      "n": 491,
+      "id": "ORIG-01-047",
+      "name": "Export queue progress",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "render queue",
+        "WAI-ARIA progressbar"
+      ],
+      "note": "Export rows for 9:16, 1:1 and 16:9 run in turn with progress, time left and Cancel; done rows show size. Reduced: 25% steps."
+    },
+    {
+      "n": 492,
+      "id": "ORIG-01-048",
+      "name": "Story-style quotes",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "segmented story progress",
+        "WCAG 2.2.2 pause, stop, hide"
+      ],
+      "note": "Guest quotes as tap-through stories with segmented progress bars; tap sides to step, hold or Pause to stop. Reduced: no auto-advance."
+    },
+    {
+      "n": 493,
+      "id": "ORIG-01-049",
+      "name": "Tray estimator",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "quantity calculator",
+        "catering portion guide"
+      ],
+      "note": "Headcount and event type suggest trays per dish with the rule shown (one tray serves 8). Reduced: no roll."
+    },
+    {
+      "n": 494,
+      "id": "ORIG-01-050",
+      "name": "Open roles list",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "job listing rows",
+        "WAI-ARIA disclosure pattern"
+      ],
+      "note": "Open kitchen and floor roles with shifts and weekly hours; each row expands to three lines and an email link. Reduced: instant."
+    },
+    {
+      "n": 495,
+      "id": "ORIG-01-051",
+      "name": "Ready numbers board",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "order ready display board",
+        "FLIP animation"
+      ],
+      "note": "Preparing and Ready columns; order numbers slide across and the newest ready one pulses once. Reduced: jump, no pulse."
+    },
+    {
+      "n": 496,
+      "id": "ORIG-01-052",
+      "name": "Guest photo wall",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "user-generated photo wall",
+        "URL.createObjectURL preview"
+      ],
+      "note": "Grid of guest photos with first names, plus an Add yours tile that previews a local file via object URL; nothing uploads. Reduced: no stagger."
+    },
+    {
+      "n": 497,
+      "id": "ORIG-01-053",
+      "name": "Dish word glossary",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "dfn element glossary",
+        "inline definition popover"
+      ],
+      "note": "Dish names in text get a dotted underline with a definition and pronunciation on hover or focus, plus a Terms list. Reduced: no fade."
+    },
+    {
+      "n": 498,
+      "id": "ORIG-01-054",
+      "name": "Download list",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "file download list",
+        "accessible link names"
+      ],
+      "note": "Local files (menu PDF, catering pack) with type, size and language; links name the size. Nothing animates."
+    },
+    {
+      "n": 499,
+      "id": "ORIG-01-055",
+      "name": "Language suggestion bar",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "navigator.languages",
+        "dismissible banner"
+      ],
+      "note": "Slim bar suggests the page in the visitor's language from navigator.languages, with Switch and Dismiss, remembered. Reduced: no slide."
+    },
+    {
+      "n": 500,
+      "id": "ORIG-01-056",
+      "name": "Grade before/after hold",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "colour grade A/B compare",
+        "press and hold to peek"
+      ],
+      "note": "Hold a frame (or Space) to see it ungraded, release for the grade; fixed timecode and grade name; Split shows halves. Reduced: instant."
+    },
+    {
+      "n": 501,
+      "id": "ORIG-01-057",
+      "name": "Dish quote peek",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "inline expandable row",
+        "aria-describedby"
+      ],
+      "note": "Menu row with a quote mark; hover, focus or tap opens a one-line guest quote about that dish under the row. Reduced: no slide."
+    },
+    {
+      "n": 502,
+      "id": "ORIG-01-058",
+      "name": "Add-to-calendar menu",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "iCalendar (RFC 5545)",
+        "WAI-ARIA menu button pattern"
+      ],
+      "note": "Menu button downloads a locally built .ics for the booking or event, or copies the details as text. Reduced: no scale."
+    },
+    {
+      "n": 503,
+      "id": "ORIG-01-059",
+      "name": "Layout capacity switch",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "event room layouts",
+        "segmented control",
+        "FLIP animation"
+      ],
+      "note": "Segmented switch between banquet, long table and standing; an SVG plan rearranges and capacity updates. Reduced: instant swap."
+    },
+    {
+      "n": 504,
+      "id": "ORIG-01-060",
+      "name": "Nearest free times notice",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "alternative suggestions on conflict",
+        "inline validation"
+      ],
+      "note": "If the chosen time is full, a notice under the field offers the two nearest free times as chips that fill it. Reduced: no height animation."
+    },
+    {
+      "n": 505,
+      "id": "ORIG-01-061",
+      "name": "Printable menu sheet",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "print stylesheet",
+        "CSS @page rule"
+      ],
+      "note": "Print menu button prints the menu data as a one-page sheet via print-only styles; a paper preview shows it. Nothing animates."
+    },
+    {
+      "n": 506,
+      "id": "ORIG-01-062",
+      "name": "Past events strip",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "case study cards",
+        "paged carousel with counter"
+      ],
+      "note": "Past private events as paged cards: type, month, headcount, one host quote over a local photo; counter 2 / 5. Reduced: no slide."
+    },
+    {
+      "n": 507,
+      "id": "ORIG-01-063",
+      "name": "Bake times rail",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "timeline with now marker",
+        "departure board"
+      ],
+      "note": "Today's batch times on a rail with a now marker and Next batch in N min; device clock or prop. Reduced: no glide."
+    },
+    {
+      "n": 508,
+      "id": "ORIG-01-064",
+      "name": "Data saver photo notice",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "prefers-reduced-data media query",
+        "Save-Data client hint"
+      ],
+      "note": "With a reduced-data preference, photos stay as labelled placeholders and a notice offers Show photos for the section. Nothing animates."
+    },
+    {
+      "n": 509,
+      "id": "ORIG-01-065",
+      "name": "Margin note story",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "Tufte-style sidenotes",
+        "container queries"
+      ],
+      "note": "Story with numbered notes in the margin when wide and inline toggles when narrow, by container query. Reduced: instant."
+    },
+    {
+      "n": 510,
+      "id": "ORIG-01-066",
+      "name": "Safe-zone crop guides",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "title-safe and action-safe areas",
+        "social video aspect ratios"
+      ],
+      "note": "Toggles 9:16, 4:5 and 1:1 crops plus title-safe and action-safe margins over one frame; caption band shaded. Nothing animates."
+    },
+    {
+      "n": 511,
+      "id": "ORIG-01-067",
+      "name": "Cake inscription preview",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "SVG textPath",
+        "character counter"
+      ],
+      "note": "Message field with a size-based limit previews the words curved on a round cake top in SVG; characters-left count. Reduced: no fade."
+    },
+    {
+      "n": 512,
+      "id": "ORIG-01-068",
+      "name": "Craft time ribbon",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "proportional duration bar",
+        "logarithmic scale"
+      ],
+      "note": "Ribbon splits one craft process into segments sized by duration on a log scale, each labelled. Reduced: no draw-in."
+    },
+    {
+      "n": 513,
+      "id": "ORIG-01-069",
+      "name": "Seasonal produce wheel",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "seasonal produce calendar",
+        "radial menu"
+      ],
+      "note": "12-month ring with this month marked; choosing a month lists produce in season, arrow keys move round. Reduced: no rotation."
+    },
+    {
+      "n": 514,
+      "id": "ORIG-01-070",
+      "name": "Cookie choice sheet",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-21",
+      "inspiredBy": [
+        "cookie consent banner",
+        "equal-prominence consent choices"
+      ],
+      "note": "Bottom sheet with Accept all and Reject all at equal weight and Choose for per-purpose switches; choice stored. Reduced: no slide."
+    }
+  ]
+}

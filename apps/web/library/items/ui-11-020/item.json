@@ -1,0 +1,26 @@
+{
+  "id": "UI-11-020",
+  "n": 103,
+  "name": "Avatar circles",
+  "kit": "UI-11",
+  "category": "proof",
+  "slots": [
+    "reviews",
+    "booking"
+  ],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/avatar-circles.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A row of overlapping guest photos with a count of how many more joined.",
+  "changes": []
+}

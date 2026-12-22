@@ -1,0 +1,32 @@
+{
+  "id": "CSS-03-014",
+  "n": 296,
+  "name": "Frosted plate caption",
+  "kit": "CSS-03",
+  "category": "gallery",
+  "slots": [
+    "gallery",
+    "text"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "glass-caption.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/glass-caption/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Naming a plated dish or ingredient note over a gallery photograph while keeping the caption readable.",
+  "changes": [
+    "Port the upstream glass-caption div and stylesheet to a React wrapper that accepts caption content.",
+    "Convert the upstream animation shorthand to animation longhands required by the library validator.",
+    "Define the upstream shared --ease-out and --dur-slow tokens locally so the copied component is self-contained.",
+    "Scope the reduced-motion animation reset outside explicit library previews so Play and Replay can run the caption entrance."
+  ]
+}

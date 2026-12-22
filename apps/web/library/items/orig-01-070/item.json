@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-070",
+  "n": 514,
+  "name": "Cookie choice sheet",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "cookie-choice-sheet.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "cookie consent banner",
+      "equal-prominence consent choices"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Giving guests a concise, equal-prominence cookie choice in a footer or page bottom.",
+  "changes": []
+}

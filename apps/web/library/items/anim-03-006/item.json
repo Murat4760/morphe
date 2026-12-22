@@ -1,0 +1,31 @@
+{
+  "id": "ANIM-03-006",
+  "n": 410,
+  "name": "Equalizer bars loader",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": [
+    "wrapper",
+    "button"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "bars.css"
+  ],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/bars.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact loading or ambience status line inside a panel or button.",
+  "changes": [
+    "Use animation longhands instead of the animation shorthand so pause and reduced-motion rules can control the bars.",
+    "Import bars.css and add a component class for the reduced-motion still.",
+    "Hold the bars at middle heights under standalone reduced motion while allowing explicit library preview playback."
+  ]
+}

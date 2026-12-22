@@ -1,0 +1,35 @@
+{
+  "id": "UI-15-003",
+  "n": 167,
+  "name": "Reflection carousel",
+  "kit": "UI-15",
+  "category": "3d",
+  "slots": [
+    "gallery",
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {
+    "@types/three": "^0.187.0",
+    "three": "^0.187.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/3d-reflection-carousel.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A reflective ring of dish or dining room photographs with keyboard and drag control.",
+  "changes": [
+    "Import the shared cn utility from @/lib/utils.",
+    "Cap the renderer pixel ratio at 2 instead of 3.",
+    "Throw during render when WebGL renderer setup fails instead of leaving a blank canvas.",
+    "Release the WebGL context on final unmount after disposing the renderer.",
+    "Replaced the default items, which pointed at /images/spiral-3d-slider files that do not ship with the item, with the library sample photos."
+  ]
+}

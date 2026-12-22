@@ -1,0 +1,36 @@
+/*
+ * wave-liquid-fill: water in a jar, filled to a percentage. wave-liquid-fill.js draws three paths
+ * into .lf-liquid, which your SVG clips to the inside of the jar: the body of the water, the top of
+ * the surface seen from a little above, and a bright line along the front edge.
+ */
+.liquid-fill {
+  --lf-water: #2c7bb6;
+  --lf-top: #8cc3e6;
+  --lf-edge: #d8ecf8;
+  position: relative;
+}
+.liquid-fill svg { display: block; width: 100%; height: auto; overflow: visible; }
+.lf-body { fill: var(--lf-water); }
+.lf-top { fill: var(--lf-top); }
+.lf-edge { fill: none; stroke: var(--lf-edge); stroke-width: 1.2; stroke-linejoin: round; opacity: .8; }
+
+/* without the script the jar shows empty and the percentage next to it is the number to read */
+.lf-pct { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  /* wave-liquid-fill.js sets the level straight away, with a flat surface; nothing moves */
+  .lf-body, .lf-top, .lf-edge { transition-property: none; animation-name: none; }
+}
+
+/* Jar drawing copied from the upstream demo sheet and mapped to the library's light specimen tokens. */
+.cup-fill-gauge { margin: 0; }
+.cup-fill-gauge .j-shadow { fill: var(--color-ink, #14181a); opacity: .08; }
+.cup-fill-gauge .j-back { fill: var(--color-paper, #eef0ec); }
+.cup-fill-gauge .j-glass { fill: none; stroke: var(--color-steel, #5c666b); stroke-width: 3; stroke-linejoin: round; }
+.cup-fill-gauge .j-shine { fill: none; stroke: var(--color-white, #ffffff); stroke-width: 5; stroke-linecap: round; opacity: .55; }
+.cup-fill-gauge .j-shine2 { stroke-width: 3; opacity: .4; }
+.cup-fill-gauge .j-lid { fill: var(--color-ink, #14181a); }
+.cup-fill-gauge .j-ridge { stroke: var(--color-paper, #eef0ec); stroke-width: 1; opacity: .25; }
+.cup-fill-gauge .j-marks path { stroke: var(--color-steel, #5c666b); stroke-width: 1.5; fill: none; }
+.cup-fill-gauge .j-marks .j-goal { stroke-dasharray: 4 4; stroke-width: 1.2; }
+.cup-fill-gauge .j-label { font-size: 11px; fill: var(--color-steel, #5c666b); font-variant-numeric: tabular-nums; }

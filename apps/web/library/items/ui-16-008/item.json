@@ -1,0 +1,38 @@
+{
+  "id": "UI-16-008",
+  "n": 407,
+  "name": "Moire print field",
+  "kit": "UI-16",
+  "category": "background",
+  "slots": [
+    "background"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/glsl.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/shader.tsx",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/moire.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A print-flavoured animated divider or background where one short line can sit outside the busy centre.",
+  "changes": [
+    "Point dither-core imports at local relative files so the copied item is self-contained.",
+    "Package the registry dither tokens as dither-tokens.css with site-token fallbacks and import it from the component.",
+    "Replace upstream toSorted calls in component.tsx and lib/dither/shader.tsx with sort-compatible ES2022 code.",
+    "Throw a preview error when WebGL or shader setup fails instead of leaving only the fallback."
+  ]
+}

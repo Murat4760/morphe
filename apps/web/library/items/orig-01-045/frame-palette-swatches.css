@@ -1,0 +1,223 @@
+.frame-palette,
+.frame-palette * {
+  box-sizing: border-box;
+}
+
+.frame-palette {
+  width: 100%;
+  padding: 0.38em;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 4px;
+  border-radius: 0.5em;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.25;
+}
+
+.frame-palette__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.7em;
+  margin-bottom: 0.38em;
+}
+
+.frame-palette__header > div {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 0.42em;
+}
+
+.frame-palette__eyebrow {
+  margin: 0;
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.56em;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.frame-palette__header h2 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.98em;
+  font-weight: 750;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.frame-palette__count {
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.58em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.frame-palette__body {
+  display: grid;
+  grid-template-columns: minmax(4.4em, 0.72fr) minmax(0, 1.55fr);
+  gap: 0.42em;
+  align-items: stretch;
+}
+
+.frame-palette__frame {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.34em;
+  background: var(--color-paper, #eef0ec);
+  flex-direction: column;
+}
+
+.frame-palette__frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex: 1;
+  object-fit: cover;
+}
+
+.frame-palette__frame figcaption {
+  overflow: hidden;
+  padding: 0.28em 0.38em;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  color: var(--color-steel, #5c666b);
+  font-size: 0.52em;
+  font-weight: 650;
+  line-height: 1.15;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.frame-palette__swatches {
+  display: grid;
+  min-width: 0;
+  gap: 0.14em;
+  align-content: stretch;
+}
+
+.frame-palette__swatch {
+  display: grid;
+  min-width: 0;
+  min-height: 1.66em;
+  padding: 0.1em 0.22em;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.3em;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  grid-template-columns: 1.34em minmax(0, 1fr) 2.8em;
+  align-items: center;
+  text-align: left;
+  touch-action: manipulation;
+}
+
+button.frame-palette__swatch:hover {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-paper, #eef0ec);
+}
+
+button.frame-palette__swatch:active {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-paper, #eef0ec);
+}
+
+.frame-palette__swatch--loading {
+  cursor: wait;
+}
+
+.frame-palette__colour {
+  display: block;
+  width: 1.22em;
+  height: 1.22em;
+  border: 1px solid rgb(20 24 26 / 0.28);
+  border-radius: 0.2em;
+  background: var(--color-rail, #c9cec8);
+}
+
+.frame-palette__facts {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 0.32em;
+  padding-inline: 0.28em;
+}
+
+.frame-palette__hex {
+  flex: none;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.frame-palette__contrast {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.58em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.frame-palette__copy {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.56em;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-align: right;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.frame-palette__swatch:hover .frame-palette__copy,
+.frame-palette__swatch:focus-visible .frame-palette__copy {
+  color: var(--color-ink, #14181a);
+}
+
+.frame-palette__empty {
+  display: grid;
+  min-height: 100%;
+  padding: 0.6em;
+  border: 1px dashed var(--color-rail, #c9cec8);
+  border-radius: 0.3em;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.72em;
+  align-content: center;
+  gap: 0.2em;
+}
+
+.frame-palette__empty strong {
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+}
+
+.frame-palette__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

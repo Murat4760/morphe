@@ -1,0 +1,21 @@
+{
+  "id": "UI-11-041",
+  "n": 424,
+  "name": "Desktop menu frame",
+  "kit": "UI-11",
+  "category": "gallery",
+  "slots": ["gallery", "reviews", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/safari.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a menu page, gallery page or review page inside desktop browser chrome.",
+  "changes": []
+}

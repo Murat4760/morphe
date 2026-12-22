@@ -1,0 +1,42 @@
+{
+  "id": "UI-07-006",
+  "n": 154,
+  "name": "Announcement bar",
+  "kit": "UI-07",
+  "category": "info",
+  "slots": [
+    "nav",
+    "hero",
+    "wrapper"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "react-icons": "^5.7.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx",
+    "button.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/announcement/announcement-4/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A slim dismissible notice for seasonal hours, closures or a new menu above a restaurant page.",
+  "changes": [
+    "Copied the upstream base button helper and changed its radix-ui import to the installed @radix-ui/react-slot package.",
+    "Added message, action label and action props in place of hard-coded marketing copy.",
+    "Made the close button dismiss the bar, gave it an accessible label and explicit button types, and marked icons decorative.",
+    "Made the upstream decorative blurred background shapes opt-in behind a showDecorativeShapes prop (default off) and made the row layout container-sized instead of dependent on sm viewport breakpoints.",
+    "Raised the action and dismiss controls to a 44px minimum hit target as an accessibility fix.",
+    "Replaced transition-all in the button helper with explicit transition properties."
+  ]
+}

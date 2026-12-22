@@ -1,0 +1,21 @@
+{
+  "id": "UI-03-001",
+  "n": 39,
+  "name": "Background paths",
+  "kit": "UI-03",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/background-paths.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A single-colour flowing line background for a calm dining room or tasting menu hero.",
+  "changes": []
+}

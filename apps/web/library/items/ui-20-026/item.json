@@ -1,0 +1,24 @@
+{
+  "id": "UI-20-026",
+  "n": 332,
+  "name": "Compact pickup facts",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["location", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/details-list/7.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact pickup or visiting-facts block beside restaurant directions, hours or footer contact details.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with title and facts props.",
+    "Moved the upstream body width and padding classes onto the component wrapper."
+  ]
+}

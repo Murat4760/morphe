@@ -1,0 +1,34 @@
+{
+  "id": "CSS-03-012",
+  "n": 279,
+  "name": "Shortcut key press",
+  "kit": "CSS-03",
+  "category": "nav",
+  "slots": [
+    "button",
+    "nav"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "keycap.css",
+    "keycap-support.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/form-keycap/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Teaching one repeated keyboard shortcut, such as opening a compact restaurant menu or order rail.",
+  "changes": [
+    "Copied patterns/form-keycap/style.css unchanged as keycap.css and kept the upstream button, well, body and cap markup in a React component.",
+    "Copied the required motion token values from the kit's shared tokens.css into keycap-support.css because the pattern stylesheet depends on them.",
+    "Translated keycap.js pointer, keyboard and minimum-press timing into React event handlers and scoped aria-keyshortcuts listening to the nearest data-keycap-scope instead of document.",
+    "Added optional pressed, expanded, controls, className, style and disabled props for controlled previews and real menu disclosure state.",
+    "Added a reduced-motion override that keeps the pressed colour but removes depth travel, matching the queue note rather than the upstream instant jump."
+  ]
+}

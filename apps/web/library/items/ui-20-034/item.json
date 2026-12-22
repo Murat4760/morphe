@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-034",
+  "n": 379,
+  "name": "Counted category tabs",
+  "kit": "UI-20",
+  "category": "nav",
+  "slots": ["nav", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/tabs/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Filtering menu sections with visible dish counts in a compact navigation row.",
+  "changes": [
+    "Ported the upstream HTML tab list and panels to a React component with countable tab data as props.",
+    "Replaced the document-level script with React state and per-tab click and keyboard handlers while keeping the same arrow, Home and End behaviour.",
+    "Added optional controlled selection props and stable React ids.",
+    "Added the client directive for Next.js."
+  ]
+}

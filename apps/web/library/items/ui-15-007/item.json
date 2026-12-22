@@ -1,0 +1,25 @@
+{
+  "id": "UI-15-007",
+  "n": 402,
+  "name": "Menu scroll area",
+  "kit": "UI-15",
+  "category": "menu",
+  "slots": ["menu", "wrapper"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@base-ui/react": "^1.9.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/scroll-area.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A long menu, allergen list or booking note list inside a fixed restaurant panel.",
+  "changes": [
+    "Import the shared class-name helper from @/lib/utils instead of the componentry workspace package."
+  ]
+}

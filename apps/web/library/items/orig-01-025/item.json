@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-025",
+  "n": 469,
+  "name": "Original-language review toggle",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "original-language-review-toggle.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "show original translation toggle",
+      "HTML lang attribute"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Guest reviews shown in translation while keeping the original wording one tap away.",
+  "changes": []
+}

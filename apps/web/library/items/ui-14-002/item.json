@@ -1,0 +1,27 @@
+{
+  "id": "UI-14-002",
+  "n": 60,
+  "name": "Image carousel",
+  "kit": "UI-14",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx", "image-carousel.css"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/carousel/image-carousel.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Browse drinks one at a time with the nearby photos still in view.",
+  "changes": [
+    "Fit the frame, cards and arrows to the container, center background photos and inset the controls so focus stays visible.",
+    "Import the upstream fadeIn from styles/globals.css as local animation longhands and disable fading and transitions for reduced motion.",
+    "Announce the current photo title, guard empty and shortened lists and avoid duplicate keys with fewer than three items."
+  ]
+}

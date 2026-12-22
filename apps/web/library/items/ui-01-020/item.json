@@ -1,0 +1,23 @@
+{
+  "id": "UI-01-020",
+  "n": 316,
+  "name": "Label morph",
+  "kit": "UI-01",
+  "category": "text",
+  "slots": ["text"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/text-morph.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short changing label, such as tonight’s dish or a booking state, where shared letters move into place.",
+  "changes": []
+}

@@ -1,0 +1,32 @@
+{
+  "id": "UI-10-005",
+  "n": 58,
+  "name": "Feature carousel",
+  "kit": "UI-10",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx", "feature-carousel.css"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/feature-carousel.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Walk guests through a four-course meal with photos of each course.",
+  "changes": [
+    "Replace Next Image and its types with a native image, portable source and ref types and motion.create. Use the supplied fourth photo and class instead of a missing kit asset.",
+    "Replace hard-coded feature placeholders with optional four-step copy and honor the supplied title and description as fallbacks.",
+    "Use native text balancing because react-wrap-balancer emits a script tag that React rejects in client previews.",
+    "Fit the text, numbered steps and overlapping photo layouts to the container; move the upstream hover gradient into an imported, scoped stylesheet using theme colors.",
+    "Use hover capability instead of viewport and user agent detection, use a portable timeout type, remove debug logging and stop automatic cycling for reduced motion.",
+    "Wire the previously inert step selectors and next layer as named buttons, expose the current step, improve contrast and release the navigation lock on the animated wrapper.",
+    "Add the \"use client\" directive required for the client-only React copy."
+  ]
+}

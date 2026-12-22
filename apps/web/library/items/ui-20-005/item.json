@@ -1,0 +1,25 @@
+{
+  "id": "UI-20-005",
+  "n": 209,
+  "name": "Workshop date tile",
+  "kit": "UI-20",
+  "category": "booking",
+  "slots": ["booking", "location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/cards/6.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact workshop or supper-club date card beside booking details.",
+  "changes": [
+    "Ported the upstream HTML example to a React component and converted HTML attribute names to JSX.",
+    "Replaced the hard-coded event copy and placeholder href with content props.",
+    "Removed only the surrounding HTML document and body wrapper; the article markup and Tailwind classes are otherwise unchanged."
+  ]
+}

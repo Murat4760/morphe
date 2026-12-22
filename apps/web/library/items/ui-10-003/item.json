@@ -1,0 +1,26 @@
+{
+  "id": "UI-10-003",
+  "n": 38,
+  "name": "Bg animated gradient",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/bg-animated-gradient.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A soft radial gradient backdrop behind a callout card, booking block or quiet hero.",
+  "changes": [
+    "Export gradient prop interfaces so TypeScript callers can type configuration arrays.",
+    "Render the first gradient immediately on mount and hold a static frame when prefers-reduced-motion is active."
+  ]
+}

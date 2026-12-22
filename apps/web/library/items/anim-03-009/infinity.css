@@ -1,0 +1,22 @@
+@keyframes loading-ui-infinity-dash {
+  to {
+    stroke-dashoffset: 256.58892822265625;
+  }
+}
+
+.loading-ui-infinity path {
+  animation-name: loading-ui-infinity-dash;
+  animation-duration: var(--duration, 2s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-ui-infinity path {
+    animation-name: none;
+  }
+
+  [data-preview-item] .loading-ui-infinity path {
+    animation-name: loading-ui-infinity-dash;
+  }
+}

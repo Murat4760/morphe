@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-059",
+  "n": 503,
+  "name": "Layout capacity switch",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["booking", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "layout-capacity-switch.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "event room layouts",
+      "segmented control",
+      "FLIP animation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A private dining or events page that needs to explain how one room changes capacity by layout.",
+  "changes": []
+}

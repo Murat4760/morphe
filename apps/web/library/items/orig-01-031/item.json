@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-031",
+  "n": 475,
+  "name": "Review photo strip",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "review-photo-strip.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "inline lightbox",
+      "focus return after dialog"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A review card where guests can inspect a few food photos without leaving the card.",
+  "changes": []
+}

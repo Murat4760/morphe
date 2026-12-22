@@ -1,0 +1,34 @@
+@keyframes blend-tooltip-in {
+  from {
+    opacity: 0;
+    transform: translate3d(var(--blend-tooltip-x, 0), var(--blend-tooltip-y, 0), 0) scale(0.95);
+  }
+}
+@keyframes blend-tooltip-out {
+  to {
+    opacity: 0;
+    transform: translate3d(var(--blend-tooltip-x, 0), var(--blend-tooltip-y, 0), 0) scale(0.95);
+  }
+}
+
+.blend-tooltip-content[data-side="top"] { --blend-tooltip-y: -8px; }
+.blend-tooltip-content[data-side="bottom"] { --blend-tooltip-y: 8px; }
+.blend-tooltip-content[data-side="left"] { --blend-tooltip-x: -8px; }
+.blend-tooltip-content[data-side="right"] { --blend-tooltip-x: 8px; }
+.blend-tooltip-content[data-state="delayed-open"],
+.blend-tooltip-content[data-state="instant-open"] {
+  animation-name: blend-tooltip-in;
+  animation-duration: 150ms;
+  animation-timing-function: ease-out;
+}
+.blend-tooltip-content[data-state="closed"] {
+  animation-name: blend-tooltip-out;
+  animation-duration: 120ms;
+  animation-timing-function: ease-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blend-tooltip-content {
+    animation-name: none;
+  }
+}

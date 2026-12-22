@@ -1,0 +1,27 @@
+{
+  "id": "UI-01-014",
+  "n": 94,
+  "name": "Scroll progress",
+  "kit": "UI-01",
+  "category": "nav",
+  "slots": ["nav"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/scroll-progress.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A menu or long page navigation bar that should show reading progress.",
+  "changes": [
+    "Use type-only imports for SpringOptions and RefObject.",
+    "Allow the container ref to be null, matching the ref type returned by React useRef.",
+    "Remove the layoutEffect option because the installed motion version no longer accepts it and now handles pending refs itself."
+  ]
+}

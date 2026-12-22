@@ -1,0 +1,36 @@
+{
+  "id": "UI-19-010",
+  "n": 322,
+  "name": "Service sentiment scale",
+  "kit": "UI-19",
+  "category": "proof",
+  "slots": [
+    "reviews"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "label.tsx",
+    "slider.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-256.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Collecting one simple service rating after a restaurant visit without showing scores from real guests.",
+  "changes": [
+    "Import the upstream label and slider helpers locally.",
+    "Replace the upstream emoji endpoints with worded endpoints so the preview contains no emoji.",
+    "Add optional controlled value, question, label and class props so a host page can use and demonstrate the scale.",
+    "Remove the slider helper's unused tooltip mode because comp-256 does not use it and its animation utilities require tw-animate-css outside this item contract.",
+    "Fix the slider helper's controlled-value synchronization by deriving controlled values instead of copying them into state in an effect.",
+    "Forward the slider's accessible name and current worded value to the focusable thumb, and expose the endpoint words to assistive technology."
+  ]
+}

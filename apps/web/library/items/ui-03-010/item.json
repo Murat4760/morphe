@@ -1,0 +1,27 @@
+{
+  "id": "UI-03-010",
+  "n": 123,
+  "name": "Tip selector",
+  "kit": "UI-03",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/tip-selector.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting a pickup guest choose a clear tip amount before confirming the total.",
+  "changes": [
+    "Darken the tape ticks and percentage labels from low-contrast zinc tones to zinc-500.",
+    "Changed money formatting to Intl.NumberFormat with a currency option and made the currency prop an ISO currency code."
+  ]
+}

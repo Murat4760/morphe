@@ -1,0 +1,23 @@
+{
+  "id": "UI-01-008",
+  "n": 70,
+  "name": "Animated background",
+  "kit": "UI-01",
+  "category": "menu",
+  "slots": ["menu", "nav", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/animated-background.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Move a shared highlight between portion sizes or menu categories.",
+  "changes": []
+}

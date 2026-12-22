@@ -1,0 +1,41 @@
+{
+  "id": "UI-19-001",
+  "n": 174,
+  "name": "Appointment picker",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": [
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7",
+    "react-day-picker": "^9.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "button.tsx",
+    "calendar.tsx",
+    "scroll-area.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-505.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing a restaurant date and arrival time without leaving the booking page.",
+  "changes": [
+    "Replaced the mock time slots with a required slots prop.",
+    "Replaced date-fns formatting with Intl.DateTimeFormat.",
+    "Unavailable slots visibly print Full beside their time.",
+    "Added a visible accessible label for the slot group.",
+    "Removed the React DayPicker credit from the live region.",
+    "Added explicit button types and an onSelect callback.",
+    "Widened the slot column and opened the initial calendar month for the supplied date."
+  ]
+}

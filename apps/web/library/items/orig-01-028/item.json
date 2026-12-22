@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-028",
+  "n": 472,
+  "name": "Time-aware menu sections",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "time-aware-menu-sections.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "daypart menus",
+      "time-based content"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant menu that keeps out-of-hours sections available without presenting them as being served now.",
+  "changes": []
+}

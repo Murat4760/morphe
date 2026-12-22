@@ -1,0 +1,31 @@
+{
+  "id": "UI-19-013",
+  "n": 365,
+  "name": "Collapsed path menu",
+  "kit": "UI-19",
+  "category": "nav",
+  "slots": ["nav", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["component.tsx", "breadcrumb.tsx", "dropdown-menu.tsx", "dropdown-motion.css"],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-447.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short restaurant breadcrumb where intermediate sections collapse into one keyboard-usable menu.",
+  "changes": [
+    "Added the client directive required for the interactive menu copy.",
+    "Turned the fixed example labels into props for the home crumb, current page and collapsed items.",
+    "Forwarded open state, initial-open focus control and an optional portal container so the menu can stay inside an embedded preview without stealing focus.",
+    "Rewrote tw-animate utility classes as custom properties and supplied the enter and exit keyframes in dropdown-motion.css with longhand animation properties.",
+    "Changed helper imports from kit aliases to local files and the shared utils alias.",
+    "Set the embedded dropdown root to non-modal so an open menu cannot disable pointer events across the host page."
+  ]
+}

@@ -1,0 +1,46 @@
+.origin-tooltip-motion {
+  --tooltip-enter-x: 0px;
+  --tooltip-enter-y: 0px;
+  animation-duration: 150ms;
+  animation-timing-function: ease;
+}
+
+.origin-tooltip-motion[data-side="bottom"] {
+  --tooltip-enter-y: -0.5rem;
+}
+.origin-tooltip-motion[data-side="top"] {
+  --tooltip-enter-y: 0.5rem;
+}
+.origin-tooltip-motion[data-side="left"] {
+  --tooltip-enter-x: 0.5rem;
+}
+.origin-tooltip-motion[data-side="right"] {
+  --tooltip-enter-x: -0.5rem;
+}
+
+.origin-tooltip-motion[data-state="open"] {
+  animation-name: origin-tooltip-enter;
+}
+.origin-tooltip-motion[data-state="closed"] {
+  animation-name: origin-tooltip-exit;
+}
+
+@keyframes origin-tooltip-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(var(--tooltip-enter-x), var(--tooltip-enter-y), 0) scale(0.95);
+  }
+}
+
+@keyframes origin-tooltip-exit {
+  to {
+    opacity: 0;
+    transform: translate3d(var(--tooltip-enter-x), var(--tooltip-enter-y), 0) scale(0.95);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .origin-tooltip-motion {
+    animation-duration: 1ms;
+  }
+}

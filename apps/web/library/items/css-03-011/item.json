@@ -1,0 +1,29 @@
+{
+  "id": "CSS-03-011",
+  "n": 271,
+  "name": "Roast dial",
+  "kit": "CSS-03",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "rotary-knob.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/form-rotary-knob/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing one of a few roast or heat settings on a dish with the feel of a physical control.",
+  "changes": [
+    "Port the upstream knob.js behaviour and generated slider markup to a React component while keeping the original stylesheet and scale construction.",
+    "Expose the upstream value and setValue API through the element ref and bridge the native input and change events to React callbacks.",
+    "Use the motion-patterns spring curve directly because the shared kit tokens file is not part of this item.",
+    "Make the reduced-motion check preview-aware so an explicit preview Play can use the spring while a bare reduced-motion frame jumps straight to each notch.",
+    "Return effect cleanup that removes listeners, cancels animation frames and rebuilds safely after a React Strict Mode remount.",
+    "Replace the stylesheet's animation shorthand reset with animation-name for the library longhand rule.",
+    "Drop the unsupported focusVisible focus option because the Vite consumer typecheck uses an older DOM FocusOptions type; pointer focus still avoids the ring through browser focus-visible heuristics."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "UI-03-009",
+  "n": 119,
+  "name": "Seat map",
+  "kit": "UI-03",
+  "category": "proof",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/seat-map.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A seat plan for a chef's counter or tasting event with tier prices and a running total.",
+  "changes": [
+    "Format seat prices with Intl.NumberFormat using an ISO currency code instead of concatenating a currency symbol."
+  ]
+}

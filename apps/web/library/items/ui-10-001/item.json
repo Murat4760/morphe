@@ -1,0 +1,30 @@
+{
+  "id": "UI-10-001",
+  "n": 36,
+  "name": "Hero dithering",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": ["hero"],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {
+    "@paper-design/shaders-react": "^0.0.84",
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1"
+  },
+  "files": ["component.tsx", "badge.tsx", "button.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/hero-dithering.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A landing hero with the restaurant name, one line, a booking button and a moving dithered disc.",
+  "changes": [
+    "Import Badge and Button from ./badge and ./button instead of @/components/ui; both files are copies of the kit's apps/www/components/ui/badge.tsx and button.tsx at the same commit.",
+    "button.tsx imports Slot as a namespace from @radix-ui/react-slot instead of the radix-ui umbrella package.",
+    "Catch Paper Shaders' asynchronous initialization rejection at the shader visual mounts and throw it during render, replacing the demo's timed DOM probe.",
+    "List the badge transition properties explicitly instead of using transition-all."
+  ]
+}

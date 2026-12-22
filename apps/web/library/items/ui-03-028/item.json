@@ -1,0 +1,25 @@
+{
+  "id": "UI-03-028",
+  "n": 292,
+  "name": "Extruded headline",
+  "kit": "UI-03",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/extruded-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short headline whose letters stand in 3D and lean away from the visitor's pointer, for a hero or section title.",
+  "changes": [
+    "Added an optional demoPointer ref prop in client coordinates; while it holds a point, window pointer input is ignored and the light follows the override, so the library demo can play without synthetic window events. Ordinary pointer interaction is unchanged.",
+    "Made the reduced-motion gate preview-aware so standalone reduced-motion frames keep the fixed extrusion while the library preview's explicit Play can run the pointer simulation.",
+    "Stopped the demoPointer follower after the override is cleared and control is handed back, instead of polling for the life of the component."
+  ]
+}

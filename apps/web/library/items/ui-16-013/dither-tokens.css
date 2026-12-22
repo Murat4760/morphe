@@ -1,0 +1,37 @@
+@layer base {
+  :root {
+    --dither-ink: var(--color-ink, #14181a);
+    --dither-paper: var(--color-paper, #eef0ec);
+    --dither-cell: 3px;
+    --dither-color-blue: oklch(0.56 0.18 248);
+    --dither-color-purple: oklch(0.53 0.22 302);
+    --dither-color-green: oklch(0.58 0.15 152);
+    --dither-color-pink: oklch(0.58 0.21 355);
+    --dither-color-orange: oklch(0.64 0.17 52);
+    --dither-color-red: oklch(0.55 0.21 27);
+    --dither-color-grey: oklch(0.55 0 0);
+    --dither-bloom: 0.6;
+  }
+
+  .dark {
+    --dither-ink: var(--color-ink, #ededed);
+    --dither-paper: var(--color-paper, #000000);
+    --dither-cell: 3px;
+    --dither-color-blue: oklch(0.72 0.14 240);
+    --dither-color-purple: oklch(0.7 0.18 304);
+    --dither-color-green: oklch(0.78 0.17 152);
+    --dither-color-pink: oklch(0.74 0.17 354);
+    --dither-color-orange: oklch(0.79 0.15 62);
+    --dither-color-red: oklch(0.68 0.2 25);
+    --dither-color-grey: oklch(0.66 0 0);
+    --dither-bloom: 1;
+  }
+}
+
+/* Library specimens are light even inside the dark site shell. */
+.m-specimen,
+[data-preview-item],
+[data-frame-item] {
+  --dither-ink: var(--color-ink);
+  --dither-paper: var(--color-paper);
+}

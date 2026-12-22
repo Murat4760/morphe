@@ -1,0 +1,42 @@
+/* Layout adapted from the upstream demo page and scoped to this component. */
+.swipe-inbox {
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --ease-spring: cubic-bezier(.3, 1.6, .5, 1);
+  --ease-inout: cubic-bezier(.4, 0, .2, 1);
+  --ease-in: cubic-bezier(.55, 0, 1, .45);
+  --dur-quick: 200ms;
+  --kk-table: var(--color-paper, #eef0ec);
+  --kk-paper: var(--color-white, #ffffff);
+  --kk-ink: var(--color-ink, #14181a);
+  --kk-mute: var(--color-steel, #5c666b);
+  --kk-line: var(--color-rail, #c9cec8);
+  --kk-orange: var(--color-plate, #f2c200);
+  container-type: inline-size;
+  width: min(520px, 100%); padding: 3.8cqw 0 3.4cqw; display: grid; gap: 2cqw;
+  background: var(--kk-paper); border: 1px solid var(--kk-line); border-radius: 8px; overflow: hidden; color: var(--kk-ink);
+}
+@supports (animation-timing-function: linear(0, 1)) {
+  .swipe-inbox {
+    --ease-spring: linear(0, 0.039, 0.14, 0.282, 0.444, 0.61, 0.767, 0.905, 1.018, 1.104, 1.162, 1.195, 1.205, 1.198, 1.178, 1.149, 1.116, 1.082, 1.05, 1.021, 0.998, 0.98, 0.967, 0.96, 0.958, 0.959, 0.963, 0.969, 0.976, 0.983, 0.989, 0.995, 1);
+  }
+}
+.swipe-inbox .in-head, .swipe-inbox .help, .swipe-inbox .status, .swipe-inbox .again { margin-inline: 4.2cqw; }
+.swipe-inbox .app { font-size: 2.7cqw; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--kk-mute); line-height: 1.2; }
+.swipe-inbox .in-head h2 { font-size: 5.2cqw; font-weight: 700; margin-top: .8cqw; display: flex; align-items: center; gap: 1.6cqw; line-height: 1.15; letter-spacing: -.015em; text-wrap: balance; }
+.swipe-inbox .count { font-size: 2.8cqw; font-weight: 700; line-height: 1; padding: .8cqw 1.6cqw; border-radius: 999px; background: var(--kk-orange); color: var(--kk-ink); font-variant-numeric: tabular-nums; }
+.swipe-inbox .rows { border-top: 1px solid var(--kk-line); }
+.swipe-inbox .swipe { --swipe-face: var(--kk-paper); --swipe-archive: var(--color-steel, #5c666b); --swipe-delete: var(--color-ink, #14181a); border-bottom: 1px solid var(--kk-line); }
+.swipe-inbox .swipe-face { display: grid; grid-template-columns: 2cqw 1fr auto; align-items: center; gap: 2cqw; padding: 2.2cqw 2cqw 2.2cqw 3cqw; }
+.swipe-inbox .swipe.is-dragging .swipe-face { cursor: grabbing; }
+.swipe-inbox .dot { width: 1.6cqw; height: 1.6cqw; border-radius: 50%; }
+.swipe-inbox .is-unread .dot { background: var(--kk-orange); box-shadow: 0 0 0 1px var(--kk-ink); }
+.swipe-inbox .msg { min-width: 0; }
+.swipe-inbox .msg-top { display: flex; justify-content: space-between; gap: 2cqw; font-size: 4.2cqw; line-height: 1.25; }
+.swipe-inbox .when { font-size: 3.1cqw; color: var(--kk-mute); flex: none; font-variant-numeric: tabular-nums; }
+.swipe-inbox .msg-text { font-size: 3.6cqw; line-height: 1.3; color: var(--kk-mute); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.swipe-inbox .swipe-more { width: 44px; height: 44px; color: var(--kk-mute); }
+.swipe-inbox .help { font-size: 3.2cqw; line-height: 1.35; color: var(--kk-mute); }
+.swipe-inbox .status { font-size: 3.5cqw; line-height: 1.35; font-weight: 600; min-height: 1.35em; }
+.swipe-inbox .status[data-empty="true"] { display: none; }
+.swipe-inbox .again { justify-self: start; font: inherit; font-size: 3.5cqw; font-weight: 600; color: var(--kk-paper); background: var(--kk-ink); border: 0; border-radius: 999px; padding: 1.6cqw 3.2cqw; cursor: pointer; }
+.swipe-inbox .again[hidden] { display: none; }

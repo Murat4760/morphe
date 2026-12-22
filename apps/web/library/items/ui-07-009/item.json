@@ -1,0 +1,32 @@
+{
+  "id": "UI-07-009",
+  "n": 215,
+  "name": "Category grid",
+  "kit": "UI-07",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "react-icons": "^5.7.0",
+    "react-use-measure": "^2.1.7"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/collection-grid-disclosure/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Menu category tiles that open in place to show a short list of dishes and prices.",
+  "changes": [
+    "Add a reducedMotion prop defaulting to user so embedded previews can explicitly play motion while standalone reduced-motion frames stay still.",
+    "Change the collapsed disclosure and close control from click-only divs to keyboard-usable buttons with accessible names and aria-expanded.",
+    "Prefix item layout ids with the collection title so identical item names in different collections cannot share one layout identity.",
+    "Mark decorative icons aria-hidden.",
+    "Expand the small close button's hit area with a non-layout pseudo-element."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "UI-21-009",
+  "n": 306,
+  "name": "Hold to clear draft",
+  "kit": "UI-21",
+  "category": "booking",
+  "slots": ["button", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "hold-to-confirm.css"],
+  "source": {
+    "repo": "https://github.com/tammo1007/freedesignmd-library",
+    "commit": "ac4258d5449a3c280aed4b1ac737684ce7646ede",
+    "path": "library/buttons/HoldToConfirm.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A reversible booking-draft reset that requires a deliberate press and hold, while still letting the guest cancel by releasing early.",
+  "changes": [
+    "Moved the upstream inline stylesheet into hold-to-confirm.css and import it from component.tsx so the component carries its own styles.",
+    "Converted the checkmark animation shorthand to animation longhands and made the reduced-motion reset use animation-name only.",
+    "Added an optional autoDemo prop that starts one hold after mount for the library preview; standalone reduced-motion frames leave it idle while explicit preview playback may run it, and normal use is unchanged.",
+    "Kept the upstream hold, early-release drain, pointer capture, keyboard Space and Enter support, live region feedback and API.",
+    "Added the use client directive required by Next.js because the upstream file uses hooks without one.",
+    "Removed the upstream embedded demo markup and demo stylesheet; the library demo lives in demo.tsx.",
+    "Wrapped start and stop in useCallback for the preview timer and clear a pending reset when a new hold begins."
+  ]
+}

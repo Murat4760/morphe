@@ -1,0 +1,25 @@
+{
+  "id": "ANIM-03-004",
+  "n": 403,
+  "name": "Inline loading dots",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": ["button", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dots.css"],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/dots.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short pending state beside a booking or order label.",
+  "changes": [
+    "Move the injected keyframes into dots.css and import that stylesheet from the component.",
+    "Replace the inline animation shorthand with animation longhands so pause and direction utilities can override them.",
+    "Add a reduced-motion steady state while allowing the library preview's explicit Play to animate."
+  ]
+}

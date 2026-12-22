@@ -1,0 +1,29 @@
+{
+  "id": "CSS-03-013",
+  "n": 286,
+  "name": "Photo tile assembly",
+  "kit": "CSS-03",
+  "category": "gallery",
+  "slots": ["hero", "gallery"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "style.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/tile-image-assemble/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant hero or gallery photograph that assembles itself from small image tiles after the local file has loaded.",
+  "changes": [
+    "Copy style.css verbatim and port the pattern's tile-image-assemble.js logic into a React effect scoped to the component figure instead of a document-wide DOM scan.",
+    "Keep the upstream figure markup and expose the same figure.assemble() replay method on the DOM element.",
+    "Require the caller to supply the image source, alt text and intrinsic dimensions rather than shipping the upstream SVG artwork.",
+    "Add a temporary js wrapper class only after client mount so the upstream no-script image remains visible in server-rendered HTML.",
+    "Use the library preview-aware reduced-motion check with a preview-scoped CSS override so a standalone reduced-motion frame renders the whole photo immediately while explicit preview playback runs the tile assembly.",
+    "Parse s as well as ms in the tile timing custom properties because the Next CSS pipeline canonicalises 760ms to .76s while Web Animations numeric durations are milliseconds.",
+    "Cancel running tile animations, remove the tile layer, disconnect the intersection observer and remove load listeners on unmount."
+  ]
+}

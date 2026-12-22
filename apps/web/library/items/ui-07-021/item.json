@@ -1,0 +1,26 @@
+{
+  "id": "UI-07-021",
+  "n": 324,
+  "name": "Hero with guest quote",
+  "kit": "UI-07",
+  "category": "proof",
+  "slots": ["hero", "reviews"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/hero/hero-23/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A photo-led restaurant hero that supports the main booking action with one short guest quote.",
+  "changes": [
+    "Added an optional initialState prop so a reduced-motion rendering can start in the visible resting state; the upstream default remains hidden."
+  ]
+}

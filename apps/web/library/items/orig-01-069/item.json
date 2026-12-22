@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-069",
+  "n": 513,
+  "name": "Seasonal produce wheel",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "seasonal-produce-wheel.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "seasonal produce calendar",
+      "radial menu"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests explore which produce shapes a menu in each month of the year.",
+  "changes": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "UI-11-034",
+  "n": 327,
+  "name": "Step connector beam",
+  "kit": "UI-11",
+  "category": "info",
+  "slots": ["wrapper", "location"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/animated-beam.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Explaining a short order, kitchen and pickup process with a calm moving connector.",
+  "changes": [
+    "Hide the decorative SVG from assistive technology.",
+    "Draw only the static base path for reduced motion outside an explicit library preview playback.",
+    "Normalise endpoint measurements when the demo is inside a CSS-zoomed card so the SVG uses unzoomed coordinate space."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-019",
+  "n": 287,
+  "name": "Flavour swatch tile",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": ["menu", "gallery"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/product-cards/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing one dish or packaged sweet with flavour choices and a clear price.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with product, image, swatch, price, link and click props.",
+    "Required local image sources with explicit width and height instead of the remote trainer photo.",
+    "Replaced the numeric colour count with visible flavour names beside the swatch dots.",
+    "Allowed the image aspect class and article class name to be supplied so the demo can use a shallow restaurant photo crop at a responsive size."
+  ]
+}

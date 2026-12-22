@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-022",
+  "n": 466,
+  "name": "Quiet hours chart",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "quiet-hours-chart.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "hourly busyness bar chart",
+      "accessible chart with text values"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Helping guests choose a calmer hour before booking a table.",
+  "changes": []
+}

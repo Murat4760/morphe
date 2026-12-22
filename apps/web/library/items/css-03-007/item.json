@@ -1,0 +1,26 @@
+{
+  "id": "CSS-03-007",
+  "n": 239,
+  "name": "Peel-back special",
+  "kit": "CSS-03",
+  "category": "menu",
+  "slots": ["menu", "button"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "sticker-peel.css", "sticker-peel-theme.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/sticker-peel/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A small menu offer where the diner chooses to peel back a sticker and reveal a code.",
+  "changes": [
+    "Port the upstream sticker markup, stylesheet and click behaviour to a React component with controlled and uncontrolled open state.",
+    "Keep patterns/sticker-peel/style.css verbatim as sticker-peel.css; the separate sticker-peel-theme.css styles only the upstream demo's spd-* hooks with Morphe tokens.",
+    "Use a React useId for the controlled code element and a native button click handler instead of the upstream DOMContentLoaded script.",
+    "Provide the upstream --dur-base and --ease-out token values inline because the kit demo tokens.css is outside the copied pattern."
+  ]
+}

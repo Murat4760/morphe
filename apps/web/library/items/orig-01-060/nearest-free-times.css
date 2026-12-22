@@ -1,0 +1,257 @@
+.nft {
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.nft-card {
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 2.2cqw;
+  background: var(--color-white, #ffffff);
+  padding: 2cqw;
+}
+
+.nft-head {
+  display: flex;
+  height: 4.7cqw;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.6cqw;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+}
+
+.nft-booking,
+.nft-hours {
+  margin: 0;
+  overflow: hidden;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nft-booking {
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 3.75cqw;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.nft-hours {
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.75cqw;
+  font-weight: 620;
+}
+
+.nft-field {
+  margin-top: 1.1cqw;
+}
+
+.nft-label {
+  display: block;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.1cqw;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.nft-input {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  box-sizing: border-box;
+  margin-top: 0.45cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1.1cqw;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  color-scheme: light;
+  font: inherit;
+  font-size: 4.15cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0 1.2cqw;
+  transition-property: border-color, box-shadow;
+  transition-duration: 160ms;
+  transition-timing-function: ease-out;
+}
+
+.nft-input[aria-invalid="true"] {
+  box-shadow: inset 0.65cqw 0 0 var(--color-ink, #14181a);
+}
+
+.nft-hint {
+  margin: 0.55cqw 0 0;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.95cqw;
+  font-weight: 600;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nft-card[data-full="true"] .nft-hint {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.nft-notice-region {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition-property: grid-template-rows, opacity;
+  transition-duration: 260ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.nft-notice-region[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.nft-notice-clip {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.nft-notice {
+  display: flex;
+  min-height: 44px;
+  box-sizing: border-box;
+  align-items: center;
+  gap: 1cqw;
+  margin-top: 0.8cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1.2cqw;
+  background: var(--color-paper, #eef0ec);
+  padding: 0.55cqw 0.65cqw 0.55cqw 1cqw;
+  transform: translateY(-18%);
+  transition-property: transform;
+  transition-duration: 260ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.nft-notice-region[data-open="true"] .nft-notice {
+  transform: translateY(0);
+}
+
+.nft-message {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.25cqw;
+  margin: 0;
+  line-height: 1.05;
+}
+
+.nft-message strong {
+  overflow: hidden;
+  font-size: 3.35cqw;
+  font-weight: 760;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nft-message span {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.7cqw;
+  font-weight: 620;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nft-actions {
+  display: flex;
+  flex: none;
+  gap: 0.65cqw;
+}
+
+.nft-chip {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font-size: 3.25cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 760;
+  line-height: 1;
+  padding: 0 1cqw;
+  transition-property: background-color, color, transform;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+  white-space: nowrap;
+}
+
+.nft-chip:hover {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.nft-chip:active {
+  transform: scale(0.94);
+}
+
+.nft-none {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3cqw;
+  line-height: 1.15;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nft-input,
+  .nft-chip,
+  .nft-notice,
+  .nft-notice-region {
+    transition: none;
+  }
+
+  .nft-notice {
+    transform: none;
+  }
+
+  [data-preview-item] .nft-input,
+  [data-preview-item] .nft-chip {
+    transition-property: background-color, border-color, box-shadow, color, transform !important;
+    transition-duration: 150ms !important;
+    transition-timing-function: ease-out !important;
+  }
+
+  [data-preview-item] .nft-notice-region {
+    transition-property: grid-template-rows, opacity !important;
+    transition-duration: 260ms !important;
+    transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1) !important;
+  }
+
+  [data-preview-item] .nft-notice {
+    transform: translateY(-18%);
+    transition-property: transform !important;
+    transition-duration: 260ms !important;
+    transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1) !important;
+  }
+
+  [data-preview-item] .nft-notice-region[data-open="true"] .nft-notice {
+    transform: translateY(0);
+  }
+}

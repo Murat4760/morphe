@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-026",
+  "n": 470,
+  "name": "Interval frame grid",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "interval-frame-grid.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "thumbnails at fixed intervals",
+      "poster frame selection"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing a cover frame from a short restaurant promo without opening a video editor.",
+  "changes": []
+}

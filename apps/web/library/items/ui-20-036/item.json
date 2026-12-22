@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-036",
+  "n": 417,
+  "name": "Retro window notice",
+  "kit": "UI-20",
+  "category": "menu",
+  "slots": ["wrapper", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/neobrutalism/cards/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "A playful chef note or short service notice inside a menu section.",
+  "changes": [
+    "Ported the upstream article markup from a standalone HTML page into a React component with eyebrow, title and message props.",
+    "Moved the page-level maximum width onto the article so the component keeps the upstream measure.",
+    "Replaced the viewport-dependent sm:p-6 padding with container-sized clamp padding.",
+    "Marked the decorative title-bar squares aria-hidden and kept them non-interactive."
+  ]
+}

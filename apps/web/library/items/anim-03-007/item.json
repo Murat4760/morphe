@@ -1,0 +1,30 @@
+{
+  "id": "ANIM-03-007",
+  "n": 413,
+  "name": "Wave line loader",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": [
+    "wrapper",
+    "button"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/wave.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact menu, ordering or kitchen-status panel that needs a light text-sized loading signal beside one short line of copy.",
+  "changes": [
+    "Add \"use client\" and React refs/state for the reduced-motion adaptation.",
+    "Standalone reduced motion flattens the bars to a static line and disables the keyframes; inside [data-preview-item], explicit Preview Play is allowed to animate.",
+    "Split the upstream inline animation shorthand into animation-name, duration, timing-function and iteration-count longhands required by the item contract."
+  ]
+}

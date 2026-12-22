@@ -1,0 +1,28 @@
+{
+  "id": "UI-13-012",
+  "n": 220,
+  "name": "Raised button",
+  "kit": "UI-13",
+  "category": "nav",
+  "slots": ["button"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1"
+  },
+  "files": ["component.tsx", "colorUtils.ts"],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/raised-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A tactile booking or ordering button whose hover and shadow colours come from one brand colour.",
+  "changes": [
+    "Import the copied colorUtils helper locally instead of through the kit alias.",
+    "Copy src/lib/colorUtils.ts beside the component because the button imports it.",
+    "Replace transition-all and the inline all transition with explicit transition properties."
+  ]
+}

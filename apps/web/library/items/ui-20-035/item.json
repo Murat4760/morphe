@@ -1,0 +1,25 @@
+{
+  "id": "UI-20-035",
+  "n": 387,
+  "name": "Photo fraction pager",
+  "kit": "UI-20",
+  "category": "nav",
+  "slots": ["gallery", "nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/pagination/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Moving through a small set of dish or room photos one at a time.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with current page, total page, href and change-handler props.",
+    "Replaced the static 2/12 fraction with clamped page values while keeping the upstream nav, list, link, icon markup and Tailwind classes.",
+    "Prevented default link navigation for unmodified primary clicks when a change handler is supplied, so plain pagination links and modified-click opening can still navigate."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "UI-14-017",
+  "n": 337,
+  "name": "Clipped type echo",
+  "kit": "UI-14",
+  "category": "text",
+  "slots": [
+    "text",
+    "hero"
+  ],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "mirror-text.css"
+  ],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/text/mirror-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short menu or tasting headline with a quiet clipped echo on hover.",
+  "changes": [
+    "Import a co-located stylesheet from component.tsx.",
+    "Replace the missing ease-slow theme utility with the same cubic-bezier timing as an arbitrary Tailwind value.",
+    "Disable the hover transition under reduced motion outside an explicit library preview Play, and restore the transition and staggered delays for explicit preview playback."
+  ]
+}

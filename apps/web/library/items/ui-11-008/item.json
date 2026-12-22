@@ -1,0 +1,23 @@
+{
+  "id": "UI-11-008",
+  "n": 35,
+  "name": "Dot pattern",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["background", "hero", "footer"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/dot-pattern.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A dotted paper texture behind a menu heading or footer, with an optional slow glow on the dots.",
+  "changes": []
+}

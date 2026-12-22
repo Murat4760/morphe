@@ -1,0 +1,29 @@
+{
+  "id": "UI-15-008",
+  "n": 433,
+  "name": "Polished primitive button",
+  "kit": "UI-15",
+  "category": "nav",
+  "slots": ["button", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@base-ui/react": "^1.9.0",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx", "spinner.tsx"],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/coss-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A polished booking or ordering action with pressed, disabled and loading states already built in.",
+  "changes": [
+    "Rewrite the componentry workspace imports to @/lib/utils and the copied local spinner.",
+    "Copy the upstream spinner helper beside the component.",
+    "Pause the spinner under reduced motion while allowing the library preview's explicit Play to run it."
+  ]
+}

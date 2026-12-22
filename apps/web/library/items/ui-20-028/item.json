@@ -1,0 +1,27 @@
+{
+  "id": "UI-20-028",
+  "n": 344,
+  "name": "Gallery layout pair",
+  "kit": "UI-20",
+  "category": "nav",
+  "slots": ["gallery", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/application/button-groups/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Switching a small dish gallery between grid and list without leaving the page.",
+  "changes": [
+    "Ported the two upstream button and SVG markup blocks to React and kept their Tailwind styling.",
+    "Added controlled or uncontrolled layout state, click handling, type attributes and aria-pressed on the pressed view button.",
+    "Added a subtle aria-pressed background and text state because the static upstream example had no selected treatment.",
+    "The demo wires the pair to four local dish thumbnails and switches instantly, as the upstream example has no animation.",
+    "Corrected the bottom-right grid-icon path segment and tightened the demo list rows so they finish above the preview controls."
+  ]
+}

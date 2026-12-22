@@ -1,0 +1,33 @@
+{
+  "id": "CSS-03-010",
+  "n": 263,
+  "name": "Pull-cord lighting",
+  "kit": "CSS-03",
+  "category": "nav",
+  "slots": [
+    "nav",
+    "button"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "pull-cord.ts",
+    "pull-cord.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/light-pull-cord/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A playful light and dark switch near the top of a restaurant page or menu card.",
+  "changes": [
+    "Port the upstream HTML control, stylesheet and Verlet chain script to a React component and ES module with setup and teardown, while keeping the simulation, drag, tap, keyboard and theme-switch behavior.",
+    "Remove the upstream demo-page .js ancestor requirement from the scripted-handle selector and synchronise the --pull-length custom property with the length prop.",
+    "Make reduced-motion handling preview-aware so standalone reduced-motion use switches instantly while an explicit library preview Play can show the chain motion.",
+    "Expose the upstream root.cord pull and isOn API with types and clean up listeners, animation frames, the resize observer and the generated SVG on unmount."
+  ]
+}

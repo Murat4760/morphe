@@ -1,0 +1,29 @@
+@keyframes loading-ui-dots-blink {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+
+  20% {
+    opacity: 1;
+  }
+}
+
+.loading-ui-dots [data-slot="dot"] {
+  animation-name: loading-ui-dots-blink;
+  animation-duration: var(--duration, 1.4s);
+  animation-timing-function: ease;
+  animation-iteration-count: infinite;
+  animation-fill-mode: both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-ui-dots [data-slot="dot"] {
+    animation-name: none;
+    opacity: 0.45;
+  }
+
+  [data-preview-item] .loading-ui-dots [data-slot="dot"] {
+    animation-name: loading-ui-dots-blink;
+  }
+}

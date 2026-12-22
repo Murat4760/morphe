@@ -1,0 +1,33 @@
+{
+  "id": "UI-01-021",
+  "n": 362,
+  "name": "Expanding toolbar",
+  "kit": "UI-01",
+  "category": "nav",
+  "slots": ["nav", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "react-use-measure": "^2.1.7",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx", "useClickOutside.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/toolbar-expandable.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact icon bar for hours, address, calling or quick booking details.",
+  "changes": [
+    "Copy the upstream toolbar and useClickOutside hook, moving the hook import to a local file as required by the library contract and widening the hook ref type to RefObject<T | null> for React 19 nullable refs.",
+    "Type the upstream spring as Motion's Transition type.",
+    "Export a ToolbarExpandableItem type, expose the item list and className as props, and retain the upstream items as defaults.",
+    "Change the root from absolute bottom positioning to relative positioning so callers control placement; the demo anchors it above the library controls.",
+    "Add reducedMotion=user to MotionConfig, aria-expanded and aria-controls on the buttons, a stable panel id, Escape-key closing, and a stable close callback.",
+    "Measure offset widths and heights so the measurements remain layout sizes when a caller scales the toolbar for presentation.",
+    "Add shadow-sm to the toolbar surface."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-038",
+  "n": 482,
+  "name": "Pickup delay notice",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "pickup-delay-notice.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "service status levels",
+      "aria-live polite"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Setting a clear pickup expectation when the kitchen is running behind.",
+  "changes": []
+}

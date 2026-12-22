@@ -1,0 +1,28 @@
+{
+  "id": "UI-11-022",
+  "n": 105,
+  "name": "Dotted map",
+  "kit": "UI-11",
+  "category": "proof",
+  "slots": [
+    "location",
+    "gallery"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "svg-dotted-map": "^2.1.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/dotted-map.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A dotted world map with pulsing pins for suppliers or locations.",
+  "changes": []
+}

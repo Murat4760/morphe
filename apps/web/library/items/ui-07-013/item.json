@@ -1,0 +1,41 @@
+{
+  "id": "UI-07-013",
+  "n": 251,
+  "name": "QR reveal",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": [
+    "booking",
+    "location",
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "qrcode.react": "^4.2.0",
+    "react-icons": "^5.7.0",
+    "react-use-measure": "^2.1.7"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/show-qr/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Revealing a locally drawn menu or guest link QR code beside a booking or table-card action.",
+  "changes": [
+    "Changed the clickable upstream divs to real buttons with types, aria-expanded, aria-controls and an accessible close label.",
+    "Added controlled and default expanded state props so a host page or demo can drive the click interaction.",
+    "Made the fixed 500px-high upstream wrapper fill its parent and compacted the panel, QR box and action row so the component fits small cards while keeping 44px targets.",
+    "Measured the expanding content with offset sizes so zoom-scaled library posters do not double-count the preview zoom and push the QR out of frame.",
+    "Added a reducedMotion prop and zero-duration transitions while keeping MotionConfig reduced-motion behavior available by default.",
+    "Guarded clipboard writing with a textarea fallback and failure handling instead of allowing an unhandled promise rejection.",
+    "Reduced icon and text sizes for the compact card presentation and marked decorative icons hidden from assistive technology."
+  ]
+}

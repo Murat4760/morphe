@@ -1,0 +1,95 @@
+/*!
+ * Enter/exit keyframes adapted from tw-animate-css — MIT License
+ * Copyright (c) 2025 Wombosvideo
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ *
+ * Only the enter/exit keyframes and the variables they read are vendored here.
+ */
+@property --tw-enter-opacity{syntax:"*";inherits:false;initial-value:1}
+@property --tw-enter-scale{syntax:"*";inherits:false;initial-value:1}
+@property --tw-enter-translate-x{syntax:"*";inherits:false;initial-value:0}
+@property --tw-enter-translate-y{syntax:"*";inherits:false;initial-value:0}
+@property --tw-exit-opacity{syntax:"*";inherits:false;initial-value:1}
+@property --tw-exit-scale{syntax:"*";inherits:false;initial-value:1}
+@property --tw-exit-translate-x{syntax:"*";inherits:false;initial-value:0}
+@property --tw-exit-translate-y{syntax:"*";inherits:false;initial-value:0}
+
+@keyframes ui-19-menu-enter {
+  from {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0) scale3d(var(--tw-enter-scale, 1), var(--tw-enter-scale, 1), var(--tw-enter-scale, 1));
+  }
+}
+
+@keyframes ui-19-menu-exit {
+  to {
+    opacity: var(--tw-exit-opacity, 1);
+    transform: translate3d(var(--tw-exit-translate-x, 0), var(--tw-exit-translate-y, 0), 0) scale3d(var(--tw-exit-scale, 1), var(--tw-exit-scale, 1), var(--tw-exit-scale, 1));
+  }
+}
+
+.ui-19-menu-motion[data-state="open"] {
+  --tw-enter-opacity: 0;
+  --tw-enter-scale: 0.95;
+  animation-name: ui-19-menu-enter;
+  animation-duration: 150ms;
+  animation-timing-function: ease;
+}
+
+.ui-19-menu-motion[data-state="closed"] {
+  --tw-exit-opacity: 0;
+  --tw-exit-scale: 0.95;
+  animation-name: ui-19-menu-exit;
+  animation-duration: 150ms;
+  animation-timing-function: ease;
+}
+
+.ui-19-menu-motion[data-side="bottom"][data-state="open"] { --tw-enter-translate-y: -0.5rem; }
+.ui-19-menu-motion[data-side="top"][data-state="open"] { --tw-enter-translate-y: 0.5rem; }
+.ui-19-menu-motion[data-side="right"][data-state="open"] { --tw-enter-translate-x: -0.5rem; }
+.ui-19-menu-motion[data-side="left"][data-state="open"] { --tw-enter-translate-x: 0.5rem; }
+.ui-19-menu-motion[data-side="bottom"][data-state="closed"] { --tw-exit-translate-y: -0.5rem; }
+.ui-19-menu-motion[data-side="top"][data-state="closed"] { --tw-exit-translate-y: 0.5rem; }
+.ui-19-menu-motion[data-side="right"][data-state="closed"] { --tw-exit-translate-x: -0.5rem; }
+.ui-19-menu-motion[data-side="left"][data-state="closed"] { --tw-exit-translate-x: 0.5rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-19-menu-motion:not([data-preview-item] *) {
+    animation-name: none !important;
+  }
+
+  [data-preview-item] .ui-19-menu-motion[data-state="open"] {
+    --tw-enter-scale: 1 !important;
+    --tw-enter-translate-x: 0 !important;
+    --tw-enter-translate-y: 0 !important;
+    animation-name: ui-19-menu-enter !important;
+    animation-duration: 100ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+
+  [data-preview-item] .ui-19-menu-motion[data-state="closed"] {
+    --tw-exit-scale: 1 !important;
+    --tw-exit-translate-x: 0 !important;
+    --tw-exit-translate-y: 0 !important;
+    animation-name: ui-19-menu-exit !important;
+    animation-duration: 100ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+}

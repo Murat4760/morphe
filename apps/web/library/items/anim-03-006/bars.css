@@ -1,0 +1,11 @@
+@media (prefers-reduced-motion: reduce) {
+  .loading-ui-bars > span[aria-hidden="true"] {
+    animation-name: none !important;
+    opacity: 0.8;
+    transform: scaleY(0.78);
+  }
+
+  [data-preview-item] .loading-ui-bars > span[aria-hidden="true"] {
+    animation-name: loading-ui-wave-bars !important;
+  }
+}

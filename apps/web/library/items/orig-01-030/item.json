@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-030",
+  "n": 474,
+  "name": "Drop cap story opener",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "drop-cap-story.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "drop cap",
+      "CSS initial-letter",
+      "small caps lead-in"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Opening a short restaurant story or house note with a composed editorial first paragraph.",
+  "changes": []
+}

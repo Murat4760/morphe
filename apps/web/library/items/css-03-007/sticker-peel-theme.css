@@ -1,0 +1,71 @@
+/* Visual dressing for the upstream spd-* hooks, using Morphe tokens. */
+.spd-sticker {
+  flex: none;
+  transform: rotate(-4deg);
+}
+
+.spd-face {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: max(1px, calc(var(--sp-size) * 0.012)) solid var(--color-ink);
+  background: var(--color-plate);
+  color: var(--color-ink);
+  font-size: calc(var(--sp-size) * 0.13);
+  font-weight: 750;
+  line-height: 0.95;
+  text-align: center;
+}
+
+.spd-face b {
+  display: block;
+  font-size: calc(var(--sp-size) * 0.27);
+  font-weight: 850;
+  letter-spacing: -0.035em;
+  line-height: 0.9;
+}
+
+.spd-face small {
+  display: block;
+  margin-top: calc(var(--sp-size) * 0.045);
+  font-family: var(--font-mono);
+  font-size: calc(var(--sp-size) * 0.105);
+  font-weight: 650;
+  letter-spacing: 0.035em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.spd-under {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: calc(var(--sp-size) * 0.07);
+  background: var(--color-white);
+  box-shadow: inset 0 0 0 max(1px, calc(var(--sp-size) * 0.01)) var(--color-rail);
+  color: var(--color-ink);
+}
+
+.spd-code {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: calc(var(--sp-size) * 0.018);
+  line-height: 1;
+  text-align: right;
+}
+
+.spd-code span {
+  font-family: var(--font-mono);
+  font-size: calc(var(--sp-size) * 0.095);
+  font-weight: 650;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.spd-code strong {
+  font-size: calc(var(--sp-size) * 0.14);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}

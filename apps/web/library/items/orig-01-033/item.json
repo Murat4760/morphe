@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-033",
+  "n": 477,
+  "name": "Gift card builder",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "gift-card-builder.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["gift card purchase flow", "live preview"]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant gift card panel where guests can choose an amount and see the card update before checkout.",
+  "changes": []
+}

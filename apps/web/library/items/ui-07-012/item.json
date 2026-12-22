@@ -1,0 +1,28 @@
+{
+  "id": "UI-07-012",
+  "n": 242,
+  "name": "Labelled progress",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["booking", "wrapper"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/labeled-progress-indicator/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short booking hold state that explains which step is being checked while the bar fills.",
+  "changes": [
+    "Add a preview-aware reduced-motion check that waits for matchMedia, then stops label cycling, removes the infinite shine and renders the bar without animated travel in standalone reduced-motion use.",
+    "Let the fixed 320px progress track shrink on narrow screens with w-full max-w-[320px].",
+    "Guard an empty labels array and keep the current label index within the labels length.",
+    "Add progressbar semantics with the parsed percentage as aria-valuenow."
+  ]
+}

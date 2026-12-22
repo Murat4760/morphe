@@ -1,0 +1,211 @@
+.mo-timeline {
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.mo-timeline-inner {
+  box-sizing: border-box;
+  height: 100%;
+  padding: 3.6cqw 4cqw 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.mo-timeline-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 3cqw;
+  min-width: 0;
+}
+
+.mo-timeline-kicker {
+  margin: 0;
+  color: var(--color-steel);
+  font-family: var(--font-mono);
+  font-size: 3.8cqw;
+  font-weight: 600;
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.mo-timeline-title {
+  margin: 0.8cqw 0 0;
+  max-width: 100%;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: 5.5cqw;
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mo-timeline-readout {
+  flex: none;
+  box-sizing: border-box;
+  min-width: 22cqw;
+  padding: 1.5cqw 2cqw;
+  border: 1px solid var(--color-rail);
+  border-bottom-width: 3px;
+  border-radius: 6px;
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 4.5cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+}
+
+.mo-timeline-track {
+  position: relative;
+  height: 21cqw;
+  margin-top: 2.2cqw;
+  overflow: hidden;
+  border: 1px solid var(--color-ink);
+  border-bottom-width: 3px;
+  border-radius: 7px;
+  background: var(--color-white);
+  cursor: ew-resize;
+  touch-action: none;
+  user-select: none;
+}
+
+.mo-timeline-track:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.mo-timeline-strip {
+  position: absolute;
+  inset: 0;
+  display: flex;
+}
+
+.mo-timeline-image {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  flex: 1 1 0;
+  object-fit: cover;
+  border-right: 1px solid var(--color-rail);
+}
+
+.mo-timeline-image:last-child {
+  border-right: 0;
+}
+
+.mo-timeline-progress {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: color-mix(in srgb, var(--color-plate) 24%, transparent);
+  border-right: 1px solid color-mix(in srgb, var(--color-plate) 70%, var(--color-ink));
+  pointer-events: none;
+}
+
+.mo-timeline-marker {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0.45cqw;
+  min-width: 2px;
+  background: var(--color-ink);
+  opacity: 0.78;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.mo-timeline-marker::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1.8cqw;
+  height: 1.8cqw;
+  min-width: 7px;
+  min-height: 7px;
+  background: var(--color-plate);
+  border: 1px solid var(--color-ink);
+  border-radius: 999px;
+  transform: translate(-50%, -20%);
+}
+
+.mo-timeline-playhead {
+  position: absolute;
+  top: -1px;
+  bottom: -1px;
+  width: 0.8cqw;
+  min-width: 3px;
+  background: var(--color-ink);
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+
+.mo-timeline-playhead::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0.7cqw;
+  width: 2.5cqw;
+  height: 2.5cqw;
+  min-width: 9px;
+  min-height: 9px;
+  background: var(--color-plate);
+  border: 1.5px solid var(--color-ink);
+  border-radius: 999px;
+  transform: translateX(-50%);
+}
+
+.mo-timeline-chapters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5cqw;
+  margin-top: 2.2cqw;
+}
+
+.mo-timeline-chapter {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 1cqw;
+  color: var(--color-ink);
+  font-size: 4cqw;
+  font-weight: 650;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.mo-timeline-dot {
+  width: 1.3cqw;
+  height: 1.3cqw;
+  min-width: 5px;
+  min-height: 5px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--color-plate);
+  box-shadow: 0 0 0 1px var(--color-ink);
+}
+
+.mo-timeline-chapter-time {
+  margin-left: auto;
+  color: var(--color-steel);
+  font-family: var(--font-mono);
+  font-size: 3.6cqw;
+  font-variant-numeric: tabular-nums;
+}
+
+.mo-timeline-help {
+  margin: 1.8cqw 0 0;
+  color: var(--color-steel);
+  font-size: 3.9cqw;
+  line-height: 1.2;
+}

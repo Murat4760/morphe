@@ -1,0 +1,36 @@
+{
+  "id": "UI-15-005",
+  "n": 169,
+  "name": "Image ripple",
+  "kit": "UI-15",
+  "category": "3d",
+  "slots": [
+    "menu",
+    "gallery"
+  ],
+  "trigger": "hover",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "three": "^0.187.0"
+  },
+  "files": [
+    "component.tsx",
+    "webgl-error-boundary.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/image-ripple-effect.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A menu feature or gallery image that reacts with a liquid ripple as the guest moves a pointer over it.",
+  "changes": [
+    "Rewired the WebGL error boundary import to the copied local file.",
+    "Added an optional normalized demoPointer prop so the library demo can play without synthetic window events; ordinary pointer interaction is unchanged.",
+    "Initialised the feedback textures before shader material creation; the upstream null-first uniforms rendered black with current three/R3F versions.",
+    "Renamed the generated fallback image label to plain sample copy."
+  ]
+}

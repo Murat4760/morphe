@@ -1,0 +1,28 @@
+{
+  "id": "UI-19-004",
+  "n": 231,
+  "name": "Service window select",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["component.tsx", "label.tsx", "select-native.tsx"],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-191.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing a broad collection or delivery window in a restaurant order form.",
+  "changes": [
+    "Replaced the hardcoded example options with a required windows prop and added label, name, required, value, defaultValue, autoComplete, disabled and change-handler props.",
+    "Changed the select height from 36px to 44px and gave it an explicit background colour.",
+    "Localized the registry utility imports."
+  ]
+}

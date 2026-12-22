@@ -1,0 +1,31 @@
+{
+  "id": "ANIM-03-005",
+  "n": 406,
+  "name": "Open now pulse",
+  "kit": "ANIM-03",
+  "category": "status",
+  "slots": [
+    "location",
+    "nav"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/turbostarter/loading-ui",
+    "commit": "7b6e98ac1dc26c3a5cf924d1c213850d64b312a8",
+    "path": "src/registry/components/loading-ui/pulse-dot.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small live status dot beside computed opening hours in a header, footer or location block.",
+  "changes": [
+    "Add a label prop so the hidden status text can say Open now instead of Loading.",
+    "Import the React type used by the component props.",
+    "Use animation longhands instead of the animation shorthand.",
+    "Stop the pulse under reduced motion while allowing the preview's explicit Play state."
+  ]
+}

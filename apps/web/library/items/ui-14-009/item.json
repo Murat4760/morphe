@@ -1,0 +1,27 @@
+{
+  "id": "UI-14-009",
+  "n": 245,
+  "name": "Twin photo booth",
+  "kit": "UI-14",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "photo-booth.css"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/image/photo-booth.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing two small food photos that gently magnify when a guest points at one.",
+  "changes": [
+    "Import photo-booth.css from the component and add a data-photo-booth hook for reduced-motion control.",
+    "Disable hover magnification and transition movement for standalone reduced motion, covering Tailwind v4's independent scale property, while allowing an explicit library preview Play to use the upstream hover effect.",
+    "Add explicit width and height attributes to the fixed-size images.",
+    "Change the collection API to carry meaningful alt text with each image and expose the photographs to assistive technology.",
+    "Add a container to the root and change the four-column sm viewport variant to a container query."
+  ]
+}

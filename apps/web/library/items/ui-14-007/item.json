@@ -1,0 +1,26 @@
+{
+  "id": "UI-14-007",
+  "n": 224,
+  "name": "Guest reply preview",
+  "kit": "UI-14",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/card/card-comment.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact review or guest-comment card that reveals the host reply on hover, tap or focus.",
+  "changes": [
+    "Make the card focusable and named so keyboard and touch users can reveal the reply as well as pointer users.",
+    "Mirror the upstream hover end states for focus within the card.",
+    "Remove the transition under prefers-reduced-motion so the comment and reply switch instantly.",
+    "Reduce the upstream 192px card to a 132px thread and compact its padding so the reply fits inside that height."
+  ]
+}

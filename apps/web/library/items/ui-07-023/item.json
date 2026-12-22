@@ -1,0 +1,29 @@
+{
+  "id": "UI-07-023",
+  "n": 342,
+  "name": "Action banner",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["hero", "booking", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["button.tsx", "component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/cta/cta-1/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A single reservation or catering prompt between menu, gallery and footer sections.",
+  "changes": [
+    "Import the upstream Base UI button helper locally.",
+    "Render the documented but previously unused icon prop.",
+    "Replace md viewport variants with container queries and add a container root.",
+    "Replace transition-all in the button helper with explicit transition properties."
+  ]
+}

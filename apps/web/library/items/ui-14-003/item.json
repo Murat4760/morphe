@@ -1,0 +1,31 @@
+{
+  "id": "UI-14-003",
+  "n": 150,
+  "name": "Calendar event",
+  "kit": "UI-14",
+  "category": "info",
+  "slots": [
+    "booking",
+    "wrapper"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "calendar-event.css"
+  ],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/widget/calendar-event.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a restaurant day of service, classes or small events in one compact card.",
+  "changes": [
+    "Copy the upstream enter animation as local longhand CSS in calendar-event.css, replacing the kit-wide tw-animate-css utilities while keeping the same fade and upward slide timing.",
+    "Kept the upstream amber, rose and cyan event variants and the red weekday in the demo as a recorded palette exception because the component exposes no neutral variant.",
+    "Scoped the reduced-motion CSS so an explicit library preview Play can still run the enter animation."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ICON-02-001",
+  "n": 187,
+  "name": "Social and review link icons",
+  "kit": "ICON-02",
+  "category": "info",
+  "slots": ["footer", "location", "nav"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["LICENSE-tabler.md", "NOTICE.md", "assets.ts", "artwork.tsx", "component.tsx"],
+  "source": {
+    "repo": "https://github.com/tabler/tabler-icons",
+    "commit": "7decefce8b6cad6d87b0524929c0d9508d030650",
+    "path": "icons/outline/brand-instagram.svg"
+  },
+  "licence": "MIT",
+  "goodFor": "Footer or contact rows linking to a venue's real social profile, map listing or review page with recognisable outline brand marks.",
+  "changes": [
+    "Embedded the approved eight Tabler brand icons with unchanged path data; XML comments and redundant root dimensions were omitted, and hyphenated root attributes became equivalent React SVG props.",
+    "Packaged the exact upstream MIT licence and a NOTICE explaining that the licence covers the drawings but not the underlying trademarks.",
+    "Built a React link-list API around the static artwork: every link requires a real href and label, written labels are shown by default, and icon-only links keep the label through aria-label and visually hidden text.",
+    "Links use 44px minimum targets and a static colour-only hover or focus-visible state; there is no motion, network request, tracking script or reduced-motion variant.",
+    "The demo links only to the correct service domains or wa.me format and renders them without fetching anything; it uses the required demo phone format 000 000 0000."
+  ]
+}

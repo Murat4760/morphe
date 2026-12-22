@@ -1,0 +1,7 @@
+:where(.fd-tr){margin:0;padding:0;border:0;background:none;color:inherit;
+  font:700 clamp(3rem,9cqw,7rem)/.92 "SF Pro Display",ui-sans-serif,-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;letter-spacing:-.04em;text-wrap:balance}
+.fd-tr,.fd-tr *{box-sizing:border-box}
+.fd-tr{position:relative;display:block;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.fd-tr-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.fd-tr-w{position:relative;display:inline-block;margin:0;padding:0;white-space:nowrap}
+.fd-tr-c{display:inline-block;margin:0;padding:0;will-change:transform;transform-origin:50% 70%}

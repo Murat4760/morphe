@@ -1,0 +1,21 @@
+{
+  "id": "UI-11-043",
+  "n": 441,
+  "name": "Graph paper backdrop",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["background", "menu", "location", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/grid-pattern.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A measured paper grid behind menus, opening hours, maps or simple restaurant information.",
+  "changes": []
+}

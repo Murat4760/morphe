@@ -1,0 +1,21 @@
+{
+  "id": "UI-10-018",
+  "n": 340,
+  "name": "Paper grain overlay",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": ["background", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/texture-overlay.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Giving a menu sheet or specials card the feel of printed paper without motion.",
+  "changes": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "UI-11-014",
+  "n": 95,
+  "name": "Shimmer button",
+  "kit": "UI-11",
+  "category": "nav",
+  "slots": ["button", "nav"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "shimmer-button.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/shimmer-button.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A rare primary booking action that can carry a continuous shimmer.",
+  "changes": [
+    "Import ./shimmer-button.css from component.tsx so the copied component carries its required keyframes.",
+    "Add the registry's shimmer-slide and spin-around keyframes with animation longhands and reduced-motion handling.",
+    "Replace the reduced-motion spark utility with a local class so standalone reduced frames hide it while an explicitly played preview can still show the shimmer."
+  ]
+}

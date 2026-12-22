@@ -1,0 +1,25 @@
+{
+  "id": "UI-03-013",
+  "n": 140,
+  "name": "Stacked empty state",
+  "kit": "UI-03",
+  "category": "status",
+  "slots": ["wrapper", "menu", "reviews"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/stacked-empty-state.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A friendly blank slate for an unpublished menu, review list or daily-specials board.",
+  "changes": [
+    "Add an optional iconClassName prop so the icon tile can use the host palette instead of the upstream blue default."
+  ]
+}

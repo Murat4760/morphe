@@ -1,0 +1,38 @@
+{
+  "id": "UI-16-007",
+  "n": 404,
+  "name": "Metaball blobs field",
+  "kit": "UI-16",
+  "category": "background",
+  "slots": [
+    "background"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/glsl.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/shader.tsx",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/metaballs.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A soft animated background behind a casual dessert or pizzeria panel.",
+  "changes": [
+    "Point dither-core imports at local relative files so the copied item is self-contained.",
+    "Package the registry dither tokens as dither-tokens.css with site-token fallbacks and import it from the component.",
+    "Replace upstream toSorted in lib/dither/shader.tsx with spread-plus-sort for the ES2022 Vite target.",
+    "Throw a preview error when WebGL or shader setup fails instead of leaving only the fallback."
+  ]
+}

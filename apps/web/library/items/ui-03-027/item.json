@@ -1,0 +1,30 @@
+{
+  "id": "UI-03-027",
+  "n": 270,
+  "name": "Rainy window",
+  "kit": "UI-03",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/rain-glass-background.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A wet-weather hero or atmospheric dining-room background that guests can wipe clear.",
+  "changes": [
+    "Added a render-time WebGL2 failure throw instead of the upstream silent return.",
+    "Released the raw WebGL context with WEBGL_lose_context when the canvas is disconnected during cleanup.",
+    "Kept the upstream reduced-motion still but exempted library previews so explicit Play can run the rain loop.",
+    "The demo passes a local restaurant-room sample image rather than using the upstream Unsplash default.",
+    "The demo scales the fixed-size hero stage and overrides only presentation sizes so the card keeps the bottom control strip clear."
+  ]
+}

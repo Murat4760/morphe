@@ -1,0 +1,33 @@
+{
+  "id": "UI-07-011",
+  "n": 234,
+  "name": "Voucher code field",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["booking", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/licence-key/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact gift-card or promo-code entry inside a restaurant booking or pre-order form.",
+  "changes": [
+    "Added the client directive, renamed the license-key copy to restaurant voucher copy and replaced the full-screen height with full-height embedding.",
+    "Added configurable label, placeholder, prompt, activateLabel, initialValue and className props.",
+    "Wrapped the input in a real form, made Activate a submit button, marked the field required and wired activation to a prop.",
+    "Replaced the clickable div with a real collapsed button that exposes aria-expanded and aria-controls.",
+    "Added a persistent visible label, input name, autocomplete=off and spellcheck=false.",
+    "Added configurable open and closed widths so the pill can fit embedded cards.",
+    "Added reducedMotion=user and replaced the input's removed focus outline with a visible focus style.",
+    "Made the activation button at least 44px high.",
+    "Returned focus to the collapsed trigger after activation."
+  ]
+}

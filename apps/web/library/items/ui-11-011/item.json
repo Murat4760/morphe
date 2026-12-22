@@ -1,0 +1,32 @@
+{
+  "id": "UI-11-011",
+  "n": 56,
+  "name": "Hero video dialog",
+  "kit": "UI-11",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx", "webm.ts", "kitchen-oven.webm"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/hero-video-dialog.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Let guests open a short tour of the kitchen from a still photo.",
+  "changes": [
+    "Constrain the overlay and close control to the thumbnail, fit the play icon to the container and use theme colors.",
+    "Use dialog semantics, a named close button, focus restoration and Escape instead of closing on player interactions.",
+    "Use native controls for direct video files so keyboard events stay in the dialog; keep the iframe for embeds.",
+    "Use a fade and suppress hover scaling for reduced motion.",
+    "Package the demo clip inside the item folder with type-only asset references; resolve it with new URL so Next and Vite emit it only for the demo.",
+    "Add aria-modal, focus the close button only behind a fine-pointer guard, and support a transcript note linked to the video.",
+    "Rename the packaged demo clip to a venue-neutral file name."
+  ]
+}

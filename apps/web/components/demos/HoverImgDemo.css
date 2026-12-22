@@ -1,0 +1,18 @@
+.demo-hoverimg .hover-img-container {
+  --hi-bg: #eef0ec;
+  --hi-text: #14181a;
+  --hi-text-muted: #5c666b;
+  --hi-border: #c9cec8;
+  font-family: var(--font-sans);
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .demo-hoverimg .hover-img-thumbnail-wrapper {
+    display: flex;
+  }
+  .demo-hoverimg .hover-img-compact .hover-img-thumbnail-wrapper {
+    width: 120px;
+    height: 75px;
+  }
+}

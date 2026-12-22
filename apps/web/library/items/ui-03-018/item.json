@@ -1,0 +1,34 @@
+{
+  "id": "UI-03-018",
+  "n": 161,
+  "name": "Helpful rating",
+  "kit": "UI-03",
+  "category": "proof",
+  "slots": [
+    "reviews"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/helpful-rating.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Collecting detailed guest feedback after a menu, booking or help page.",
+  "changes": [
+    "Added an optional defaultValue prop so a caller can show one rating pre-selected.",
+    "Kept component motion running in explicit library previews when reduced motion is requested, while standalone reduced-motion use remains still.",
+    "Raised the rating faces and reason chips to 44px hit targets as an accessibility fix."
+  ]
+}

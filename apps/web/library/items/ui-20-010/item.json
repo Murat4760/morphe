@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-010",
+  "n": 237,
+  "name": "Offset tasting invitation",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["hero", "booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/ctas/3.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Promoting a dated tasting menu or seasonal sitting with one image and a direct booking or menu link.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with text, link and image props.",
+    "Replaced the remote image with a required local source, explicit dimensions and meaningful alternative text.",
+    "Changed the upstream indigo accent and white surface to this app's ink, paper and plate theme tokens.",
+    "Kept the two-column composition at embedded widths rather than using viewport breakpoints."
+  ]
+}

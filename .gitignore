@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.scratch/
+.qa/
+*.tsbuildinfo
+.env*
+.vercel
+.DS_Store
+docs/qa/

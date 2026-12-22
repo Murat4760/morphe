@@ -1,0 +1,44 @@
+{
+  "id": "UI-16-017",
+  "n": 438,
+  "name": "Pixel brand mark",
+  "kit": "UI-16",
+  "category": "nav",
+  "slots": ["footer", "nav"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-image.tsx",
+    "dither-tokens.css",
+    "mark.svg",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/diffuse.ts",
+    "lib/dither/fill.tsx",
+    "lib/dither/glsl.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/pattern.tsx",
+    "lib/dither/shader.tsx",
+    "lib/dither/style.ts",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/dithered-logo.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small printed restaurant mark in a navigation bar or footer when a slow scan suits the brand.",
+  "changes": [
+    "Point dither-image and dither-core imports at local relative files so the copied item is self-contained.",
+    "Copy the dither-image helper beside the component, trimmed to the rasterizing, sizing, loading and viewport APIs DitheredLogo uses, with the same import-path and ES2022 toSorted adjustments used for the earlier dither items; rewrite useSeen to latch from the IntersectionObserver callback so the helper passes the shared React lint rule.",
+    "Package the registry dither tokens as dither-tokens.css with site-token fallbacks and scoped light-preview overrides; dither-image imports it.",
+    "Make useFrameLoop treat reduced motion as a standalone still only when the component is not inside an explicit library preview Play frame.",
+    "Add an original geometric meal monogram SVG for the demo and downstream use."
+  ]
+}

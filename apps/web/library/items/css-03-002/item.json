@@ -1,0 +1,32 @@
+{
+  "id": "CSS-03-002",
+  "n": 196,
+  "name": "Fold-out directions",
+  "kit": "CSS-03",
+  "category": "info",
+  "slots": [
+    "location"
+  ],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "style.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/panel-map-fold/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Printed directions that open from a small folded strip into a full route map.",
+  "changes": [
+    "Copied patterns/panel-map-fold/style.css unchanged.",
+    "Ported the companion auto-init DOM script into a typed React component: same nested panel structure, fold maths, damped spring, pointer input, keyboard slider behaviour and aria-valuetext.",
+    "Added instance cleanup so React strict remounts restore the original SVG child instead of duplicating panels.",
+    "Exposed the upstream el.mapfold.set(value) API through a React ref and the foldchange event through onFoldChange.",
+    "The demo replaces the wedding map with invented restaurant directions and a compact schematic SVG; the engine and stylesheet are unchanged."
+  ]
+}

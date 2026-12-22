@@ -1,0 +1,36 @@
+{
+  "id": "UI-07-017",
+  "n": 285,
+  "name": "Centred photo hero",
+  "kit": "UI-07",
+  "category": "nav",
+  "slots": ["hero", "nav"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "motion": "^14.14.0",
+    "react-icons": "^5.7.0"
+  },
+  "files": ["component.tsx", "logo-icon.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/hero/hero-6/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A centred restaurant hero over a dark dining-room photograph with compact navigation and booking actions.",
+  "changes": [
+    "Add the \"use client\" directive and replace the kit logo import with a local neutral restaurant mark.",
+    "Remove the remote default background image; callers supply the photo and a dark fallback remains when it is omitted.",
+    "Replace the default kit wordmark and real publication logos with neutral empty defaults, and render the trusted row only when it has content.",
+    "Convert viewport breakpoints, screen-height minimums and vw type sizing to container queries, cqw sizing and full-height container layout for embedded use.",
+    "Keep overlays inside the component by changing the mobile menu from fixed to absolute positioning and allowing it to scroll when space is short.",
+    "Render the previously unused eyebrow prop when supplied.",
+    "Use useReducedMotion so the hero renders in its resting state instead of running the entrance motion when reduced motion is requested.",
+    "Strengthen the dark photo overlay from ten to twenty-five percent so centred white copy keeps usable contrast on bright areas of a restaurant photograph.",
+    "Give dotted buttons an explicit white focus-visible outline because their decorative upstream outline otherwise overrides the global focus ring.",
+    "Prevent upstream placeholder href=\"#\" links from navigating or changing the page hash, and mark decorative icons aria-hidden.",
+    "Scale control heights, padding and gaps with the container and compact the narrow hero layout so both actions fit inside small 4:3 frames clear of the preview controls."
+  ]
+}

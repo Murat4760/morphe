@@ -1,0 +1,29 @@
+{
+  "id": "UI-19-003",
+  "n": 216,
+  "name": "Nested catering choices",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["component.tsx", "checkbox.tsx", "checkbox-tree.tsx", "label.tsx"],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-148.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A catering or set-menu form where one parent choice can select related sides while each side stays independently selectable.",
+  "changes": [
+    "Copy the imported Origin UI checkbox, checkbox-tree and label helpers into the item folder and localize their imports.",
+    "Accept the tree as a prop so restaurant booking content can replace the upstream travel sample.",
+    "Increase each row and label to a 44px pointer target, enlarge the visible checkbox box and expand its hit area with a non-layout pseudo-element.",
+    "Tighten vertical spacing so the compact tree remains visible inside the library card.",
+    "Move the recursive checked-state calculation outside the hook callback so the copy passes the React hooks immutability lint rule."
+  ]
+}

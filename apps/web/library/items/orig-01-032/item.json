@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-032",
+  "n": 476,
+  "name": "Timecoded review notes",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "timecoded-review-notes.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "frame-accurate review comments",
+      "SMPTE timecode"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Reviewing a short restaurant promo with comments pinned to exact frames.",
+  "changes": []
+}

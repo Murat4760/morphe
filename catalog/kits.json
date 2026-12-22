@@ -1,0 +1,1579 @@
+{
+  "generated": "2026-11-29",
+  "count": 35,
+  "verdictRules": {
+    "keep": "Usable licence for client sites, pushed within 6 months, repo at least 12 months old, install verified or nothing to install.",
+    "watch": "Usable, with a named caveat: young repo, quiet for over 6 months, site-only terms, or install not verified.",
+    "drop": "No push in 12 months or more, no licence published, archived, or the install command failed."
+  },
+  "kits": [
+    {
+      "id": "UI-01",
+      "slug": "motion-primitives",
+      "name": "Motion Primitives",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "text effects",
+        "scroll reveals",
+        "micro-interactions"
+      ],
+      "site": "https://motion-primitives.com",
+      "repo": "https://github.com/ibelick/motion-primitives",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 7066,
+      "lastPush": "2026-09-28",
+      "created": "2024-07-03",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx motion-primitives@latest add text-effect",
+        "status": "verified",
+        "ran": "npx motion-primitives@latest add text-effect",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 1 file added.",
+        "source": "https://motion-primitives.com/docs/installation"
+      },
+      "goodFor": "Small, quiet motion pieces: text effects, in-view reveals, animated numbers, a dock. Fits a strict motion budget.",
+      "badFor": "Not a section or block library. Marked beta by its author, and its CLI package on npm was last published in March 2025.",
+      "verdictMaintainer": {
+        "value": "kept",
+        "date": "2026-11-24"
+      },
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, install verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Text Effect",
+      "demoNote": null
+    },
+    {
+      "id": "UI-03",
+      "slug": "kokonutui",
+      "name": "Kokonut UI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "AI chat",
+        "agent UI",
+        "inputs and cards"
+      ],
+      "site": "https://kokonutui.com",
+      "repo": "https://github.com/kokonut-labs/kokonutui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 2445,
+      "lastPush": "2026-11-28",
+      "created": "2024-11-01",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add @kokonutui/ai-tool-approval",
+        "status": "verified",
+        "ran": "npx shadcn@latest add @kokonutui/ai-tool-approval --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 1 file added.",
+        "source": "README"
+      },
+      "goodFor": "AI chat and agent interfaces: tool approvals, prompts, the inputs, cards and buttons around them.",
+      "badFor": "Narrow focus. Little here for a restaurant or local business site.",
+      "verdictMaintainer": {
+        "value": "kept",
+        "date": "2026-11-24"
+      },
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, install verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "AI Tool Approval",
+      "demoNote": null
+    },
+    {
+      "id": "UI-05",
+      "slug": "bklit-ui",
+      "name": "Bklit UI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "charts",
+        "dashboards"
+      ],
+      "site": "https://bklit.com",
+      "repo": "https://github.com/bklit/bklit-ui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 2053,
+      "lastPush": "2026-11-15",
+      "created": "2026-01-19",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add @bklit/line-chart",
+        "status": "verified",
+        "ran": "npx shadcn@latest add @bklit/line-chart --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 97 files added. A strict TypeScript check afterwards reported 35 errors in those files (missing d3 type packages, implicit any).",
+        "source": "README"
+      },
+      "goodFor": "Charts and a chart playground, on Base UI, installed through the shadcn CLI.",
+      "badFor": "Chart-focused, so it only earns a place when a project needs data visualisation. The repo is under a year old.",
+      "verdictMaintainer": {
+        "value": "closed",
+        "date": "2026-11-24"
+      },
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 10 months old (created 2026-01-19)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": true,
+      "demo": "live",
+      "demoComponent": "Line Chart",
+      "demoNote": null
+    },
+    {
+      "id": "UI-06",
+      "slug": "vengeance-ui",
+      "name": "VengeanceUI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "heavy",
+      "useCases": [
+        "landing sections",
+        "animated heroes"
+      ],
+      "site": "https://www.vengenceui.com",
+      "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 1305,
+      "lastPush": "2026-11-23",
+      "created": "2025-10-15",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add @vengeanceui/animated-rays",
+        "status": "verified",
+        "ran": "npx shadcn@latest add @vengeanceui/animated-rays --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 1 file added, after adding the registry to components.json as the docs describe. The shadcn CLI does not know this registry by itself, and listing it fails, so a component name has to come from the site. The installed file also needs an animation class and a colour variable from the stylesheet in the VengeanceUI repo, which the install does not add.",
+        "source": "https://www.vengenceui.com/docs/cli"
+      },
+      "goodFor": "Ready animated landing page sections to copy and adjust.",
+      "badFor": "Heavy stack for a component source (three, GSAP and Framer Motion together). The look is the familiar animated-landing style, so it needs restyling.",
+      "verdictMaintainer": {
+        "value": "closed",
+        "date": "2026-11-24"
+      },
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, install verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": true,
+      "demo": "live",
+      "demoComponent": "Animated Rays",
+      "demoNote": null
+    },
+    {
+      "id": "UI-07",
+      "slug": "watermelon-platform",
+      "name": "Watermelon UI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "animated components",
+        "blocks",
+        "dashboards"
+      ],
+      "site": "https://ui.watermelon.sh",
+      "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 284,
+      "lastPush": "2026-11-29",
+      "created": "2026-10-09",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json",
+        "status": "verified",
+        "ran": "npx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 1 file added.",
+        "source": "README"
+      },
+      "goodFor": "Animated components, blocks and dashboard pieces distributed as shadcn registry items.",
+      "badFor": "The repo was created in October 2026. Too young to rely on for client work yet.",
+      "verdictMaintainer": {
+        "value": "closed",
+        "date": "2026-11-24"
+      },
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 1 month old (created 2026-10-09)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": true,
+      "demo": "live",
+      "demoComponent": "Card Split Accordion",
+      "demoNote": null
+    },
+    {
+      "id": "CSS-01",
+      "slug": "uiverse-galaxy",
+      "name": "Uiverse Galaxy",
+      "kind": "css",
+      "framework": "CSS and Tailwind",
+      "motionLevel": "medium",
+      "useCases": [
+        "buttons",
+        "loaders",
+        "small elements"
+      ],
+      "site": "https://uiverse.io",
+      "repo": "https://github.com/uiverse-io/galaxy",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 15374,
+      "lastPush": "2024-09-02",
+      "created": "2023-10-01",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "No install command. Elements are copied from uiverse.io.",
+        "source": null
+      },
+      "goodFor": "Thousands of small community-made CSS and Tailwind elements: buttons, toggles, loaders, cards.",
+      "badFor": "The repo has had no push since September 2024. Quality varies by author, and nothing is tested together.",
+      "verdictMaintainer": {
+        "value": "closed",
+        "date": "2026-11-24"
+      },
+      "verdictEvidence": {
+        "value": "drop",
+        "reasons": [
+          "No push in 26 months (last: 2024-09-02)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "screenshot",
+      "demoComponent": null,
+      "demoNote": "Dropped: the repo has had no push since September 2024."
+    },
+    {
+      "id": "ANIM-01",
+      "slug": "thinking-orbs",
+      "name": "thinking-orbs",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "AI loaders",
+        "status indicators"
+      ],
+      "site": "https://libraries.dev/orbs",
+      "repo": "https://github.com/Jakubantalik/thinking-orbs",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 4136,
+      "lastPush": "2026-08-16",
+      "created": "2026-07-21",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npm install thinking-orbs",
+        "status": "verified",
+        "ran": "npm install thinking-orbs",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0.",
+        "source": "README"
+      },
+      "goodFor": "Dotted orb loaders for AI and agent states, nine types in two tuned sizes, on a plain 2D canvas.",
+      "badFor": "One job only, and still a 0.x package.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 4 months old (created 2026-07-21)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Thinking Orb (nine states)",
+      "demoNote": null
+    },
+    {
+      "id": "ANIM-03",
+      "slug": "loading-ui",
+      "name": "Loading UI",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "loaders",
+        "pending states"
+      ],
+      "site": "https://loading-ui.com",
+      "repo": "https://github.com/turbostarter/loading-ui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 558,
+      "lastPush": "2026-11-02",
+      "created": "2026-04-17",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add @loading-ui/ring",
+        "status": "verified",
+        "ran": "npx shadcn@latest add @loading-ui/ring --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 1 file added.",
+        "source": "https://loading-ui.com/docs/usage"
+      },
+      "goodFor": "A small registry of spinners and loading indicators that drop into a shadcn project.",
+      "badFor": "Small and new. Covers loading states only.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 7 months old (created 2026-04-17)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Ring",
+      "demoNote": null
+    },
+    {
+      "id": "ENG-01",
+      "slug": "anime",
+      "name": "Anime.js",
+      "kind": "engine",
+      "framework": "Vanilla JS",
+      "motionLevel": "engine",
+      "useCases": [
+        "timelines",
+        "SVG",
+        "scroll animation"
+      ],
+      "site": "https://animejs.com",
+      "repo": "https://github.com/juliangarnier/anime",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 75249,
+      "lastPush": "2026-11-02",
+      "created": "2016-03-13",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npm install animejs",
+        "status": "verified",
+        "ran": "npm install animejs",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0.",
+        "source": "npm registry"
+      },
+      "goodFor": "General animation engine: timelines, SVG, scroll-linked and staggered animation in plain JavaScript.",
+      "badFor": "Imperative code, and a second engine next to Motion. Do not mix both in one project without a reason.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, install verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Staggered grid (written for this page with the engine)",
+      "demoNote": null
+    },
+    {
+      "id": "ENG-02",
+      "slug": "driver-js",
+      "name": "driver.js",
+      "kind": "engine",
+      "framework": "Vanilla JS",
+      "motionLevel": "engine",
+      "useCases": [
+        "product tours",
+        "onboarding highlights"
+      ],
+      "site": "https://driverjs.com",
+      "repo": "https://github.com/nilbuild/driver.js",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 27317,
+      "lastPush": "2026-11-14",
+      "created": "2018-03-11",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npm install driver.js",
+        "status": "verified",
+        "ran": "npm install driver.js",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0.",
+        "source": "README"
+      },
+      "goodFor": "Guided tours and focus highlights with no dependencies.",
+      "badFor": "Single purpose. Rarely needed on a marketing site.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, install verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Three-step tour (written for this page with the engine)",
+      "demoNote": null
+    },
+    {
+      "id": "UI-10",
+      "slug": "cult-ui",
+      "name": "Cult UI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "animated components",
+        "shadcn projects"
+      ],
+      "site": "https://www.cult-ui.com",
+      "repo": "https://github.com/nolly-studio/cult-ui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 7762,
+      "lastPush": "2026-10-29",
+      "created": "2024-05-28",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add @cult-ui/shift-card",
+        "status": "verified",
+        "ran": "npx shadcn@latest add @cult-ui/shift-card --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 1 file added.",
+        "source": "README"
+      },
+      "goodFor": "Over 150 animated components as shadcn registry items, all free.",
+      "badFor": "Overlaps with Magic UI and Animate UI. Pick single pieces.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, install verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Shift Card",
+      "demoNote": null
+    },
+    {
+      "id": "UI-11",
+      "slug": "magic-ui",
+      "name": "Magic UI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "heavy",
+      "useCases": [
+        "landing sections",
+        "text effects",
+        "backgrounds"
+      ],
+      "site": "https://magicui.design",
+      "repo": "https://github.com/magicuidesign/magicui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 23664,
+      "lastPush": "2026-11-27",
+      "created": "2023-06-26",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add @magicui/globe",
+        "status": "verified",
+        "ran": "npx shadcn@latest add @magicui/globe --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 1 file added.",
+        "source": "https://magicui.design/docs/installation"
+      },
+      "goodFor": "Large, well-kept set of animated landing page components and backgrounds.",
+      "badFor": "Very popular, so pages built from it look alike. Use single pieces, never a whole page. Templates are paid.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, install verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Globe",
+      "demoNote": null
+    },
+    {
+      "id": "UI-13",
+      "slug": "obsidian-ui",
+      "name": "ObsidianUI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "components",
+        "blocks",
+        "landing templates"
+      ],
+      "site": "https://obsidianui.dev",
+      "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 645,
+      "lastPush": "2026-11-29",
+      "created": "2026-01-10",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add https://www.obsidianui.dev/r/hover-img.json",
+        "status": "verified",
+        "ran": "npx shadcn@latest add https://www.obsidianui.dev/r/hover-img.json --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 2 files added.",
+        "source": "README"
+      },
+      "goodFor": "Components, blocks and landing templates as shadcn registry items.",
+      "badFor": "The repo is under a year old, and the stack is heavy (three, GSAP and Motion).",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 10 months old (created 2026-01-10)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Hover Image",
+      "demoNote": null
+    },
+    {
+      "id": "UI-14",
+      "slug": "animata",
+      "name": "Animata",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "interaction snippets",
+        "text effects",
+        "cards"
+      ],
+      "site": "https://animata.design",
+      "repo": "https://github.com/codse/animata",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 3028,
+      "lastPush": "2026-11-29",
+      "created": "2024-06-10",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "No install command. Code is copied from the site by hand.",
+        "source": null
+      },
+      "goodFor": "Hand-picked animation and interaction snippets to copy.",
+      "badFor": "Manual copy and paste only. The setup notes still describe the tailwindcss-animate plugin.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, nothing to install."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Counter",
+      "demoNote": null
+    },
+    {
+      "id": "UI-15",
+      "slug": "componentry",
+      "name": "Componentry",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "interactive components",
+        "cursor and 3D effects"
+      ],
+      "site": "https://componentry.dev",
+      "repo": "https://github.com/harshjdhv/componentry",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 672,
+      "lastPush": "2026-11-27",
+      "created": "2025-12-24",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add @componentry/magnetic-dock",
+        "status": "verified",
+        "ran": "npx shadcn@latest add @componentry/magnetic-dock --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 2 files added.",
+        "source": "README"
+      },
+      "goodFor": "Interactive components with cursor-following and 3D effects, installed by CLI.",
+      "badFor": "The repo is under a year old.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 11 months old (created 2025-12-24)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Magnetic Dock",
+      "demoNote": null
+    },
+    {
+      "id": "UI-16",
+      "slug": "dithercn",
+      "name": "dithercn",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "dither backgrounds",
+        "image effects"
+      ],
+      "site": "https://dithercn.dev",
+      "repo": "https://github.com/opencoredev/dithercn",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 168,
+      "lastPush": "2026-11-05",
+      "created": "2026-10-15",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx shadcn@latest add https://dithercn.dev/r/dithercn-skill.json",
+        "status": "verified",
+        "ran": "npx shadcn@latest add https://dithercn.dev/r/dithercn-skill.json --yes --overwrite",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0, 31 files added. It also wrote 31 agent skill files into the project and changed globals.css.",
+        "source": "README"
+      },
+      "goodFor": "A dither engine for backgrounds, charts and images, plus an agent skill that teaches how to use it.",
+      "badFor": "One visual style. The repo was created in October 2026. Needs React 19 and Tailwind v4. The install also writes agent skill folders into the project.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 1 month old (created 2026-10-15)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Dither Shader (a field written for this page with the engine)",
+      "demoNote": null
+    },
+    {
+      "id": "UI-17",
+      "slug": "signoff-ui",
+      "name": "signoff-ui",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "none",
+      "useCases": [
+        "agent UI",
+        "diff review",
+        "tool approvals"
+      ],
+      "site": "https://signoff-ui.vercel.app",
+      "repo": "https://github.com/dgesteves/signoff-ui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 17,
+      "lastPush": "2026-11-24",
+      "created": "2026-10-06",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npm i signoff-ui",
+        "status": "verified",
+        "ran": "npm i signoff-ui",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0.",
+        "source": "README"
+      },
+      "goodFor": "Diff review and tool-approval components for coding-agent interfaces.",
+      "badFor": "Very small project created in October 2026, for one niche.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 1 month old (created 2026-10-06)."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Diff Review",
+      "demoNote": null
+    },
+    {
+      "id": "CSS-02",
+      "slug": "alloy-css",
+      "name": "Alloy CSS",
+      "kind": "css",
+      "framework": "CSS (any stack)",
+      "motionLevel": "none",
+      "useCases": [
+        "server-rendered pages",
+        "no-JS interfaces"
+      ],
+      "site": "https://alloyhtml.com",
+      "repo": "https://github.com/alloyhtml/css",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 93,
+      "lastPush": "2026-11-29",
+      "created": "2018-06-13",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npm install @alloyhtml/css",
+        "status": "verified",
+        "ran": "npm install @alloyhtml/css",
+        "note": "Ran on 2026-11-29 in a scratch Next.js project: exit code 0.",
+        "source": "https://alloyhtml.com"
+      },
+      "goodFor": "One stylesheet for server-rendered HTML: dialogs, menus, tabs and toasts that work without JavaScript.",
+      "badFor": "Not for the React and Tailwind stack. Small, new project. Needs very recent browsers.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The npm package was first published on 2026-11-06."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "live",
+      "demoComponent": "Dialog, menu and tabs (plain HTML with the stylesheet)",
+      "demoNote": null
+    },
+    {
+      "id": "TOOL-01",
+      "slug": "tweakcn",
+      "name": "tweakcn",
+      "kind": "tool",
+      "framework": "Web tool",
+      "motionLevel": "none",
+      "useCases": [
+        "theming",
+        "design tokens"
+      ],
+      "site": "https://tweakcn.com",
+      "repo": "https://github.com/jnsahaj/tweakcn",
+      "license": {
+        "label": "Apache-2.0",
+        "spdx": "Apache-2.0",
+        "clientUse": "ok"
+      },
+      "stars": 10589,
+      "lastPush": "2026-09-03",
+      "created": "2025-03-13",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "No install. A web editor; themes are exported from the site.",
+        "source": null
+      },
+      "goodFor": "Visual theme editor for Tailwind and shadcn/ui. A fast way to move a project away from the default look.",
+      "badFor": "A tool, not a component source. Presets can become their own default look.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, nothing to install."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "screenshot",
+      "demoComponent": null,
+      "demoNote": "A web tool. There is no component to run."
+    },
+    {
+      "id": "TOOL-02",
+      "slug": "gsap-skills",
+      "name": "GSAP skills",
+      "kind": "tool",
+      "framework": "Agent skill",
+      "motionLevel": "engine",
+      "useCases": [
+        "agent guidance",
+        "GSAP animation"
+      ],
+      "site": "https://github.com/greensock/gsap-skills",
+      "repo": "https://github.com/greensock/gsap-skills",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 19261,
+      "lastPush": "2026-07-29",
+      "created": "2026-03-04",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "npx skills add https://github.com/greensock/gsap-skills",
+        "status": "unverified",
+        "note": "Not run: the command writes into agent skill folders, and nothing is installed outside this repo.",
+        "source": "README"
+      },
+      "goodFor": "Official skills that teach a coding agent to use GSAP correctly.",
+      "badFor": "Agent guidance, not components. GSAP would be one more engine next to Motion.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 8 months old (created 2026-03-04).",
+          "The install command is not verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "screenshot",
+      "demoComponent": null,
+      "demoNote": "An agent skill. There is no component to run."
+    },
+    {
+      "id": "TOOL-03",
+      "slug": "scroll-craft",
+      "name": "Scroll Craft",
+      "kind": "tool",
+      "framework": "Agent skill",
+      "motionLevel": "heavy",
+      "useCases": [
+        "agent guidance",
+        "scroll-driven sites"
+      ],
+      "site": "https://github.com/nateherkai/scroll-craft",
+      "repo": "https://github.com/nateherkai/scroll-craft",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 5571,
+      "lastPush": "2026-09-30",
+      "created": "2026-08-22",
+      "factsDate": "2026-11-29",
+      "install": {
+        "command": "/plugin install nateherk-design",
+        "status": "unverified",
+        "note": "Not run: it is a Claude Code plugin command, not a shell command.",
+        "source": "README"
+      },
+      "goodFor": "An agent skill with a workflow, engine and checks for scroll-driven sites.",
+      "badFor": "Scroll-heavy sites are the opposite of a quiet motion budget. The repo was created in August 2026.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 3 months old (created 2026-08-22).",
+          "The install command is not verified."
+        ],
+        "date": "2026-11-29"
+      },
+      "verdictsDiffer": false,
+      "demo": "screenshot",
+      "demoComponent": null,
+      "demoNote": "An agent skill. There is no component to run."
+    },
+    {
+      "id": "UI-19",
+      "slug": "origin-ui",
+      "name": "Origin UI",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "booking",
+        "multi-value forms"
+      ],
+      "site": "https://github.com/cosscom/ui/tree/30e2d2bc4fdfa71087dd9d14cb309323023e7fd2/apps/origin",
+      "repo": "https://github.com/cosscom/ui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 11355,
+      "lastPush": "2026-12-04",
+      "created": "2024-10-15",
+      "factsDate": "2026-12-18",
+      "install": {
+        "command": null,
+        "status": "unverified",
+        "note": "Only apps/origin is in scope. Check all local imports and packages.",
+        "source": "apps/origin/README.md"
+      },
+      "goodFor": "Date and slot layouts and searchable multi-value inputs.",
+      "badFor": "Live availability or copying across the monorepo licence boundary.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "Legacy Origin snapshot with limited maintenance; dependencies not tested.",
+          "Review 2026-12-18 kept components from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-18"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "UI-20",
+      "slug": "hyperui",
+      "name": "HyperUI",
+      "kind": "components",
+      "framework": "HTML and Tailwind CSS",
+      "motionLevel": "none",
+      "useCases": [
+        "staff",
+        "package comparisons",
+        "cart review",
+        "signup"
+      ],
+      "site": "https://hyperui.dev",
+      "repo": "https://github.com/markmead/hyperui",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 12294,
+      "lastPush": "2026-12-18",
+      "created": "2021-11-12",
+      "factsDate": "2026-12-18",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Extract the example markup, not the surrounding HTML page.",
+        "source": "https://hyperui.dev"
+      },
+      "goodFor": "Static, readable business sections.",
+      "badFor": "Cart state, focus management or form submission logic.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "MIT, active for over a year and no component package to install.",
+          "Review 2026-12-18 kept components from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-18"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "UI-21",
+      "slug": "freedesignmd-library",
+      "name": "FreeDesignMD",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "editorial chapters"
+      ],
+      "site": "https://freedesignmd.com",
+      "repo": "https://github.com/tammo1007/freedesignmd-library",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 34,
+      "lastPush": "2026-11-12",
+      "created": "2026-10-30",
+      "factsDate": "2026-12-18",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "The selected file imports React only.",
+        "source": "library/effects/StickyStorytelling.tsx"
+      },
+      "goodFor": "One photo-led story with sequential text.",
+      "badFor": "Short service lists or essential actions.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "Repository under twelve months old.",
+          "Review 2026-12-18 kept components from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-18"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "CSS-03",
+      "slug": "motion-patterns",
+      "name": "Motion Patterns",
+      "kind": "css",
+      "framework": "CSS (any stack)",
+      "motionLevel": "subtle",
+      "useCases": [
+        "visible menu filters",
+        "native checkboxes"
+      ],
+      "site": "https://github.com/rujilabs/motion-patterns",
+      "repo": "https://github.com/rujilabs/motion-patterns",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 2,
+      "lastPush": "2026-11-17",
+      "created": "2026-10-13",
+      "factsDate": "2026-12-18",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Use the original chip CSS and markup without demo fonts. GitHub shows the licence as NOASSERTION because of a third-party note; LICENSE is MIT and filter-chips is marked original.",
+        "source": "patterns/filter-chips/index.html"
+      },
+      "goodFor": "Visible filters with a native form submission.",
+      "badFor": "Filtering dish data without a host implementation.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "Repository under twelve months old.",
+          "Review 2026-12-18 kept filter-chips; the maintainer approved building the reviewed shortlist."
+        ],
+        "date": "2026-12-18"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "VGPU-01",
+      "slug": "vgpu",
+      "name": "vgpu",
+      "kind": "engine",
+      "framework": "WebGPU",
+      "motionLevel": "heavy",
+      "useCases": [
+        "still photo tone mapping"
+      ],
+      "site": "https://vgpu.sh",
+      "repo": "https://github.com/vercel-labs/vgpu",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 2916,
+      "lastPush": "2026-12-18",
+      "created": "2026-05-05",
+      "factsDate": "2026-12-18",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Source-only tone curve; exclude the npm tree and demo assets.",
+        "source": "apps/docs/registry/filmic-tone-curves/filmic-tone-curves.wgsl"
+      },
+      "goodFor": "One static highlight adjustment on a real photo.",
+      "badFor": "An essential image without an ordinary photo fallback.",
+      "verdictMaintainer": {
+        "value": "keep",
+        "date": "2026-12-19"
+      },
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "Repository under twelve months old.",
+          "No built-in WebGL fallback.",
+          "Review 2026-12-18 cut the vgpu rows; the maintainer chose to build three vgpu items anyway, each with a non-WebGPU fallback."
+        ],
+        "date": "2026-12-18"
+      },
+      "verdictsDiffer": true,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ANIM-04",
+      "slug": "fynex-icons",
+      "name": "Fynex Icons",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "animated icons",
+        "button feedback"
+      ],
+      "site": "https://icons.fynexapp.com",
+      "repo": "https://github.com/FynexApp/icons",
+      "license": {
+        "label": "MIT + Lucide ISC",
+        "spdx": "MIT AND ISC",
+        "clientUse": "ok"
+      },
+      "stars": 3,
+      "lastPush": "2026-12-17",
+      "created": "2026-10-28",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the runtime files and the named icons from src/ at the pinned commit, with LICENSE-lucide.md. The @fynex/icons package is not installed. GitHub shows the licence as NOASSERTION because the repo has a second licence file for the Lucide shapes.",
+        "source": "src/make-icon.tsx"
+      },
+      "goodFor": "Icons on the Lucide grid that stay plain SVG at rest and play one short motion on hover, tap or scroll into view.",
+      "badFor": "No keyboard focus trigger at this commit: it handles mouse enter and leave only. Version 0.3.0. The shapes are Lucide 0.510.0 geometry, so the Lucide ISC notice must travel with every copy.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 1 month old (created 2026-10-28).",
+          "Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ANIM-05",
+      "slug": "lucide-animated-icons",
+      "name": "Lucide Animated Icons",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "animated icons",
+        "focus triggers"
+      ],
+      "site": "https://gaurussel.github.io/lucide-animated-icons/",
+      "repo": "https://github.com/Gaurussel/lucide-animated-icons",
+      "license": {
+        "label": "ISC",
+        "spdx": "ISC",
+        "clientUse": "ok"
+      },
+      "stars": 0,
+      "lastPush": "2026-12-09",
+      "created": "2026-11-02",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Only src/useAnimatedIconTrigger.ts is copied, into ANIM-04-001, with its ISC notice. The package needs react ^19.3.1 and is not installed. GitHub shows the licence as NOASSERTION; LICENSE is ISC and also carries the Lucide ISC notice.",
+        "source": "src/useAnimatedIconTrigger.ts"
+      },
+      "goodFor": "A 70-line hook that starts an icon animation on keyboard focus as well as pointer hover.",
+      "badFor": "As a full icon set it is a second animation runtime next to Fynex, and it needs react ^19.3.1 while Morphe pins 19.3.0.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 1 month old (created 2026-11-02).",
+          "Icon shortlist 2026-12-20 kept its focus hook for ANIM-04-001; the maintainer approved building it."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "DATA-01",
+      "slug": "menuella-food-safety",
+      "name": "Menuella food safety",
+      "kind": "data",
+      "framework": "JSON (any stack)",
+      "motionLevel": "none",
+      "useCases": [
+        "allergen data",
+        "menu translations"
+      ],
+      "site": "https://www.menuella.com/food-safety",
+      "repo": "https://github.com/menuella/food-safety",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 5,
+      "lastPush": "2026-12-01",
+      "created": "2026-08-02",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy data/allergens.json and the en, tr and ru bundles at the pinned commit. The @menuella/food-safety package is not installed. LICENSE names Nuh Kayran while the README says © Menuella; the LICENSE holder is the one recorded.",
+        "source": "data/allergens.json"
+      },
+      "goodFor": "Stable keys for the 14 EU allergen groups, with labels in 50 languages including Turkish and Russian.",
+      "badFor": "The README says it is not legal advice and that a translation is not another country's rules, so a Turkish venue must confirm the wording. One maintainer.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 4 months old (created 2026-08-02).",
+          "Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ICON-01",
+      "slug": "erudus-icons",
+      "name": "Erudus icons",
+      "kind": "icons",
+      "framework": "SVG (any stack)",
+      "motionLevel": "none",
+      "useCases": [
+        "allergen icons",
+        "diet marks"
+      ],
+      "site": "https://erudus.github.io/erudus-pages/",
+      "repo": "https://github.com/Erudus/erudus-icons",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 25,
+      "lastPush": "2026-10-19",
+      "created": "2016-11-17",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named src/svg/circle-*.svg files at the pinned commit. package.json says ISC, but LICENSE and the README say MIT, which is what is recorded.",
+        "source": "src/svg"
+      },
+      "goodFor": "One circled artwork family for the 14 EU allergen groups, plus vegan, vegetarian, halal and kosher marks.",
+      "badFor": "Adobe Illustrator exports. The coeliac, very-low-gluten and free-from files imply certified claims and stay out.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "Quiet: master, the only branch, has had no commit since 2024-03-05 (33 months). GitHub's push date of 2026-10-19 added no commit to it.",
+          "Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ICON-02",
+      "slug": "tabler-icons",
+      "name": "Tabler Icons",
+      "kind": "icons",
+      "framework": "SVG (any stack)",
+      "motionLevel": "none",
+      "useCases": [
+        "social links",
+        "line icons"
+      ],
+      "site": "https://tabler.io/icons",
+      "repo": "https://github.com/tabler/tabler-icons",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 23086,
+      "lastPush": "2026-12-20",
+      "created": "2020-02-27",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named icons/outline/brand-*.svg files at the pinned commit. No Tabler package is installed.",
+        "source": "icons/outline"
+      },
+      "goodFor": "Outline brand marks for Instagram, WhatsApp, Google Maps, Tripadvisor and other venue profiles, on a 24 px grid with 2 px round strokes.",
+      "badFor": "Brand marks are trademarks: the MIT licence covers the drawing, not the mark. Link only a venue's real profile, and keep payment-scheme logos out.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Usable licence, pushed within 6 months, repo at least 12 months old, nothing to install.",
+          "Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "UI-22",
+      "slug": "uiarc",
+      "name": "UIARC",
+      "kind": "components",
+      "framework": "React",
+      "motionLevel": "medium",
+      "useCases": [
+        "state morph icons",
+        "animated components"
+      ],
+      "site": "https://uiarc.dev",
+      "repo": "https://github.com/kuratlielia/uiarc",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 1576,
+      "lastPush": "2026-11-01",
+      "created": "2026-09-24",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy icon-morph.tsx, icon-morph.module.css and lib/motion-tokens.ts at the pinned commit; the shadcn registry install is not used. Commits in this repo are syncs from a separate source repo.",
+        "source": "registry/components/icon-morph/icon-morph.tsx"
+      },
+      "goodFor": "Interruptible spring morphs for menu-to-close, plus-to-check, copy-to-check and chevron states.",
+      "badFor": "Its own reduced-motion flag must give way to Morphe's preview-aware check. The bell, heart, play-pause and sun-moon morphs have no job on a small venue site.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 2 months old (created 2026-09-24).",
+          "Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ICON-03",
+      "slug": "phosphor-core",
+      "name": "Phosphor Icons core",
+      "kind": "icons",
+      "framework": "SVG (any stack)",
+      "motionLevel": "none",
+      "useCases": [
+        "feature icons",
+        "duotone icons"
+      ],
+      "site": "https://phosphoricons.com",
+      "repo": "https://github.com/phosphor-icons/core",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 430,
+      "lastPush": "2026-01-06",
+      "created": "2022-02-28",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named assets/duotone/*-duotone.svg files at the pinned commit. Neither @phosphor-icons/core nor react-icons/pi is the source.",
+        "source": "assets/duotone"
+      },
+      "goodFor": "Duotone SVGs for amenity and feature lists at 32 to 48 px.",
+      "badFor": "Too soft for navigation or form controls. Keep to one duotone family per site.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "Last push was 11 months ago (2026-01-06).",
+          "Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ICON-04",
+      "slug": "matita-icons",
+      "name": "Matita icons",
+      "kind": "icons",
+      "framework": "JavaScript and React",
+      "motionLevel": "none",
+      "useCases": [
+        "hand-drawn icons",
+        "chalkboard menus"
+      ],
+      "site": "https://matita.dev",
+      "repo": "https://github.com/matita-dev/icons",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 54,
+      "lastPush": "2026-12-20",
+      "created": "2026-10-02",
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy src/random.js, src/sketchify.js, src/render.js, src/react/ and only the named glyphs from src/defs.js at the pinned commit. The @matita/icons package is not installed.",
+        "source": "src/react/sketch-icon.js"
+      },
+      "goodFor": "Pencil-style food and drink icons with a wobble control; the same name always draws the same way, so server and client output match.",
+      "badFor": "src/defs.js holds every glyph in one 112 KB file, so copy only the glyphs in use. Never for allergen or diet meaning.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is 2 months old (created 2026-10-02).",
+          "Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ORIG-01",
+      "slug": "morphe-originals",
+      "name": "Morphe originals",
+      "kind": "original",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "gap fillers",
+        "promo video review panels"
+      ],
+      "site": null,
+      "repo": null,
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": null,
+      "lastPush": null,
+      "created": null,
+      "factsDate": "2026-12-21",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Written in this repo, so there is nothing to install or copy. Each item names the public ideas or techniques it draws on in source.inspiredBy; the Morphe commit that adds its folder is its source record.",
+        "source": null
+      },
+      "goodFor": "Jobs the licence-clean kits leave open: the thin proof, status and info groups, plus review panels for restaurant promo videos.",
+      "badFor": "Never a stand-in for a kit item that already does the job. Capped at 20% of the library and 75 forms.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "Written in this repo, so the repo age, activity and install rules do not apply.",
+          "Originals are allowed only to fill gaps, at most 20% of the library."
+        ],
+        "date": "2026-12-21"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Queue only: no item is built yet."
+    }
+  ]
+}

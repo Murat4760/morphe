@@ -1,0 +1,38 @@
+{
+  "id": "UI-07-005",
+  "n": 149,
+  "name": "FAQ",
+  "kit": "UI-07",
+  "category": "info",
+  "slots": [
+    "menu",
+    "footer",
+    "wrapper"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "base-ui/accordion.tsx",
+    "base-ui/accordion.css"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/faq/faq-5/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Grouped answers about allergies, opening hours, access, events and booking.",
+  "changes": [
+    "Add the use client directive required for the interactive accordion in Next.js.",
+    "Copy the required base-ui accordion helper beside the component and change only its import path from the kit alias to ./base-ui/accordion.",
+    "Copy the required accordion keyframes into base-ui/accordion.css, apply them with plain data-state selectors using animation longhands, and import that stylesheet from the helper.",
+    "Added an optional defaultValue passthrough so a caller can show one answer open initially.",
+    "Replaced transition-all in the accordion helper with explicit transition properties."
+  ]
+}

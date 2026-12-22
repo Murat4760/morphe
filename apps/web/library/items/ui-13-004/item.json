@@ -1,0 +1,30 @@
+{
+  "id": "UI-13-004",
+  "n": 130,
+  "name": "Textarea",
+  "kit": "UI-13",
+  "category": "booking",
+  "slots": [
+    "booking",
+    "wrapper"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/textarea.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A labelled note field for allergies, occasion details and catering requests.",
+  "changes": [
+    "Add the client directive required for a browser form control.",
+    "Removed the upstream viewport-dependent font reduction so embedded instances can be container-scaled.",
+    "Added an optional textarea character counter using the Origin UI character-limit pattern; the polite announcement fires only when the near-limit threshold or the limit is first reached, not on every keystroke."
+  ]
+}

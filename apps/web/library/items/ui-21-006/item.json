@@ -1,0 +1,28 @@
+{
+  "id": "UI-21-006",
+  "n": 260,
+  "name": "Seven-photo pullback",
+  "kit": "UI-21",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "scroll",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "zoom-parallax.css"],
+  "source": {
+    "repo": "https://github.com/tammo1007/freedesignmd-library",
+    "commit": "ac4258d5449a3c280aed4b1ac737684ce7646ede",
+    "path": "library/effects/ZoomParallax.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Opening a menu gallery on one dish, then pulling back into seven plates as the guest scrolls.",
+  "changes": [
+    "Moved the component stylesheet from an inline style tag into a co-located CSS file.",
+    "Added an optional reducedMotion prop so a demo can honour an explicitly started preview while keeping a static standalone reduced-motion state.",
+    "Initialised contained-mode sizing before the reduced-motion branch so the static mosaic still fits an embedded scroller.",
+    "Changed the viewport-width mobile media query to a container query and lowered its breakpoint so the library card keeps all seven tiles.",
+    "Converted stage, overlay and caption spacing from viewport units to container units, with the pinned frame acting as the size container.",
+    "Removed the upstream demo images, copy and scroll cue from the reusable component; consumers supply tiles, overlay and caption content."
+  ]
+}

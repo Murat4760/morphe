@@ -1,0 +1,28 @@
+{
+  "id": "CSS-03-015",
+  "n": 303,
+  "name": "Language pennants",
+  "kit": "CSS-03",
+  "category": "nav",
+  "slots": ["footer", "nav"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "wave-flag-picker.ts", "wave-flag-picker.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/wave-flag-picker/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A footer or navigation control that switches a restaurant menu language while showing which regional menu is active.",
+  "changes": [
+    "Ported the vanilla wave-flag-picker.js setup into an exported TypeScript helper and kept its strip, wave, keyboard, selection, pause and play behavior.",
+    "Added destroy cleanup for listeners, observers, cloned strips and Web Animations so React previews can unmount without leaking motion.",
+    "Render the upstream listbox markup from typed React options and expose the upstream change event as an onChange callback plus a wind boolean for pause and play.",
+    "Import wave-flag-picker.css from component.tsx so the copied component carries its required styles.",
+    "Mapped the pole and focus-ring defaults to site tokens and wrote the reduced-motion animation reset as a longhand.",
+    "Made the reduced-motion still frame apply only outside the library preview so an explicit preview Play inside data-preview-item runs the wave."
+  ]
+}

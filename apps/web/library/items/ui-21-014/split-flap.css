@@ -1,0 +1,33 @@
+.fd-sf,.fd-sf *,.fd-sf *::before,.fd-sf *::after{box-sizing:border-box}
+.fd-sf{--fd-sf-w:1em;--fd-sf-h:1.42em;--fd-sf-gap:.08em;--fd-sf-bg:#1A1B1F;--fd-sf-bg2:#141518;--fd-sf-fg:#F2EFE6;--fd-sf-dur:70ms;
+  display:inline-flex;gap:var(--fd-sf-gap);margin:0;padding:0;vertical-align:middle;
+  font:600 1rem/1 ui-monospace,"SF Mono","JetBrains Mono",Menlo,monospace;letter-spacing:0;color:var(--fd-sf-fg)}
+.fd-sf-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+.fd-sf-cell{position:relative;display:block;flex:none;width:var(--fd-sf-w);height:var(--fd-sf-h);margin:0;padding:0;perspective:5em;border-radius:.16em;
+  box-shadow:0 .06em .12em rgba(0,0,0,.5),inset 0 0 0 1px rgba(255,255,255,.03)}
+.fd-sf-top,.fd-sf-bot,.fd-sf-ftop,.fd-sf-fbot{position:absolute;left:0;right:0;height:50%;margin:0;padding:0;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.fd-sf-top,.fd-sf-ftop{top:0;border-radius:.16em .16em 0 0;background:linear-gradient(180deg,var(--fd-sf-bg),var(--fd-sf-bg2))}
+.fd-sf-bot,.fd-sf-fbot{bottom:0;border-radius:0 0 .16em .16em;background:linear-gradient(180deg,var(--fd-sf-bg2),var(--fd-sf-bg))}
+.fd-sf-top::after,.fd-sf-ftop::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(0,0,0,.65)}
+.fd-sf-cell b{position:absolute;left:0;right:0;display:block;height:var(--fd-sf-h);margin:0;padding:0;font:inherit;line-height:var(--fd-sf-h);text-align:center;color:inherit;white-space:pre}
+.fd-sf-top b,.fd-sf-ftop b{top:0}
+.fd-sf-bot b,.fd-sf-fbot b{bottom:0}
+.fd-sf-ftop{transform-origin:50% 100%;transform:rotateX(0deg);z-index:2;visibility:hidden}
+.fd-sf-fbot{transform-origin:50% 0%;transform:rotateX(90deg);z-index:2;visibility:hidden}
+.fd-sf-cell[data-flip] .fd-sf-ftop,.fd-sf-cell[data-flip] .fd-sf-fbot{visibility:visible}
+.fd-sf-cell[data-flip="a"] .fd-sf-ftop{animation-name:fd-sf-ta;animation-duration:calc(var(--fd-sf-dur) * .5);animation-timing-function:cubic-bezier(.55,0,.9,.4);animation-fill-mode:both}
+.fd-sf-cell[data-flip="b"] .fd-sf-ftop{animation-name:fd-sf-tb;animation-duration:calc(var(--fd-sf-dur) * .5);animation-timing-function:cubic-bezier(.55,0,.9,.4);animation-fill-mode:both}
+.fd-sf-cell[data-flip="a"] .fd-sf-fbot{animation-name:fd-sf-ba;animation-duration:calc(var(--fd-sf-dur) * .5);animation-timing-function:cubic-bezier(.1,.6,.4,1);animation-delay:calc(var(--fd-sf-dur) * .5);animation-fill-mode:both}
+.fd-sf-cell[data-flip="b"] .fd-sf-fbot{animation-name:fd-sf-bb;animation-duration:calc(var(--fd-sf-dur) * .5);animation-timing-function:cubic-bezier(.1,.6,.4,1);animation-delay:calc(var(--fd-sf-dur) * .5);animation-fill-mode:both}
+@keyframes fd-sf-ta{from{transform:rotateX(0);filter:brightness(1)}to{transform:rotateX(-90deg);filter:brightness(.55)}}
+@keyframes fd-sf-tb{from{transform:rotateX(0);filter:brightness(1)}to{transform:rotateX(-90deg);filter:brightness(.55)}}
+@keyframes fd-sf-ba{from{transform:rotateX(90deg);filter:brightness(1.35)}to{transform:rotateX(0);filter:brightness(1)}}
+@keyframes fd-sf-bb{from{transform:rotateX(90deg);filter:brightness(1.35)}to{transform:rotateX(0);filter:brightness(1)}}
+@media (prefers-reduced-motion:reduce){.fd-sf-cell[data-flip]:not([data-preview-item] *) .fd-sf-ftop,.fd-sf-cell[data-flip]:not([data-preview-item] *) .fd-sf-fbot{animation-name:none;visibility:hidden}}
+
+.fd-sf-board{border-collapse:separate;border-spacing:0;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit}
+.fd-sf-board th{margin:0;padding:0 .9em .7em 0;border:0;text-align:left;font:600 .62em/1 ui-sans-serif,-apple-system,"SF Pro Text","Inter",sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:#C9A227;white-space:nowrap}
+.fd-sf-board td{margin:0;padding:0 .9em .3em 0;border:0;vertical-align:middle}
+.fd-sf-board th:last-child,.fd-sf-board td:last-child{padding-right:0}
+.fd-sf-board .fd-sf-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}

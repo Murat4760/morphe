@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-041",
+  "n": 485,
+  "name": "Press clipping card",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "press-clipping-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "newspaper clipping",
+      "paper fold reveal"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a short press-style restaurant quote with a compact folded paragraph.",
+  "changes": []
+}

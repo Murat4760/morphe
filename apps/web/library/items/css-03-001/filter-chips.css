@@ -1,0 +1,313 @@
+/*
+ * filter-chips: checkboxes drawn as chips. Turning one on opens a slot at its
+ * start, so the chip grows wider smoothly, and a check mark grows in and draws
+ * itself into the slot. Turning it off reverses it.
+ */
+.menu-filter {
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --ease-spring: cubic-bezier(.3, 1.6, .5, 1);
+  --dur-quick: 200ms;
+  --dur-base: 600ms;
+  --stagger: 80ms;
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5cqw;
+  width: 100%;
+  height: 100%;
+  padding: 2.6cqw;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font: inherit;
+}
+
+@supports (transition-timing-function: linear(0, 1)) {
+  .menu-filter {
+    --ease-spring: linear(0, 0.039, 0.14, 0.282, 0.444, 0.61, 0.767, 0.905, 1.018, 1.104, 1.162, 1.195, 1.205, 1.198, 1.178, 1.149, 1.116, 1.082, 1.05, 1.021, 0.998, 0.98, 0.967, 0.96, 0.958, 0.959, 0.963, 0.969, 0.976, 0.983, 0.989, 0.995, 1);
+  }
+}
+
+.menu-filter-fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.menu-filter-legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.menu-filter-head {
+  order: -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5cqw;
+  min-height: 44px;
+}
+
+.menu-filter-heading {
+  flex: none;
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 4.4cqw;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.mp-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5cqw;
+}
+
+.mp-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding-block: 6px;
+  padding-inline: 13px;
+  border: 1px solid var(--chip-line, var(--color-rail, #c9cec8));
+  border-radius: 999px;
+  background: var(--chip-bg, var(--color-white, #ffffff));
+  color: var(--chip-ink, var(--color-ink, #14181a));
+  cursor: pointer;
+  font-size: 4.6cqw;
+  font-weight: 600;
+  line-height: 1;
+  user-select: none;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color, scale;
+  transition-duration: var(--dur-quick);
+  transition-timing-function: var(--ease-out);
+  transition-delay: 0s;
+}
+
+.mp-chip > input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mp-chip-check {
+  flex: none;
+  width: 0;
+  height: 14px;
+  margin-right: 0;
+  overflow: visible;
+  fill: none;
+  opacity: 0;
+  scale: .3;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2.2;
+  transition-property: width, margin-right, scale, opacity;
+  transition-duration: var(--dur-base), var(--dur-base), var(--dur-quick), var(--dur-quick);
+  transition-timing-function: var(--ease-out), var(--ease-out), var(--ease-out), var(--ease-out);
+  transition-delay: 0s;
+}
+
+.mp-chip-check path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition-property: stroke-dashoffset;
+  transition-duration: var(--dur-quick);
+  transition-timing-function: var(--ease-out);
+  transition-delay: 0s;
+}
+
+.mp-chip:hover {
+  border-color: var(--color-steel, #5c666b);
+}
+
+.mp-chip:has(input:checked) {
+  border-color: var(--chip-on-line, var(--color-ink, #14181a));
+  background: var(--chip-on-bg, var(--color-plate, #f2c200));
+  color: var(--chip-on-ink, var(--color-ink, #14181a));
+}
+
+.mp-chip:has(input:checked) .mp-chip-check {
+  width: 14px;
+  margin-right: 6px;
+  opacity: 1;
+  scale: 1;
+  transition-timing-function: var(--ease-out), var(--ease-out), var(--ease-spring), var(--ease-out);
+  transition-delay: 0s, 0s, calc(var(--stagger) * .6), calc(var(--stagger) * .6);
+}
+
+.mp-chip:has(input:checked) .mp-chip-check path {
+  stroke-dashoffset: 0;
+  transition-delay: calc(var(--stagger) * 1.2);
+}
+
+.mp-chip:active {
+  scale: .96;
+}
+
+.mp-chip:has(input:focus-visible) {
+  outline: 2px solid var(--chip-on-line, var(--color-ink, #14181a));
+  outline-offset: 2px;
+}
+
+.menu-filter-footer {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1.5cqw;
+}
+
+.menu-filter-count {
+  min-width: 0;
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-size: 4.2cqw;
+  font-weight: 600;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.menu-filter-count-number {
+  display: none;
+}
+
+.menu-filter-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.menu-filter[data-enhanced="true"] .menu-filter-dish[data-match="false"] {
+  display: none;
+}
+
+.menu-filter-actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 1.2cqw;
+}
+
+.menu-filter-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-block: 5px;
+  padding-inline: 8px;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 999px;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 4.2cqw;
+  font-weight: 600;
+  line-height: 1;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: var(--dur-quick);
+  transition-timing-function: var(--ease-out);
+}
+
+.menu-filter-action:hover {
+  border-color: var(--color-ink, #14181a);
+}
+
+.menu-filter-action:active {
+  transform: scale(.97);
+}
+
+.menu-filter-note {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 4cqw;
+  line-height: 1.2;
+}
+
+.menu-filter-results {
+  min-height: 0;
+  flex: 1;
+  overflow: auto;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  scrollbar-width: thin;
+}
+
+.menu-filter-dishes {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-filter-dish {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2cqw;
+  padding-block: 1.35cqw;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+  font-size: 4.5cqw;
+  line-height: 1.2;
+}
+
+.menu-filter-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+
+.menu-filter-price {
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-variant-numeric: tabular-nums;
+}
+
+.menu-filter-empty {
+  display: none;
+  margin: 0;
+  padding-block: 2cqw;
+  color: var(--color-steel, #5c666b);
+  font-size: 4.4cqw;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mp-chip,
+  .mp-chip-check,
+  .mp-chip-check path,
+  .mp-chip:has(input:checked) .mp-chip-check,
+  .mp-chip:has(input:checked) .mp-chip-check path,
+  .menu-filter-action {
+    transition-duration: 0ms;
+    transition-delay: 0ms;
+  }
+
+  .mp-chip:active {
+    scale: none;
+  }
+
+  .menu-filter-action:active {
+    transform: none;
+  }
+}

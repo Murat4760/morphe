@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-020",
+  "n": 464,
+  "name": "Promo QA panel",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "promo-qa-panel.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "pre-flight checklist",
+      "LUFS loudness targets"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Reviewing a restaurant promo export before it is sent or published.",
+  "changes": []
+}

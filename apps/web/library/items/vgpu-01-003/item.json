@@ -1,0 +1,49 @@
+{
+  "id": "VGPU-01-003",
+  "n": 183,
+  "name": "Honey pour",
+  "kit": "VGPU-01",
+  "category": "3d",
+  "slots": [
+    "hero",
+    "menu"
+  ],
+  "trigger": "loop",
+  "weight": "webgl",
+  "heroEffect": true,
+  "deps": {
+    "vgpu": "0.6.0"
+  },
+  "files": [
+    "NOTICE.md",
+    "assets.ts",
+    "component.tsx",
+    "fallback.webp",
+    "honey-pour.css",
+    "mount.ts",
+    "primitives/blelloch-scan/blelloch-scan.ts",
+    "primitives/blelloch-scan/reference.ts",
+    "primitives/implicit-viscosity/implicit-viscosity.ts",
+    "primitives/marching-cubes/cases.ts",
+    "primitives/marching-cubes/marching-cubes.ts",
+    "primitives/spatial-hash-grid/spatial-hash-grid.ts",
+    "primitives/sph-fluid/sph-fluid.ts",
+    "scene.ts",
+    "shaders.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/vercel-labs/vgpu",
+    "commit": "a248c0cefff703383044262b62777537aa8d797c",
+    "path": "apps/docs/registry/examples/honey-pancakes/scene.ts"
+  },
+  "licence": "MIT",
+  "goodFor": "A WebGPU breakfast hero where a visitor can steer a slow honey pour over pancakes.",
+  "changes": [
+    "Copied the upstream honey-pancakes scene plus the sph-fluid, implicit-viscosity, marching-cubes, spatial-hash-grid and blelloch-scan runtime dependency closure into the item folder and rewrote only their relative imports.",
+    "Pre-resolved every upstream WGSL entry with the official vgpu resolver into prepared ShaderSource objects in shaders.ts because the library forbids bundler shader loaders.",
+    "Adapted the docs-only live.ts and page.tsx host into a reusable React component, removing lil-gui, stats, measurement mode and app-level mountScene dependencies while keeping pointer, wheel and arrow-key steering.",
+    "Added a packaged still fallback rendered locally from the ported scene for missing or failed WebGPU, with a gentle non-reduced-motion ambient drift so loop recording and preview compositing remain active, plus a standalone reduced-motion still, asset module declarations and a NOTICE.",
+    "Deferred device creation past React StrictMode's development remount, added active-state tracking so rendering stops after the pour settles, and added intersection, resize and document-visibility handling with GPU disposal on unmount.",
+    "Fixed the render resolution at DPR 1 within the required cap and dropped the upstream reduced-motion pause because the preview handles reduced motion."
+  ]
+}

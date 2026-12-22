@@ -1,0 +1,261 @@
+@keyframes gbt-roll-price {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+.gbt,
+.gbt * {
+  box-sizing: border-box;
+}
+
+.gbt {
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  padding: 1.5% 2% 20%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.gbt__card {
+  width: 100%;
+  max-height: 100%;
+  overflow: hidden;
+  padding: 2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.5cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.gbt__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.6cqw;
+}
+
+.gbt__heading {
+  min-width: 0;
+}
+
+.gbt__eyebrow {
+  margin: 0 0 0.35cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.55cqw;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.gbt__heading h2 {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.2cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.gbt__fieldset {
+  flex: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.gbt__segment {
+  display: flex;
+  overflow: hidden;
+  border: 0.32cqw solid var(--color-ink, #14181a);
+  border-radius: 0.9cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.gbt__choice {
+  position: relative;
+  display: grid;
+  min-width: max(44px, 10.5cqw);
+  min-height: max(44px, 8cqw);
+  place-items: center;
+  padding: 0 1.2cqw;
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font-size: 3cqw;
+  font-weight: 760;
+  line-height: 1;
+  transition-property: background-color, color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+  user-select: none;
+}
+
+.gbt__choice + .gbt__choice {
+  border-left: 0.32cqw solid var(--color-ink, #14181a);
+}
+
+.gbt__choice input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.gbt__choice span {
+  pointer-events: none;
+}
+
+.gbt__choice[data-selected="true"] {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.gbt__choice:hover {
+  background: var(--color-plate, #f2c200);
+  color: var(--color-ink, #14181a);
+}
+
+.gbt__choice[data-selected="true"]:hover {
+  background: var(--color-plate, #f2c200);
+}
+
+.gbt__choice:has(input:focus-visible) {
+  z-index: 1;
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.gbt__list {
+  display: grid;
+  margin: 1cqw 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gbt__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.6cqw;
+  min-height: 8.6cqw;
+  padding: 0.75cqw 0;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+}
+
+.gbt__drink {
+  min-width: 0;
+}
+
+.gbt__drink strong {
+  display: block;
+  overflow-wrap: break-word;
+  font-size: 3.65cqw;
+  font-weight: 760;
+  line-height: 1.1;
+}
+
+.gbt__drink span {
+  display: block;
+  margin-top: 0.25cqw;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.9cqw;
+  font-weight: 600;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gbt__price {
+  min-width: 12.5cqw;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.gbt__priceValue {
+  display: inline-block;
+  font-size: 3.8cqw;
+  font-weight: 800;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.gbt__priceWindow {
+  display: inline-block;
+  height: 1.1em;
+  overflow: hidden;
+  vertical-align: bottom;
+}
+
+.gbt__priceTrack {
+  display: block;
+  transform: translateY(-50%);
+}
+
+.gbt__priceTrack.is-changing {
+  animation-name: gbt-roll-price;
+  animation-duration: 720ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.gbt__priceLine {
+  display: block;
+  height: 1.1em;
+  line-height: 1.1;
+}
+
+.gbt__bottleOnly {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.6em;
+  padding: 0.1em 0.5em;
+  border: 1px dashed var(--color-steel, #5c666b);
+  border-radius: 0.45em;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.75cqw;
+  font-weight: 760;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.gbt__srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  padding: 0;
+  border: 0;
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gbt__priceTrack.is-changing {
+    animation-name: none;
+  }
+
+  .gbt__choice {
+    transition-property: none !important;
+    transition-duration: 0ms !important;
+  }
+
+  [data-preview-item] .gbt__priceTrack.is-changing {
+    animation-name: gbt-roll-price;
+  }
+}

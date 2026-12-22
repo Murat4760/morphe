@@ -1,0 +1,21 @@
+{
+  "id": "UI-03-004",
+  "n": 80,
+  "name": "Card flip",
+  "kit": "UI-03",
+  "category": "menu",
+  "slots": ["menu", "gallery"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/card-flip.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A dish card the guest can drag, flick or tap to see what is on the other side.",
+  "changes": []
+}

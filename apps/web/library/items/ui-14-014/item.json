@@ -1,0 +1,29 @@
+{
+  "id": "UI-14-014",
+  "n": 301,
+  "name": "Petal shortcuts",
+  "kit": "UI-14",
+  "category": "nav",
+  "slots": ["nav", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "flower-menu.css"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/navigation/flower-menu.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact mobile shortcut control for menu, booking, hours and contact links.",
+  "changes": [
+    "Added defaultOpen so reduced-motion demos and static usages can show the petals immediately.",
+    "Added a per-link newTab opt-out for local navigation while preserving the upstream new-tab default.",
+    "Changed the undefined shadcn HSL variable defaults to this library's namespaced color variables.",
+    "Raised the petal links from 40px to 44px touch targets.",
+    "Replaced transition-all on petal links with explicit transition properties.",
+    "Do not move focus into the petals when the menu is initially rendered open; focus still moves after the toggle opens it.",
+    "Added focusOnOpen so automated demos can open the petals without stealing focus; the default still moves focus after a real toggle."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "UI-01-013",
+  "n": 93,
+  "name": "Magnetic",
+  "kit": "UI-01",
+  "category": "nav",
+  "slots": ["nav", "button", "wrapper"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/magnetic.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small nav action that should respond closely to the pointer without pulling attention from the page.",
+  "changes": [
+    "Include the motion values in the pointer effect dependencies."
+  ]
+}

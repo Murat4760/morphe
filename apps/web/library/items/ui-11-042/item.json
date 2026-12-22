@@ -1,0 +1,31 @@
+{
+  "id": "UI-11-042",
+  "n": 431,
+  "name": "Weighted letter heading",
+  "kit": "UI-11",
+  "category": "text",
+  "slots": [
+    "text",
+    "menu"
+  ],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "kinetic-text.css"
+  ],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/kinetic-text.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A large menu or story heading where a visitor can play with the letters without motion taking over the page.",
+  "changes": [
+    "Add optional demoIndex support and kinetic-text.css so a demo can reproduce the upstream hover and two-neighbour falloff without fake DOM events.",
+    "Import kinetic-text.css from component.tsx and add a reduced-motion override that makes the weight change instant.",
+    "Add a stable kinetic-text class used only by the packaged stylesheet."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "UI-16-018",
+  "n": 440,
+  "name": "Pixel error digits",
+  "kit": "UI-16",
+  "category": "status",
+  "slots": ["wrapper"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "dither-tokens.css",
+    "lib/dither/blue-noise.ts",
+    "lib/dither/color.ts",
+    "lib/dither/index.ts",
+    "lib/dither/matrices.ts",
+    "lib/dither/motion.ts",
+    "lib/dither/pattern.tsx",
+    "lib/dither/style.ts",
+    "lib/dither/tokens.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/opencoredev/dithercn",
+    "commit": "8fcfc1955abca346b4bff62bdbd8fc609ede80f6",
+    "path": "components/dithercn/not-found.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant 404 page that needs a print-style error code with a clear way back.",
+  "changes": [
+    "Point dither-core imports at local relative files so the copied item is self-contained.",
+    "Trim the dither barrel to the APIs this component uses.",
+    "Package the registry dither tokens as dither-tokens.css with site-token fallbacks and scoped light-preview overrides, and import it from the component.",
+    "Make useFrameLoop treat reduced motion as still only outside an explicit library preview, so preview Play can animate."
+  ]
+}

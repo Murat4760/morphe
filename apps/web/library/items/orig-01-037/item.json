@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-037",
+  "n": 481,
+  "name": "Storyboard strip",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "storyboard-strip.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "film storyboard",
+      "accessible reorder buttons"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Planning the order of a short restaurant promo before the edit is made.",
+  "changes": []
+}

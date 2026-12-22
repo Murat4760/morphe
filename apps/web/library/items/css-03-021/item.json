@@ -1,0 +1,27 @@
+{
+  "id": "CSS-03-021",
+  "n": 352,
+  "name": "Folded paper title",
+  "kit": "CSS-03",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "fold-text.css", "tokens.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/fold-text/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A single short bakery or menu title that can unfold like paper once per page.",
+  "changes": [
+    "Ported the imperative fold-text.js split to React rendering while keeping the same screen-reader copy, aria-hidden letter panels, word grouping, classes and --fold-i order.",
+    "Ported play.js to a scoped IntersectionObserver on the copied element instead of a document-wide script; a display-contents .js wrapper maps the upstream html.js ancestor locally.",
+    "Copied tokens.css unchanged and left out the upstream demo fonts, page.css and demo.js; the demo locally lengthens the token values to a one second fold with 140ms letter stagger so the hinge remains legible in the small preview.",
+    "Converted the copied animation shorthand and animation:none rules to longhands required by the library contract.",
+    "Added a preview-scoped reduced-motion exemption so explicit preview Play can unfold while standalone reduced motion renders the open title."
+  ]
+}

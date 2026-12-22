@@ -1,0 +1,241 @@
+@keyframes wlp-roll {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+.wlp {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 2% 2% 20%;
+  box-sizing: border-box;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.wlp-card {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 1.8cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 2cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.wlp-head {
+  display: flex;
+  height: 7cqw;
+  align-items: start;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.wlp-label {
+  margin: 0 0 0.5cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.8cqw;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.wlp-title {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.1cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.wlp-party {
+  flex: none;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  padding: 0.95cqw 1.35cqw;
+  background: var(--color-paper, #eef0ec);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.9cqw;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.wlp-main {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+  padding: 0.5cqw 1cqw;
+}
+
+.wlp-place {
+  display: grid;
+  justify-items: center;
+}
+
+.wlp-caption {
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3cqw;
+  font-weight: 650;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.wlp-roll-window {
+  display: block;
+  height: 16cqw;
+  margin-block: 0.2cqw;
+  overflow: hidden;
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 15.5cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+  line-height: 1;
+  text-align: center;
+}
+
+.wlp-roll-track {
+  display: block;
+  height: 200%;
+  transform: translateY(-50%);
+  animation-name: wlp-roll;
+  animation-duration: 470ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-iteration-count: 1;
+}
+
+.wlp-roll-track span,
+.wlp-still {
+  display: block;
+  height: 16cqw;
+}
+
+.wlp-dial {
+  position: relative;
+  width: 24cqw;
+  height: 24cqw;
+  flex: none;
+}
+
+.wlp-dial svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.wlp-dial circle {
+  fill: none;
+  stroke-width: 7;
+}
+
+.wlp-dial-track {
+  stroke: var(--color-paper, #eef0ec);
+}
+
+.wlp-dial-progress {
+  stroke: var(--color-plate, #f2c200);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 420ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.wlp-dial-tick {
+  fill: none;
+  stroke: var(--color-rail, #c9cec8);
+  stroke-linecap: round;
+  stroke-width: 1.8;
+}
+
+.wlp-dial-copy {
+  position: absolute;
+  inset: 16%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  border-radius: 50%;
+  background: var(--color-paper, #eef0ec);
+  text-align: center;
+}
+
+.wlp-dial-copy strong {
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 6.2cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.9;
+}
+
+.wlp-dial-copy span {
+  margin-top: 0.35cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.45cqw;
+  font-weight: 650;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.wlp-note {
+  display: flex;
+  min-height: 7cqw;
+  align-items: center;
+  margin: 0;
+  box-sizing: border-box;
+  padding: 1cqw 1.2cqw;
+  border-radius: 1cqw;
+  background: var(--color-plate, #f2c200);
+  font-size: 3.25cqw;
+  font-weight: 650;
+  line-height: 1.12;
+}
+
+.wlp-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wlp-roll-track {
+    animation-name: none;
+  }
+
+  .wlp-dial-progress {
+    transition: none;
+  }
+
+  [data-preview-item] .wlp-roll-track {
+    animation-name: wlp-roll;
+  }
+
+  [data-preview-item] .wlp-dial-progress {
+    transition: stroke-dashoffset 420ms cubic-bezier(0.23, 1, 0.32, 1) !important;
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "UI-01-006",
+  "n": 53,
+  "name": "Carousel",
+  "kit": "UI-01",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/ibelick/motion-primitives",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "path": "components/core/carousel.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Let guests swipe between dishes or use the arrows to browse a short menu.",
+  "changes": [
+    "Track slides meeting the visibility threshold across observer callbacks and guard against a zero count so slides align after navigation."
+  ]
+}

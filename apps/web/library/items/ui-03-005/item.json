@@ -1,0 +1,28 @@
+{
+  "id": "UI-03-005",
+  "n": 99,
+  "name": "Morphic navbar",
+  "kit": "UI-03",
+  "category": "nav",
+  "slots": ["nav"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/morphic-navbar.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant or small-business top navigation whose active link should carry a physical, draggable split.",
+  "changes": [
+    "Removed next/link and next/navigation: all links render as plain anchors, and a local useBrowserPathname hook (window.location + popstate) stands in for usePathname.",
+    "Kept the upstream zinc/orange palette; the optional compact fold follows window scroll, defaults to false and therefore does not trigger inside the demo card."
+  ]
+}

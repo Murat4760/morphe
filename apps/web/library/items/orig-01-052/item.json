@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-052",
+  "n": 496,
+  "name": "Guest photo wall",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["gallery", "reviews"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "guest-photo-wall.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["user-generated photo wall", "URL.createObjectURL preview"]
+  },
+  "licence": "MIT",
+  "goodFor": "Collecting guest photos for a restaurant wall without uploading them.",
+  "changes": []
+}

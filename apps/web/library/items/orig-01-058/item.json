@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-058",
+  "n": 502,
+  "name": "Add-to-calendar menu",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "add-to-calendar-menu.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "iCalendar (RFC 5545)",
+      "WAI-ARIA menu button pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking confirmation or event card that lets guests save details without sending them to another service.",
+  "changes": []
+}

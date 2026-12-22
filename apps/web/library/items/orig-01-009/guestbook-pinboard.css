@@ -1,0 +1,214 @@
+.gb-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--gb-font-size, 16px);
+}
+
+.gb-board {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-rail);
+  border-bottom: 0.14em solid var(--color-rail);
+  border-radius: 0.34em;
+  background: var(--color-white);
+}
+
+.gb-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding: 0.42em 0.58em 0;
+  color: var(--color-steel);
+  font-family: var(--font-mono);
+  font-size: 0.56em;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.gb-notes {
+  position: absolute;
+  inset: 1.15em 0.48em 0.42em;
+}
+
+.gb-note {
+  --angle: -1.5deg;
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 2.48em;
+  margin: 0 0 0.22em;
+  padding: 0.34em 0.5em 0.28em 0.68em;
+  border: 1px solid var(--color-rail);
+  border-radius: 0.16em;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  cursor: pointer;
+  text-align: left;
+  transform: rotate(var(--angle));
+  transition-property: transform, box-shadow, border-color;
+  transition-duration: 180ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.gb-note:nth-of-type(2) {
+  --angle: 1.8deg;
+}
+
+.gb-note:nth-of-type(3) {
+  --angle: -0.8deg;
+}
+
+.gb-note:hover,
+.gb-note[data-active="true"] {
+  z-index: 3;
+  border-color: var(--color-ink);
+  box-shadow: 0 0.22em 0.55em rgba(20, 24, 26, 0.18);
+  transform: rotate(0deg) translateY(-0.12em);
+}
+
+.gb-pin {
+  position: absolute;
+  top: 0.22em;
+  left: 0.25em;
+  width: 0.34em;
+  height: 0.34em;
+  border-radius: 999px;
+  background: var(--color-plate);
+  box-shadow: inset 0 0 0 1px rgba(20, 24, 26, 0.3);
+}
+
+.gb-text {
+  display: block;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  font-size: 0.84em;
+  line-height: 1.12;
+  overflow-wrap: break-word;
+}
+
+.gb-meta {
+  display: block;
+  margin-top: 0.24em;
+  color: var(--color-steel);
+  font-size: 0.62em;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.gb-open {
+  position: absolute;
+  inset: 0.38em;
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-ink);
+  border-radius: 0.28em;
+  background: var(--color-paper);
+  padding: 0.55em 0.62em;
+  box-shadow: 0 0.35em 1em rgba(20, 24, 26, 0.2);
+}
+
+.gb-close {
+  align-self: flex-end;
+  min-width: 3.1em;
+  min-height: 2.4em;
+  margin: -0.2em -0.2em 0.05em 0;
+  border: 1px solid var(--color-ink);
+  border-radius: 0.2em;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  cursor: pointer;
+  font-size: 0.52em;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.gb-close:hover {
+  background: var(--color-plate);
+  color: var(--color-ink);
+}
+
+.gb-open-kicker {
+  color: var(--color-steel);
+  font-family: var(--font-mono);
+  font-size: 0.52em;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.gb-open-text {
+  margin-top: 0.25em;
+  font-family: "Segoe Print", "Bradley Hand", "Comic Sans MS", cursive;
+  font-size: 0.9em;
+  line-height: 1.16;
+  overflow-wrap: break-word;
+}
+
+.gb-open-meta {
+  margin-top: 0.3em;
+  color: var(--color-steel);
+  font-size: 0.58em;
+  font-weight: 600;
+}
+
+.gb-open-detail {
+  margin-top: 0.45em;
+  color: var(--color-ink);
+  font-size: 0.63em;
+  line-height: 1.3;
+}
+
+@container (min-width: 360px) {
+  .gb-note {
+    position: absolute;
+    width: 8.35em;
+    min-height: 4.7em;
+    margin: 0;
+    padding: 0.48em 0.5em 0.35em 0.7em;
+  }
+
+  .gb-note:nth-of-type(1) {
+    top: 0.1em;
+    left: 0.1em;
+  }
+
+  .gb-note:nth-of-type(2) {
+    top: 0.45em;
+    right: 0.1em;
+  }
+
+  .gb-note:nth-of-type(3) {
+    bottom: 0.15em;
+    left: 50%;
+    width: 9.2em;
+    margin-left: -4.6em;
+  }
+
+  .gb-text {
+    font-size: 0.78em;
+  }
+
+  .gb-meta {
+    font-size: 0.52em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gb-note,
+  .gb-note:hover,
+  .gb-note[data-active="true"] {
+    box-shadow: none;
+    transform: none;
+    transition-property: none;
+  }
+}

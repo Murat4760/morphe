@@ -1,0 +1,26 @@
+{
+  "id": "UI-20-015",
+  "n": 267,
+  "name": "Legal return strip",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["footer", "nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/footers/6.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Closing a restaurant page with compact privacy, terms, cookies and back-to-top links.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with copyright, links and back-to-top props.",
+    "Changed the row breakpoints from viewport media queries to container queries.",
+    "Replaced the upstream company copy and placeholder legal destinations with configurable restaurant-safe values.",
+    "The demo intercepts anchor clicks so preview navigation never leaves the card."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "UI-03-031",
+  "n": 354,
+  "name": "Party size seats",
+  "kit": "UI-03",
+  "category": "booking",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/team-selector.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Setting the number of table seats in a booking while showing each guest as an initials avatar and an optional per-seat total.",
+  "changes": [
+    "Removed the generated Dicebear Notionists face URL helper and its image overlay so the default avatars are initials without any network request; the optional caller-supplied avatarUrl photo path remains.",
+    "Added priceUnitLabel, totalLabel and totalAnnouncement props so the price line can use restaurant wording rather than the upstream monthly seat wording.",
+    "Kept the upstream counter, drag scrubbing, avatar stack, reduced-motion handling, keyboard controls and accessibility output otherwise intact."
+  ]
+}

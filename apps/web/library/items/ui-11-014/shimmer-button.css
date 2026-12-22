@@ -1,0 +1,60 @@
+@keyframes shimmer-slide {
+  to {
+    transform: translate(calc(100cqw - 100%), 0);
+  }
+}
+
+@keyframes spin-around {
+  0% {
+    transform: translateZ(0) rotate(0);
+  }
+  15%, 35% {
+    transform: translateZ(0) rotate(90deg);
+  }
+  65%, 85% {
+    transform: translateZ(0) rotate(270deg);
+  }
+  100% {
+    transform: translateZ(0) rotate(360deg);
+  }
+}
+
+@layer components {
+  .animate-shimmer-slide {
+    animation-name: shimmer-slide;
+    animation-duration: var(--speed);
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+  }
+
+  .animate-spin-around {
+    animation-name: spin-around;
+    animation-duration: calc(var(--speed) * 2);
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .shimmer-spark {
+      display: none;
+    }
+
+    .animate-shimmer-slide,
+    .animate-spin-around {
+      animation-name: none;
+    }
+
+    [data-preview-item] .shimmer-spark {
+      display: block;
+    }
+
+    [data-preview-item] .animate-shimmer-slide {
+      animation-name: shimmer-slide;
+    }
+
+    [data-preview-item] .animate-spin-around {
+      animation-name: spin-around;
+    }
+  }
+}

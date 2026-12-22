@@ -1,0 +1,109 @@
+/* Exact reveal rules ported from alloy-css scss/core/_show-on-parent.scss. */
+:not(:hover):not(:focus-within) > .show-on-parent-hover {
+  display: none;
+}
+
+:not(:focus-within) > .show-on-parent-focus {
+  display: none;
+}
+
+.hover-dish-rows {
+  container-type: inline-size;
+  display: grid;
+  width: 100%;
+  gap: 2cqw;
+}
+
+.hover-dish-row {
+  display: flex;
+  min-height: 18.6cqw;
+  align-items: center;
+  gap: 2cqw;
+  border: 1px solid var(--color-rail);
+  border-bottom-width: 3px;
+  background: var(--color-white);
+  padding: 0.8cqw 1.8cqw;
+  color: var(--color-ink);
+}
+
+.hover-dish-row:hover {
+  border-bottom-color: var(--color-plate);
+}
+
+.hover-dish-row:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+.hover-dish-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.hover-dish-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.hover-dish-heading h3 {
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-size: max(13px, 5.3cqw);
+  font-weight: 700;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hover-dish-heading span {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: max(12px, 4.8cqw);
+  font-weight: 700;
+}
+
+.hover-dish-copy p {
+  overflow: hidden;
+  margin-top: 0.8cqw;
+  color: var(--color-steel);
+  font-size: max(11px, 4.3cqw);
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.show-on-parent-hover.hover-dish-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 1.2cqw;
+  margin-left: auto;
+}
+
+.hover-dish-actions button {
+  min-width: max(44px, 18.6cqw);
+  min-height: max(44px, 18.6cqw);
+  border: 1px solid var(--color-ink);
+  border-bottom-width: 3px;
+  background: var(--color-paper);
+  padding: 0 2cqw;
+  color: var(--color-ink);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: max(12px, 4.8cqw);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hover-dish-actions button:hover,
+.hover-dish-actions button:focus-visible {
+  border-color: var(--color-ink);
+  background: var(--color-plate);
+}
+
+.hover-dish-actions button:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}

@@ -1,0 +1,24 @@
+{
+  "id": "UI-14-008",
+  "n": 235,
+  "name": "Question to answer tile",
+  "kit": "UI-14",
+  "category": "text",
+  "slots": ["hero", "text"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/card/swap-text-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Answering one short service question inside a compact card without opening a modal or accordion.",
+  "changes": [
+    "Added an optional eyebrow prop while keeping the upstream Animata default.",
+    "Changed the card surface and focus ring from upstream palette references to this app's card and ink theme tokens."
+  ]
+}

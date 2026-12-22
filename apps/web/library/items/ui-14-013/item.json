@@ -1,0 +1,31 @@
+{
+  "id": "UI-14-013",
+  "n": 289,
+  "name": "Arrow indent menu",
+  "kit": "UI-14",
+  "category": "nav",
+  "slots": ["nav", "menu"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/list/menu-animation.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact section menu where the active or hovered link steps inward behind an arrow.",
+  "changes": [
+    "Changed the upstream clickable div rows into semantic links inside a nav.",
+    "Changed menu item data from plain strings to label and href objects.",
+    "Added keyboard focus-visible states matching the hover arrow and indent.",
+    "Added an optional activeIndex state so demos and current sections can show the fixed arrow treatment.",
+    "Used existing ink and steel colour tokens instead of the upstream blue accent.",
+    "Replaced transition-all with explicit transform, colour and opacity transitions, with transitions removed under reduced motion.",
+    "Kept a 38px minimum row height as a slightly larger click target."
+  ]
+}

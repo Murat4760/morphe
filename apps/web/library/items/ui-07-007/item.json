@@ -1,0 +1,35 @@
+{
+  "id": "UI-07-007",
+  "n": 197,
+  "name": "Split button",
+  "kit": "UI-07",
+  "category": "nav",
+  "slots": [
+    "button",
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/split-button/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Letting one primary ordering action split into a small choice such as pickup or delivery.",
+  "changes": [
+    "Wrapped the copied motion component in MotionConfig reducedMotion=user.",
+    "Added controlled or uncontrolled open state, an onSelect callback and a backLabel prop.",
+    "Added explicit button types, an accessible label for the icon-only back button and stable keys.",
+    "Kept hidden split and main buttons out of the tab order and moved focus to a visible control after keyboard or pointer activation."
+  ]
+}

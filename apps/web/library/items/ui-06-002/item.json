@@ -1,0 +1,29 @@
+{
+  "id": "UI-06-002",
+  "n": 163,
+  "name": "Interactive book",
+  "kit": "UI-06",
+  "category": "3d",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "framer-motion": "^14.14.0",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/Ashutoshx7/VengeanceUI",
+    "commit": "bef59e3bc95ee6f4bc17376152e7ff9a567e567b",
+    "path": "src/components/ui/interactive-book.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A tasting menu or drinks list presented as a small flippable book on a restaurant page.",
+  "changes": [
+    "Add labelled button controls for opening the cover and turning pages while preserving the full-surface mouse interaction.",
+    "Keep obscured cover, page and end-controls inert and untabbable, label the close button, and move focus to visible controls when opening, closing, turning or restarting.",
+    "Replace real restaurant details in the demo with clearly invented content and remove unused upstream control code.",
+    "Replaced transition-all on the close control with explicit transition properties."
+  ]
+}

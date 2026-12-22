@@ -1,0 +1,36 @@
+{
+  "id": "UI-07-016",
+  "n": 278,
+  "name": "Category and search bar",
+  "kit": "UI-07",
+  "category": "nav",
+  "slots": [
+    "nav",
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "lucide-react": "^1.84.0"
+  },
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/morphing-discovery-bar/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Keep menu categories and dish search available in one compact bar.",
+  "changes": [
+    "Replaced viewport sm breakpoints and the 100vw search width with container queries and container-relative sizing.",
+    "Added optional controlled searching and search-value props so embeds can demonstrate the real morph without synthetic events; uncontrolled upstream behaviour remains the default.",
+    "Added type and accessible names to icon buttons, aria-pressed on categories, a search input type with autocomplete off and native cancel controls hidden, optional visible-label association, an inset replacement focus ring and 44px category targets.",
+    "Removed the empty inactive-button span and connected the existing activeColor prop to the active pill instead of the dead commented-out implementation.",
+    "Corrected active category content to inherit the documented activeTextColor prop instead of the overriding primary utility.",
+    "Tightened small-container category padding and icon spacing so the resting row fits a 280px preview."
+  ]
+}

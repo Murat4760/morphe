@@ -1,0 +1,32 @@
+{
+  "id": "CSS-03-001",
+  "n": 179,
+  "name": "Menu filter chips",
+  "kit": "CSS-03",
+  "category": "menu",
+  "slots": [
+    "menu",
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "filter-chips.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/filter-chips/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Filtering a short restaurant menu by positive tags such as vegan, spicy or rice while keeping the state in a native GET form.",
+  "changes": [
+    "Port the upstream HTML chip markup and stylesheet to a React menu filter with dish data, all-tag matching, a result count, Clear all, a zero-match message and a native GET fallback.",
+    "Keep the upstream zero-width check slot that expands through width and margin while the mark scales in and its stroke draws after the staggered delay.",
+    "Scope chip class names, express the copied transitions in longhands and map the palette to site tokens rather than the demo blue and fonts.",
+    "Add progressive CSS :has filtering, count and zero-match rules for up to six slug-valued tags so short menu filters remain live without JavaScript; make Clear all a GET link that removes the tag query."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "CSS-03-019",
+  "n": 334,
+  "name": "Growing category trail",
+  "kit": "CSS-03",
+  "category": "nav",
+  "slots": ["nav", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "growing-category-trail.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/breadcrumbs/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact menu or category browser where guests can open sections and use the visible trail to climb back.",
+  "changes": [
+    "Ported the upstream HTML, CSS and imperative breadcrumb script to a data-driven React category browser while keeping the crumb markup and class names.",
+    "Scoped the copied CSS under .growing-category-trail, prefixed keyframe names, expressed animations in longhands, and mapped the demo palette to site tokens.",
+    "Copied the demo row layout needed to make the trail operable, with typed category nodes and non-interactive leaf rows for dishes or other terminal items.",
+    "Added an opt-in autoOpen prop reproducing the upstream demo's timed two-level walk.",
+    "Reduced motion inserts and removes crumbs instantly in standalone use; an explicit preview Play can still show the animation."
+  ]
+}

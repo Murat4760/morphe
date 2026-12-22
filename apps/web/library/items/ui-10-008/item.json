@@ -1,0 +1,34 @@
+{
+  "id": "UI-10-008",
+  "n": 100,
+  "name": "Family drawer",
+  "kit": "UI-10",
+  "category": "nav",
+  "slots": ["nav", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-slot": "^1.5.3",
+    "motion": "^14.14.0",
+    "react-use-measure": "^2.1.7",
+    "vaul": "^1.1.2",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.7.1",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/family-drawer.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A booking or reservation flow that opens as a bottom drawer and steps between views of different heights.",
+  "changes": [
+    "Added flow-root to FamilyDrawerAnimatedWrapper so child margins stay inside the measured box and the auto-height animation does not clip the last line.",
+    "Kept the upstream focus-visible:shadow-focus-ring-button classes, which are no-ops here because that utility does not exist in this app's CSS; buttons still show the browser focus ring.",
+    "Forward the optional portal container to Vaul so a demo can keep the drawer inside its own preview frame.",
+    "Add an instant option to FamilyDrawerContent that skips the drawer slide and measured-height tween for static reduced-motion frames."
+  ]
+}

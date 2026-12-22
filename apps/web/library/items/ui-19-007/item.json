@@ -1,0 +1,34 @@
+{
+  "id": "UI-19-007",
+  "n": 276,
+  "name": "Clearable dish query",
+  "kit": "UI-19",
+  "category": "menu",
+  "slots": [
+    "menu"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "input.tsx",
+    "label.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-24.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Let diners correct or clear a dish search with one tap while keeping focus in the field.",
+  "changes": [
+    "Copied the origin-ui Input and Label helpers beside the component, rewrote their cn imports to @/lib/utils and used the named Label export required by the unified radix-ui package.",
+    "Exposed restaurant content, controlled value and presentation overrides as props while preserving the upstream uncontrolled behaviour by default.",
+    "Changed the field to type search with autocomplete off, added type button, a descriptive clear label and enlarged the clear control and input to 44px targets."
+  ]
+}

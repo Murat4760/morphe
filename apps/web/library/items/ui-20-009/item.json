@@ -1,0 +1,24 @@
+{
+  "id": "UI-20-009",
+  "n": 233,
+  "name": "Guide entry card",
+  "kit": "UI-20",
+  "category": "info",
+  "slots": ["wrapper", "nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/blog-cards/6.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Linking to a short collection, allergy or ordering guide without taking space from the main page.",
+  "changes": [
+    "Ported the upstream HTML example to a React component with title, description, action label and href props.",
+    "Converted HTML attributes to JSX while keeping the upstream structure, icon and Tailwind classes."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-016",
+  "n": 460,
+  "name": "Waitlist position",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "waitlist-position.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["queue position display", "odometer number roll", "aria-live polite"]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking page that shows a walk-in guest where they are in line and how long the wait is.",
+  "changes": []
+}

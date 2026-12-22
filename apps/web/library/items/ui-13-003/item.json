@@ -1,0 +1,28 @@
+{
+  "id": "UI-13-003",
+  "n": 129,
+  "name": "Input",
+  "kit": "UI-13",
+  "category": "booking",
+  "slots": [
+    "booking",
+    "wrapper"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/input.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A labelled booking field for a diner’s name, phone number or email address.",
+  "changes": [
+    "Add the client directive required for a browser form control."
+  ]
+}

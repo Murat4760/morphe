@@ -1,0 +1,31 @@
+{
+  "id": "UI-07-026",
+  "n": 367,
+  "name": "Compact link footer",
+  "kit": "UI-07",
+  "category": "info",
+  "slots": ["footer", "nav", "location"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx", "logo-icon.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/footer/footer-20/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant footer with contact, short link groups, social icons and a large brand watermark.",
+  "changes": [
+    "Copied the kit's LogoIcon helper beside the component and changed its import from the kit alias to a local path.",
+    "Imported ReactNode as a type and replaced the React namespace type annotation.",
+    "Changed viewport responsive variants to container queries and marked the footer as a container so embedded copies size correctly.",
+    "Replaced the fixed watermark gradient id with useId so multiple footers cannot collide.",
+    "Reused the calculated watermark viewBox width as a numeric SVG textLength because the upstream percentage length overflowed the footer at container widths."
+  ]
+}

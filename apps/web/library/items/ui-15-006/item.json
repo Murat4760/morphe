@@ -1,0 +1,25 @@
+{
+  "id": "UI-15-006",
+  "n": 294,
+  "name": "Opening clock",
+  "kit": "UI-15",
+  "category": "info",
+  "slots": ["location", "footer"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "framer-motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/lens-clock.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing the local time beside opening hours on a restaurant info or contact block, with a sweeping second hand.",
+  "changes": [
+    "Rewrote the cn import from the monorepo alias @workspace/ui/lib/utils to @/lib/utils."
+  ]
+}

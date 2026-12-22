@@ -1,0 +1,24 @@
+{
+  "id": "UI-13-009",
+  "n": 152,
+  "name": "Badge",
+  "kit": "UI-13",
+  "category": "info",
+  "slots": ["menu", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "@radix-ui/react-slot": "^1.5.3",
+    "class-variance-authority": "^0.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/badge.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Short menu labels such as allergens, availability, service state or a chef's pick.",
+  "changes": []
+}

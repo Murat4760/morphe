@@ -1,0 +1,23 @@
+{
+  "id": "UI-11-038",
+  "n": 392,
+  "name": "Warped light card",
+  "kit": "UI-11",
+  "category": "background",
+  "slots": ["wrapper", "menu", "background"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/warp-background.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A single featured set-menu or event card with a moving light-frame border.",
+  "changes": []
+}

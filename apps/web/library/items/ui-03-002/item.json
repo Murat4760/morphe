@@ -1,0 +1,24 @@
+{
+  "id": "UI-03-002",
+  "n": 40,
+  "name": "Shape hero",
+  "kit": "UI-03",
+  "category": "background",
+  "slots": ["hero", "background"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/shape-hero.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A playful bakery, cafe or casual dining hero where menu tags drop in and can be tossed around.",
+  "changes": [
+    "Switch responsive typography and top spacing from viewport sm: breakpoints to container @sm: queries and add optional eyebrow, heading and description class overrides.",
+    "Lower the IntersectionObserver start threshold to 0.1 so compact previews begin the drop as soon as visible."
+  ]
+}

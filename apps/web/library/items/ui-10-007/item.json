@@ -1,0 +1,24 @@
+{
+  "id": "UI-10-007",
+  "n": 77,
+  "name": "Direction aware tabs",
+  "kit": "UI-10",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0",
+    "react-use-measure": "^2.1.7"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/direction-aware-tabs.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Switching between short menu sections like lunch, supper and drinks without leaving the section.",
+  "changes": []
+}

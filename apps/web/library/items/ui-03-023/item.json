@@ -1,0 +1,29 @@
+{
+  "id": "UI-03-023",
+  "n": 194,
+  "name": "Reservation pass",
+  "kit": "UI-03",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "tailwind-merge": "^3.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/kokonut-labs/kokonutui",
+    "commit": "0a991d4f5c3f642b1427e81b37b56cd106c41a08",
+    "path": "components/kokonutui/boarding-pass.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a restaurant reservation reference with time, party size, table area and a visibly marked sample or status update.",
+  "changes": [
+    "Added optional labels, statusLabels, icon and journeyIcon props so the upstream pass can present reservation fields while keeping its flight defaults intact.",
+    "Made the reduced-motion gate preview-aware so standalone reduced-motion frames stay still while explicit library preview playback animates."
+  ]
+}

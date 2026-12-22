@@ -1,0 +1,32 @@
+{
+  "id": "UI-07-010",
+  "n": 226,
+  "name": "Frequency selector",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/animated-components/frequency-selector/base.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing how often a bread, coffee or meal subscription repeats and which day it arrives.",
+  "changes": [
+    "Wrap the upstream motion tree in MotionConfig reducedMotion=user.",
+    "Limit the visible frequency tabs to Daily, Weekly and Monthly as specified for this restaurant subscription use; the upstream Yearly type remains available in the type model.",
+    "Convert the collapsed click target from a div to a native button and make its visual pill a span.",
+    "Add explicit button types, aria-pressed state to frequency and day choices, an accessible name for the icon-only confirm button and decorative icon hiding.",
+    "Raise the confirm and day-choice controls to at least 44px tall as an accessibility fix.",
+    "Cap the 31 monthly day choices in an inner vertical scroller so the worst open state stays inside small preview frames.",
+    "Remove the upstream viewport-responsive sm variants so the rendered card sizes consistently by its demo container rather than the page viewport."
+  ]
+}

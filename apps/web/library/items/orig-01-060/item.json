@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-060",
+  "n": 504,
+  "name": "Nearest free times notice",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "nearest-free-times.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "alternative suggestions on conflict",
+      "inline validation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking form that should turn a full time into a useful choice instead of a dead end.",
+  "changes": []
+}

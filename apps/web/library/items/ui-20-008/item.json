@@ -1,0 +1,24 @@
+{
+  "id": "UI-20-008",
+  "n": 227,
+  "name": "Tagged story digest",
+  "kit": "UI-20",
+  "category": "text",
+  "slots": ["text", "footer"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/markmead/hyperui",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "path": "public/examples/marketing/blog-cards/4.html"
+  },
+  "licence": "MIT",
+  "goodFor": "Linking to a short kitchen note or menu update with its date, reading time and tags.",
+  "changes": [
+    "Ported the upstream HTML article to a React component with copy, href, tags and class name as props.",
+    "Removed the document shell and upstream documentation copy."
+  ]
+}

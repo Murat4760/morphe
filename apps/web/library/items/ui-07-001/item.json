@@ -1,0 +1,40 @@
+{
+  "id": "UI-07-001",
+  "n": 134,
+  "name": "Enquiry form",
+  "kit": "UI-07",
+  "category": "booking",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "radix-ui": "~1.6.7",
+    "react-icons": "^5.7.0"
+  },
+  "files": [
+    "component.tsx",
+    "badge.tsx",
+    "button.tsx",
+    "card.tsx",
+    "input.tsx",
+    "label.tsx",
+    "textarea.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/contact/contact-2/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact catering or private-dining enquiry form beside a restaurant contact section.",
+  "changes": [
+    "Adjust helper imports to local files and use a type-only FormEvent import.",
+    "Remove the decorative 1000-cell animated grid and blurred background layer.",
+    "Render the previously unused topics prop as a labelled required select and the previously unused contactMethods prop as a compact contact list.",
+    "Add scoped ids, names, autocomplete values, required fields, inline validation errors, aria-invalid and aria-describedby wiring, and first-error focus.",
+    "Render the description only when a nonempty string is supplied.",
+    "Replaced transition-all in the badge and button helpers with explicit transition properties."
+  ]
+}

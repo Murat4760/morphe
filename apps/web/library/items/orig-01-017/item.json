@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-017",
+  "n": 461,
+  "name": "Payment options row",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["footer", "booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "payment-options.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "accepted payments row",
+      "icons with visible labels"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A footer or checkout note that tells guests which payment types are accepted.",
+  "changes": []
+}

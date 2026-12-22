@@ -1,0 +1,32 @@
+{
+  "id": "UI-19-016",
+  "n": 432,
+  "name": "Seasonal countdown strip",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": ["booking", "nav"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["component.tsx", "button.tsx", "countdown.css"],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-310.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short seasonal booking notice where seats close at a real deadline.",
+  "changes": [
+    "Import the shared class-name helper and copied Origin button locally.",
+    "Replace the hardcoded Black Friday copy and self-resetting sale date with required title, description, action label and end date props.",
+    "Add optional action and close callbacks, explicit button types and 44px minimum action and close targets.",
+    "Convert the upstream viewport md layout classes to container queries so the strip fits narrow cards and widths.",
+    "Scope the strip to the existing dark theme tokens in countdown.css because the host app does not define shadcn dark variables inside a local dark class.",
+    "Stop the one-second countdown timer in standalone reduced-motion frames while allowing the library preview's explicit Play to keep it live."
+  ]
+}

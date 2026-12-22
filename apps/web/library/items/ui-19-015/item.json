@@ -1,0 +1,37 @@
+{
+  "id": "UI-19-015",
+  "n": 401,
+  "name": "Expandable detail checkbox",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "checkbox.tsx",
+    "input.tsx",
+    "label.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-142.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "An optional booking detail, such as a cake message, that appears only when the guest asks for it.",
+  "changes": [
+    "Use @/lib/utils in the copied checkbox, input and label helpers.",
+    "Make the label, description, input label, placeholder, name and autocomplete text configurable while keeping the upstream defaults as defaults.",
+    "Support controlled or uncontrolled checked state and an onCheckedChange callback.",
+    "Add a visible label for the revealed input instead of relying on aria-label and placeholder text.",
+    "Use separate region and input ids and label the region by the visible checkbox label.",
+    "Limit the expansion transition to grid rows and opacity and make it instant under reduced motion.",
+    "Raise the checkbox label and revealed input to 44px minimum targets.",
+    "Add a focusInputOnCheck prop so programmatic demonstrations can open the field without stealing page focus."
+  ]
+}

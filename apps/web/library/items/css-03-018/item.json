@@ -1,0 +1,38 @@
+{
+  "id": "CSS-03-018",
+  "n": 328,
+  "name": "Price sort motion",
+  "kit": "CSS-03",
+  "category": "menu",
+  "slots": [
+    "menu",
+    "wrapper"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "reorder.js",
+    "style.css"
+  ],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/reorder/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Resorting a compact food menu with rows visibly passing one another instead of snapping.",
+  "changes": [
+    "Ported the HTML example into a React menu with sort buttons while keeping the upstream reorder and roll helper implementation.",
+    "Copied the upstream CSS without changes and imported it from the component.",
+    "Allowed motion inside the library's explicit preview frame while preserving reduced-motion stillness elsewhere.",
+    "Read animation timing custom properties from the list before falling back to the document root so item-local values work.",
+    "Added an empty module export so TypeScript can dynamically import the otherwise unchanged browser IIFE; it still exposes window.reorder.",
+    "Removed the unused catch binding in the pseudo-element animation fallback.",
+    "Normalised FLIP measurements when the demo is inside a CSS-zoomed card so travel distances use unzoomed coordinate space."
+  ]
+}

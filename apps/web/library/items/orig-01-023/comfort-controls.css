@@ -1,0 +1,242 @@
+.comfort-controls,
+.comfort-controls * {
+  box-sizing: border-box;
+}
+
+.comfort-controls {
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.3;
+}
+
+.comfort-controls__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 0.65em;
+}
+
+.comfort-controls__size-wrap {
+  display: grid;
+  min-width: 0;
+  gap: 0.18em;
+}
+
+.comfort-controls__label {
+  color: var(--color-steel, #5c666b);
+  font-size: 0.68em;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.comfort-controls__sizes {
+  display: flex;
+  gap: 0.28em;
+}
+
+.comfort-controls__size {
+  width: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.12em 0.2em;
+  border: 0.11em solid var(--color-ink, currentColor);
+  border-radius: 0.42em;
+  background: var(--color-white, #fff);
+  color: var(--color-ink, currentColor);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.78em;
+  font-weight: 850;
+  line-height: 1;
+  transition: background-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out;
+}
+
+.comfort-controls__size:hover {
+  background: var(--color-paper, #eef0ec);
+}
+
+.comfort-controls__size:active {
+  transform: scale(0.97);
+}
+
+.comfort-controls__size[aria-pressed="true"] {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.comfort-controls__switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  gap: 0.38em;
+  padding: 0.2em 0.48em;
+  border: 0.11em solid var(--color-ink, currentColor);
+  border-radius: 0.46em;
+  background: var(--color-white, #fff);
+  color: var(--color-ink, currentColor);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.72em;
+  font-weight: 800;
+  line-height: 1;
+  transition: background-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out;
+}
+
+.comfort-controls__switch:hover {
+  background: var(--color-paper, #eef0ec);
+}
+
+.comfort-controls__switch:active {
+  transform: scale(0.98);
+}
+
+.comfort-controls__track {
+  position: relative;
+  width: 1.9em;
+  height: 1.05em;
+  flex: none;
+  border: 0.11em solid var(--color-ink, currentColor);
+  border-radius: 999px;
+  background: var(--color-paper, #eef0ec);
+}
+
+.comfort-controls__thumb {
+  position: absolute;
+  top: 50%;
+  left: 0.12em;
+  width: 0.58em;
+  height: 0.58em;
+  border-radius: 999px;
+  background: var(--color-ink, #14181a);
+  transform: translateY(-50%);
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms ease-out;
+}
+
+.comfort-controls__switch[aria-checked="true"] {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.comfort-controls__switch[aria-checked="true"] .comfort-controls__track {
+  border-color: var(--color-paper, #eef0ec);
+  background: var(--color-plate, #f2c200);
+}
+
+.comfort-controls__switch[aria-checked="true"] .comfort-controls__thumb {
+  background: var(--color-ink, #14181a);
+  transform: translate(0.78em, -50%);
+}
+
+.comfort-controls[data-comfort-motion="calm"] .comfort-controls__size,
+.comfort-controls[data-comfort-motion="calm"] .comfort-controls__switch,
+.comfort-controls[data-comfort-motion="calm"] .comfort-controls__thumb {
+  transition: none;
+}
+
+.comfort-controls[data-comfort-motion="calm"] .comfort-controls__size:active,
+.comfort-controls[data-comfort-motion="calm"] .comfort-controls__switch:active {
+  transform: none;
+}
+
+.comfort-controls__content {
+  margin-top: 0.5em;
+  font-size: 0.9em;
+}
+
+.comfort-controls[data-comfort-text="large"] .comfort-controls__content {
+  font-size: 1.02em;
+}
+
+.comfort-controls[data-comfort-text="largest"] .comfort-controls__content {
+  font-size: 1.14em;
+}
+
+.comfort-controls__sample-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35em;
+}
+
+.comfort-controls__sample-nav span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2em;
+  padding: 0.2em 0.55em;
+  border: 0.1em solid var(--color-rail, #c9cec8);
+  border-radius: 0.42em;
+  background: var(--color-white, #fff);
+  font-weight: 750;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.comfort-controls__sample-nav span:first-child {
+  border-color: var(--color-ink, #14181a);
+  box-shadow: inset 0 -0.18em 0 var(--color-plate, #f2c200);
+}
+
+.comfort-controls__note {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  margin: 0.5em 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.82em;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.comfort-controls__pulse {
+  width: 0.58em;
+  height: 0.58em;
+  flex: none;
+  border-radius: 999px;
+  background: var(--color-plate, #f2c200);
+  box-shadow: 0 0 0 0.14em var(--color-paper, #eef0ec), 0 0 0 0.24em var(--color-ink, #14181a);
+}
+
+.comfort-controls__content[data-hydrated] .comfort-controls__pulse {
+  animation-name: comfort-controls-pulse;
+  animation-duration: 1.5s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: 2;
+}
+
+.comfort-controls[data-comfort-motion="calm"] .comfort-controls__pulse {
+  animation-name: none;
+}
+
+@keyframes comfort-controls-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(0.9);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .comfort-controls__size:not([data-preview-item] *),
+  .comfort-controls__switch:not([data-preview-item] *),
+  .comfort-controls__thumb:not([data-preview-item] *) {
+    transition: none;
+  }
+
+  .comfort-controls__content[data-hydrated] .comfort-controls__pulse:not([data-preview-item] *) {
+    animation-name: none;
+  }
+
+  [data-preview-item] .comfort-controls:not([data-comfort-motion="calm"]) .comfort-controls__size,
+  [data-preview-item] .comfort-controls:not([data-comfort-motion="calm"]) .comfort-controls__switch {
+    transition: background-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out !important;
+  }
+
+  [data-preview-item] .comfort-controls:not([data-comfort-motion="calm"]) .comfort-controls__thumb {
+    transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 150ms ease-out !important;
+  }
+}

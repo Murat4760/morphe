@@ -1,0 +1,31 @@
+{
+  "id": "UI-07-028",
+  "n": 385,
+  "name": "Offers signup",
+  "kit": "UI-07",
+  "category": "info",
+  "slots": ["footer", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "radix-ui": "~1.6.7",
+    "react-icons": "^5.7.0"
+  },
+  "files": ["component.tsx", "base-ui/badge.tsx", "base-ui/button.tsx", "base-ui/input.tsx"],
+  "source": {
+    "repo": "https://github.com/WatermelonCorp/watermelon-platform",
+    "commit": "81214de67bc95b3c10e8fd6d7b907345cf8abee0",
+    "path": "src/data/contents/blocks/newsletter/newsletter-3/index.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A centred email signup for a restaurant's offers or menu news, with a visible label and submission delegated to the host.",
+  "changes": [
+    "Copy the required base-ui badge, button and input helpers beside the component and change only their import paths from the kit alias to ./base-ui paths.",
+    "Replaced transition-all in the badge and button helpers and on the form wrapper with transition-colors.",
+    "Add the use client directive required for the form event handler in Next.js.",
+    "Fix the mangled upstream badge class border-nonepx-4 to border-none px-4.",
+    "Add a visible label for the email input plus id, name and autocomplete=email, because upstream relied on the placeholder as its only label; expose the labelText prop."
+  ]
+}

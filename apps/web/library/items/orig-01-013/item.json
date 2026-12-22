@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-013",
+  "n": 457,
+  "name": "Per-guest dietary rows",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dietary-rows.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["repeating field groups", "toggle chips"]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking form that needs diet notes for each guest without promising allergen-free food.",
+  "changes": []
+}

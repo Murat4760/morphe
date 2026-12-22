@@ -1,0 +1,23 @@
+{
+  "id": "UI-13-007",
+  "n": 142,
+  "name": "Alert",
+  "kit": "UI-13",
+  "category": "status",
+  "slots": ["booking", "menu", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/Atharvsinh-codez/ObsidianUI",
+    "commit": "e5d8c723ba9f629e2bb4b888aaebc049423619f5",
+    "path": "src/components/ui/alert.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A clear inline warning for allergen changes, booking problems or service notices.",
+  "changes": []
+}

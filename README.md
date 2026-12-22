@@ -43,16 +43,16 @@ Other scripts, all run from `apps/web`:
 
 ## Use it without cloning
 
-The `morphe-ui` package copies components into your project straight from this repository:
+A small command copies components into your project straight from this repository. It needs Node.js 20 or later, no install and no account:
 
 ```sh
-npx morphe-ui list marquee
-npx morphe-ui info UI-11-018
-npx morphe-ui add UI-01-001 UI-11-018 --dir src/morphe
-npx morphe-ui add MO-...        # a master ID from the cart
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz list marquee
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz info UI-11-018
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add UI-01-001 UI-11-018 --dir src/morphe
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add MO-...        # a master ID from the cart
 ```
 
-See [packages/morphe-ui](packages/morphe-ui/README.md).
+It is not on the npm registry; an npm release may come later. See [packages/morphe-ui](packages/morphe-ui/README.md).
 
 ## Layout
 
@@ -61,7 +61,7 @@ See [packages/morphe-ui](packages/morphe-ui/README.md).
 - `catalog/` - `kits.json` and `kits.md` (kit facts and verdicts), `library-manifest.json` (IDs and numbers), `licences/` (licence text per kit), `references.json`
 - `tools/morphe.mjs` - the resolver
 - `skill/morphe` - the agent skill
-- `packages/morphe-ui` - the `morphe-ui` npm package (CLI)
+- `packages/morphe-ui` - the `morphe-ui` command, hosted as a download on the docs site (not on npm)
 - `docs/library-items.md` - the rules for adding an item
 
 ## Contributing

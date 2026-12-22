@@ -1,24 +1,28 @@
 # morphe-ui
 
-Copy [Morphe](https://github.com/Murat4760/morphe) UI components into your project with one command. No install, no bundle: the CLI reads the components you ask for straight from the public Morphe repository, and writes their licence notices next to them.
+Copy [Morphe](https://github.com/Murat4760/morphe) UI components into your project with one command. There is no install and no account: `npx` downloads this small package from the Morphe docs site, and the CLI reads the components you ask for straight from the public Morphe repository, then writes their licence notices next to them.
 
-Needs Node.js 20 or later.
+Needs Node.js 20 or later. Run these inside your own project (they work the same in PowerShell, cmd, macOS and Linux shells):
 
 ```sh
-npx morphe-ui list marquee            # search the 409 components
-npx morphe-ui info UI-11-018          # see what one needs and where it came from
-npx morphe-ui add UI-11-018           # copy it into ./morphe
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz list marquee
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz info UI-11-018
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add UI-11-018
 ```
+
+`list` searches the 409 components, `info` shows what one needs and where it came from, and `add` copies it into `./morphe`. In the rest of this page, `morphe-ui` stands for `npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz`.
+
+> It is not on the npm registry. An npm release (`npx morphe-ui`) may come later; until then use the URL above. A pinned copy of each version is at `https://murat4760.github.io/morphe/downloads/morphe-ui-0.1.0.tgz`.
 
 ## Commands
 
 | Command | What it does |
 | --- | --- |
-| `npx morphe-ui list [search]` | Lists components. Every search word must match the ID, name, kit or category |
-| `npx morphe-ui info <ID>` | Shows slots, trigger, weight, npm packages, files, licence, source and changes |
-| `npx morphe-ui add <ID ...>` | Copies one or more components |
-| `npx morphe-ui add <MO-code>` | Copies the components in a master ID from the Morphe cart |
-| `npx morphe-ui add "<cart text>"` | Same, from the whole text the cart copies. The code and the list must agree |
+| `morphe-ui list [search]` | Lists components. Every search word must match the ID, name, kit or category |
+| `morphe-ui info <ID>` | Shows slots, trigger, weight, npm packages, files, licence, source and changes |
+| `morphe-ui add <ID ...>` | Copies one or more components |
+| `morphe-ui add <MO-code>` | Copies the components in a master ID from the Morphe cart |
+| `morphe-ui add "<cart text>"` | Same, from the whole text the cart copies. The code and the list must agree |
 
 Options: `--dir <path>` (default `./morphe`), `--force`, `--ref <tag|branch|commit>`, `--json` (list and info), `--help`, `--version`.
 
@@ -41,7 +45,17 @@ It then prints the `npm install ...` line for the packages the components need. 
 
 ## Which version of the library you get
 
-Each release of `morphe-ui` reads from a pinned commit of the repository, so it keeps working and gives the same files every time. Use `--ref main` (or set `MORPHE_REF`) for the newest components.
+Each release reads from a pinned commit of the repository, so it keeps working and gives the same files every time. Use `--ref main` (or set `MORPHE_REF`) for the newest components.
+
+## Updating the download (maintainers)
+
+The files in `docs/downloads/` are built from this folder. After changing the CLI, run from the repository root:
+
+```sh
+node packages/morphe-ui/scripts/pack-to-docs.mjs
+```
+
+then commit `docs/downloads/` and push. GitHub Pages serves them within a minute or so. `npx` caches by URL, so people who already ran it can add `--prefer-online` to get the newest copy.
 
 ## Licences
 

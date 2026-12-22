@@ -102,18 +102,18 @@ node tools/morphe.mjs resolve UI-01-001 --json</code></pre></div>
 </section>
 
 <section id="npx">
-  <h2>Without cloning: npx morphe-ui</h2>
-  <p>The <code>morphe-ui</code> package is a small command that reads components straight from the Morphe repository on GitHub. You need Node.js 20 or later and nothing else. Run it inside your own project:</p>
-  <div class="code"><span class="cap">in your project</span><pre><code>npx morphe-ui list marquee
-npx morphe-ui info UI-11-018
-npx morphe-ui add UI-01-001 UI-11-018 --dir src/morphe
-npx morphe-ui add MO-0400G040000000000000045A</code></pre></div>
+  <h2>Without cloning: npx</h2>
+  <p>A small command reads components straight from the Morphe repository on GitHub. You need Node.js 20 or later and nothing else: no install, no account. Run it inside your own project. It is one line, so it works the same in PowerShell, cmd, macOS and Linux shells:</p>
+  <div class="code"><span class="cap">in your project</span><pre><code>npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz list marquee
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz info UI-11-018
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add UI-01-001 UI-11-018 --dir src/morphe
+npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add MO-0400G040000000000000045A</code></pre></div>
   <ul>
     <li><code>list [search]</code> finds components. <code>info &lt;ID&gt;</code> shows what one needs.</li>
     <li><code>add</code> takes item IDs, a master ID, or the whole copied cart text. It writes the same files as the resolver above (components, <code>lib/utils.ts</code>, <code>morphe.json</code>, <code>THIRD-PARTY.md</code>) and prints the <code>npm install</code> line you need. It never overwrites without <code>--force</code>.</li>
-    <li>Each release reads a pinned commit of the library, so you always get the same files. <code>--ref main</code> gives the newest.</li>
+    <li>Each version reads a pinned commit of the library, so you get the same files every time. <code>--ref main</code> gives the newest.</li>
   </ul>
-  <p>More in the <a href="https://github.com/Murat4760/morphe/tree/main/packages/morphe-ui">package README</a>.</p>
+  <p>This is not on the npm registry. An npm release may come later. More in the <a href="https://github.com/Murat4760/morphe/tree/main/packages/morphe-ui">package README</a>.</p>
 </section>
 
 <section id="check">
@@ -192,7 +192,7 @@ node scripts/library-qa.mjs http://localhost:3123</code></pre></div>
   <h2>FAQ</h2>
   <dl class="faq">
     <dt>Is there an npm package?</dt>
-    <dd>Yes: <code>morphe-ui</code>, a small command, not a bundle of all components. Run <code>npx morphe-ui --help</code>. Or clone the repository and use <code>tools/morphe.mjs</code>.</dd>
+    <dd>Not on the npm registry for now. A small command is hosted on this site and runs with <code>npx</code> and no account: see <a href="#npx">Without cloning</a>. An npm release may come later. You can also clone the repository and use <code>tools/morphe.mjs</code>.</dd>
     <dt>Can I use the components in client work?</dt>
     <dd>Yes, under each component's licence. Keep <code>THIRD-PARTY.md</code> with them. Do not republish them as a component library.</dd>
     <dt>Why are item numbers not in a straight run?</dt>

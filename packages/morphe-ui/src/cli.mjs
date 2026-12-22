@@ -16,10 +16,10 @@ const KIT_PATTERN = /^[A-Z]{2,5}-\d{2}$/;
 
 const HELP = `morphe-ui: copy Morphe UI components into your project
 
-Usage
-  npx morphe-ui list [search]            List components, optionally filtered by a word
-  npx morphe-ui info <ID>                Show one component (for example UI-01-001)
-  npx morphe-ui add <ID | MO-code> ...   Copy components into ./morphe
+Usage (run it from your project, nothing to install, no account)
+  npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz list [search]            List components, optionally filtered by a word
+  npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz info <ID>                Show one component (for example UI-01-001)
+  npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add <ID | MO-code> ...   Copy components into ./morphe
 
 You can give add one or more item IDs, a master code from the Morphe cart
 (MO-...), or the whole copied cart text.
@@ -33,10 +33,10 @@ Options
   -v, --version  Show the version
 
 Examples
-  npx morphe-ui list marquee
-  npx morphe-ui info UI-11-018
-  npx morphe-ui add UI-01-001 UI-11-018 --dir src/morphe
-  npx morphe-ui add MO-0400G040000000000000045A
+  npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz list marquee
+  npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz info UI-11-018
+  npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add UI-01-001 UI-11-018 --dir src/morphe
+  npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add MO-0400G040000000000000045A
 
 Source: https://github.com/${REPO}
 Docs:   https://murat4760.github.io/morphe/
@@ -151,7 +151,7 @@ async function cmdList(args, flags, source, io) {
 }
 
 async function cmdInfo(args, flags, source, io) {
-  if (args.length !== 1) throw new UserError("Give one item ID, for example: morphe-ui info UI-01-001");
+  if (args.length !== 1) throw new UserError("Give one item ID, for example: info UI-01-001");
   const id = args[0].toUpperCase();
   if (!ID_PATTERN.test(id)) throw new UserError(`"${args[0]}" is not an item ID. IDs look like UI-01-001. Try "list" to search.`);
   let item;

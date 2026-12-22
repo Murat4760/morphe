@@ -17,7 +17,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test \"test/*.test.mjs\""
+    "test": "node --test \"test/*.test.mjs\"",
+    "pack:docs": "node scripts/pack-to-docs.mjs"
   },
   "keywords": [
     "ui",

@@ -89,7 +89,7 @@ test("parseSelection reads IDs, a master code, and cart text", () => {
 test("help, version and no arguments", async () => {
   const t = setup();
   assert.equal(await t.call(["--help"]), 0);
-  assert.match(t.out.join("\n"), /npx morphe-ui add/);
+  assert.match(t.out.join("\n"), /morphe-ui\.tgz add/);
   assert.equal(await t.call(["--version"]), 0);
   assert.match(t.out.at(-1), /^\d+\.\d+\.\d+$/);
   assert.equal(await t.call([]), 0);

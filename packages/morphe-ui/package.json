@@ -1,0 +1,40 @@
+{
+  "name": "morphe-ui",
+  "version": "0.1.0",
+  "description": "Pick Morphe UI components and copy them into your project. A small CLI that pulls items from the public Morphe repository.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "morphe-ui": "bin/morphe-ui.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "keywords": [
+    "ui",
+    "components",
+    "react",
+    "tailwind",
+    "restaurant",
+    "morphe",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Murat4760/morphe.git",
+    "directory": "packages/morphe-ui"
+  },
+  "homepage": "https://murat4760.github.io/morphe/",
+  "bugs": {
+    "url": "https://github.com/Murat4760/morphe/issues"
+  }
+}

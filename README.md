@@ -41,6 +41,19 @@ Other scripts, all run from `apps/web`:
 
   It copies the components, writes `morphe.json` (dependencies) and `THIRD-PARTY.md` (licence texts, sources and change notices). Keep `THIRD-PARTY.md` with the components. `skill/morphe/SKILL.md` is an agent skill that wraps this flow.
 
+## Use it without cloning
+
+The `morphe-ui` package copies components into your project straight from this repository:
+
+```sh
+npx morphe-ui list marquee
+npx morphe-ui info UI-11-018
+npx morphe-ui add UI-01-001 UI-11-018 --dir src/morphe
+npx morphe-ui add MO-...        # a master ID from the cart
+```
+
+See [packages/morphe-ui](packages/morphe-ui/README.md).
+
 ## Layout
 
 - `apps/web` - the site (Next.js, Tailwind): library browser, cart, kit pages, resolver code shared with tests
@@ -48,6 +61,7 @@ Other scripts, all run from `apps/web`:
 - `catalog/` - `kits.json` and `kits.md` (kit facts and verdicts), `library-manifest.json` (IDs and numbers), `licences/` (licence text per kit), `references.json`
 - `tools/morphe.mjs` - the resolver
 - `skill/morphe` - the agent skill
+- `packages/morphe-ui` - the `morphe-ui` npm package (CLI)
 - `docs/library-items.md` - the rules for adding an item
 
 ## Contributing

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-217",
+  "n": 707,
+  "name": "Ribbon banner title",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "ribbon-banner-title.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "heraldic ribbon banner",
+      "SVG path morphing"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A short restaurant headline that should arrive with a crafted ribbon rather than a plain text fade.",
+  "changes": []
+}

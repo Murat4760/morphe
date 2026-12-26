@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-212",
+  "n": 700,
+  "name": "Occasion table preview",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "occasion-table-preview.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["add-on checklist", "layered SVG illustration"]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking flow where guests can see table extras and understand which requests add a charge.",
+  "changes": []
+}

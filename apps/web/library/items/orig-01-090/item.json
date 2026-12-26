@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-090",
+  "n": 534,
+  "name": "Praise and critique pair",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "praise-critique-pair.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "balanced review summary",
+      "equal visual weight"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a balanced pair of detailed guest reviews without hiding or diminishing useful criticism.",
+  "changes": []
+}

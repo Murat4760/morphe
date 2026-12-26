@@ -1,0 +1,183 @@
+.hhp {
+  container-type: inline-size;
+  display: grid;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1fr);
+  gap: 6px;
+  overflow: hidden;
+  padding: 1.7%;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 5px;
+  border-radius: 14px;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.hhp *,
+.hhp *::before,
+.hhp *::after {
+  box-sizing: border-box;
+}
+
+.hhp-controls {
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  gap: 1.25cqw;
+  padding: 0.3cqw 0 0 0.4cqw;
+}
+
+.hhp-field {
+  display: grid;
+  min-width: 0;
+  gap: 0.45cqw;
+}
+
+.hhp-field label {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.55cqw;
+  font-weight: 750;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.hhp-field select {
+  width: 100%;
+  min-width: 0;
+  height: max(44px, 14.6cqw);
+  padding: 0 1.8cqw 0 1cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1.1cqw;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.65cqw;
+  font-weight: 750;
+  line-height: 1;
+  text-overflow: ellipsis;
+  touch-action: manipulation;
+}
+
+.hhp-field select:hover {
+  background: var(--color-white, #ffffff);
+}
+
+.hhp-field select:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.hhp-price {
+  display: grid;
+  min-width: 0;
+  gap: 0.2cqw;
+  margin-top: 0.25cqw;
+  padding: 0.75cqw 0.9cqw;
+  border-left: 0.55cqw solid var(--color-ink, #14181a);
+  background: var(--color-paper, #eef0ec);
+  line-height: 1.05;
+}
+
+.hhp-price strong {
+  font-size: 4.7cqw;
+  font-weight: 850;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.hhp-price span {
+  color: var(--color-steel, #5c666b);
+  font-size: 3.15cqw;
+  font-weight: 650;
+}
+
+.hhp-visual {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3cqw;
+}
+
+.hhp-svg {
+  display: block;
+  width: min(100%, 43cqw);
+  height: auto;
+  max-height: 100%;
+  filter: drop-shadow(0 1.1cqw 1.3cqw rgba(20, 24, 26, 0.16));
+}
+
+.hhp-piece {
+  animation-name: hhp-piece-drop;
+  animation-duration: 470ms;
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.25, 1.08);
+  animation-fill-mode: backwards;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.hhp[data-motion="reduced"] .hhp-piece {
+  animation-name: none;
+}
+
+@keyframes hhp-piece-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-17px) scale(0.72);
+  }
+  62% {
+    opacity: 1;
+    transform: translateY(1px) scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@container (max-width: 300px) {
+  .hhp {
+    gap: 4px;
+  }
+
+  .hhp-controls {
+    gap: 3px;
+  }
+
+  .hhp-field {
+    grid-template-columns: 32px minmax(0, 1fr);
+    align-items: center;
+    gap: 0 3px;
+  }
+
+  .hhp-field label {
+    font-size: 9.4px;
+    white-space: normal;
+  }
+
+  .hhp-field select {
+    font-size: 10.2px;
+  }
+
+  .hhp-price {
+    gap: 1px;
+    margin-top: 0;
+    padding: 1.5px 3px;
+    border-left-width: 1.5px;
+  }
+
+  .hhp-price strong {
+    font-size: 13.2px;
+  }
+
+  .hhp-price span {
+    font-size: 8.8px;
+  }
+}

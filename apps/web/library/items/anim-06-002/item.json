@@ -1,0 +1,44 @@
+{
+  "id": "ANIM-06-002",
+  "n": 701,
+  "name": "Menu section icons",
+  "kit": "ANIM-06",
+  "category": "menu",
+  "slots": [
+    "menu"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "icons/bread.tsx",
+    "icons/burger.tsx",
+    "icons/coffee.tsx",
+    "icons/cupcake.tsx",
+    "icons/ice-cream.tsx",
+    "icons/pizza.tsx",
+    "icons/salad.tsx",
+    "icons/beer.tsx",
+    "icons/wine.tsx",
+    "lib/lively-provider.tsx",
+    "lib/types.ts",
+    "lib/use-lively-animation.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/livelyicons/icons",
+    "commit": "0e31bca9a4722582f43217637bf6031cf021f63d",
+    "path": "registry/icons/pizza.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "Animated line icons beside short menu section headings in a casual restaurant menu.",
+  "changes": [
+    "Copy the nine named icon components and three registry helper files, with component.tsx as the item-level export barrel.",
+    "Point kit-internal aliases at the copied local helper files; the shared cn import still uses @/lib/utils.",
+    "Add the Lucide ISC licence notice as a comment in each copied icon file.",
+    "Type LivelyIconProps as SVG attributes excluding motion-reserved keys because motion/svg has incompatible prop types under React 19."
+  ]
+}

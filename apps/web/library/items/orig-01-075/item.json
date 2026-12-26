@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-075",
+  "n": 519,
+  "name": "Sentence booking form",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "hero"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "sentence-booking-form.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "natural language form",
+      "native select element"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant booking form where the guest edits one plain sentence instead of a grid of boxes.",
+  "changes": []
+}

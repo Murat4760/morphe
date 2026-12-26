@@ -1,0 +1,41 @@
+{
+  "id": "ANIM-10-005",
+  "n": 698,
+  "name": "Form and save state icons",
+  "kit": "ANIM-10",
+  "category": "status",
+  "slots": [
+    "booking",
+    "wrapper"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "use-preview-reduced-motion.ts",
+    "check-check-icon.tsx",
+    "circle-check-big-icon.tsx",
+    "save-icon.tsx",
+    "cloud-check-icon.tsx",
+    "cloud-off-icon.tsx",
+    "refresh-cw-icon.tsx",
+    "mail-warning-icon.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Avijit07x/animateicons",
+    "commit": "06faab6a218c9d730862528989834a9e2cb867b4",
+    "path": "icons/lucide/loader-circle-icon.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "A booking or form status line that moves through saving, saved, offline and retry states.",
+  "changes": [
+    "Added the AnimateIcons copyright notice and Lucide ISC notice to the copied files.",
+    "Copied the sibling check, save, cloud, retry and warning icon modules and re-exported them from component.tsx so the set resolves as one item.",
+    "Typed forwarded mouse events as required React mouse events instead of using upstream `any` casts.",
+    "Made the reduced-motion gate aware of the library preview so explicit Play can animate while standalone reduced-motion use stays still."
+  ]
+}

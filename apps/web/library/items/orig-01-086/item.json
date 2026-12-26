@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-086",
+  "n": 530,
+  "name": "Minimum order bar",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "minimum-order-bar.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "cart threshold progress",
+      "WAI-ARIA progressbar"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A delivery basket that needs to show the exact gap to the minimum order and one useful next dish.",
+  "changes": []
+}

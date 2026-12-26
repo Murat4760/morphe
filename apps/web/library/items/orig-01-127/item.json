@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-127",
+  "n": 571,
+  "name": "Terrazzo floor",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "terrazzo-floor.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "terrazzo flooring",
+      "seamless tile pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet stone-chip backing for a restaurant footer, menu section or dining-room note.",
+  "changes": []
+}

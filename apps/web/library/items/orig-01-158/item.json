@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-158",
+  "n": 602,
+  "name": "Before-the-show planner",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "before-the-show-planner.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "pre-theatre dining",
+      "duration blocks"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant booking page that helps theatre guests choose how many courses fit before they need to leave.",
+  "changes": []
+}

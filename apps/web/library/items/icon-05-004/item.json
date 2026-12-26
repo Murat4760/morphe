@@ -1,0 +1,27 @@
+{
+  "id": "ICON-05-004",
+  "n": 714,
+  "name": "Garden terrace doodles",
+  "kit": "ICON-05",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "garden-terrace-doodles.css", "FlowerIcon.tsx", "DaisyIcon.tsx", "SunflowerIcon.tsx", "CherryBlossomIcon.tsx", "PottedPlantIcon.tsx", "ButterflyIcon.tsx", "LeafIcon.tsx"],
+  "source": {
+    "repo": "https://github.com/oreo-design/doodle-icons",
+    "commit": "deb03773adde7207c17f4dc58c901e230dd98018",
+    "path": "icons-animated/flower.svg"
+  },
+  "licence": "MIT",
+  "goodFor": "Bordering a short seasonal terrace or garden opening note with hand-drawn motion.",
+  "changes": [
+    "Ported the seven requested animated SVG drawings to React components, preserving their path geometry, stroke treatment, draw timing and boiling-line filter.",
+    "Scoped each boil filter with a React-generated id so several inlined icons can coexist.",
+    "Moved the shared path styling and draw keyframes into scoped CSS so the bare upstream path selector cannot affect other SVGs.",
+    "The SMIL boil animation is omitted when reduced motion applies outside an explicit library preview Play; the finished drawing remains visible.",
+    "Added the terrace-note arrangement and responsive icon sizing. Tulip is not used."
+  ]
+}

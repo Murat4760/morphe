@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-163",
+  "n": 607,
+  "name": "Flavour profile web",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "flavour-profile-web.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "radar chart",
+      "tasting notes"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Comparing the kitchen's own taste notes for a dish and a drink without using a nutrition or health claim.",
+  "changes": []
+}

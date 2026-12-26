@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-147",
+  "n": 591,
+  "name": "RSVP counter",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "rsvp-counter.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "RSVP list",
+      "segmented radio group"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Counting replies and spare chairs for a small private dinner.",
+  "changes": []
+}

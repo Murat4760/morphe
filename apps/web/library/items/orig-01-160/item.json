@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-160",
+  "n": 604,
+  "name": "Reply-by estimate",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "reply-by-estimate.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "business-hours calculation",
+      "Intl.DateTimeFormat"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Setting a clear expectation after a booking or event enquiry crosses closed office days.",
+  "changes": []
+}

@@ -1,0 +1,367 @@
+@keyframes gog-count-roll {
+  from {
+    opacity: 0;
+    transform: translateY(70%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gog {
+  container-type: inline-size;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.gog * {
+  box-sizing: border-box;
+}
+
+.gog-card {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 1.15cqw;
+  padding: 1.6cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.7cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.6cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.gog-top {
+  display: flex;
+  min-height: 5.7cqw;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5cqw;
+}
+
+.gog-kicker {
+  margin: 0 0 0.55cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.55cqw;
+  font-weight: 650;
+  letter-spacing: 0.055em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.gog-title {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.7cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+  white-space: nowrap;
+}
+
+.gog-missing {
+  flex: none;
+  margin: 0;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  padding: 0.9cqw 1.25cqw;
+  background: var(--color-paper, #eef0ec);
+  font-size: 2.9cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.gog-wide {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+  grid-template-columns: 15cqw repeat(var(--gog-courses), minmax(0, 1fr));
+  align-content: stretch;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1.1cqw;
+  overflow: hidden;
+}
+
+.gog-grid-row {
+  display: contents;
+}
+
+.gog-cell {
+  min-width: 0;
+  min-height: 0;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  border-inline-start: 1px solid var(--color-rail, #c9cec8);
+  background: var(--color-white, #ffffff);
+}
+
+.gog-corner,
+.gog-course {
+  border-top: 0;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.65cqw;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  padding: 1.45cqw 1.1cqw;
+  text-transform: uppercase;
+}
+
+.gog-corner,
+.gog-guest {
+  border-inline-start: 0;
+}
+
+.gog-guest {
+  display: flex;
+  align-items: center;
+  padding: 0.8cqw 1.1cqw;
+  font-size: 3.1cqw;
+  font-weight: 760;
+  line-height: 1.05;
+}
+
+.gog-pick {
+  display: flex;
+  padding: 0.65cqw;
+}
+
+.gog-pick[data-empty="true"] {
+  background: color-mix(in srgb, var(--color-paper, #eef0ec) 68%, var(--color-white, #ffffff));
+}
+
+.gog select {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  min-height: 4.8cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 0.7cqw;
+  background-color: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3cqw;
+  font-weight: 650;
+  line-height: 1;
+  padding: 0 0.75cqw;
+  text-overflow: ellipsis;
+}
+
+.gog-pick[data-empty="true"] select {
+  border-style: dashed;
+  color: var(--color-steel, #5c666b);
+}
+
+.gog-narrow {
+  display: none;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 1cqw;
+}
+
+.gog-guestbar {
+  display: grid;
+  flex: none;
+  height: 7.1cqw;
+  grid-template-columns: 8cqw minmax(0, 1fr) 8cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1cqw;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+}
+
+.gog-guestbar button {
+  border: 0;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  cursor: pointer;
+  font: inherit;
+  font-size: 4.4cqw;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.gog-guestbar button:hover {
+  background: var(--color-steel, #5c666b);
+}
+
+.gog-guestbar h3 {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  border-inline: 1px solid var(--color-ink, #14181a);
+  font-size: 3.55cqw;
+  font-weight: 760;
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+
+.gog-narrow-rows {
+  display: grid;
+  gap: 0.8cqw;
+}
+
+.gog-narrow-row {
+  display: grid;
+  min-height: 8.2cqw;
+  grid-template-columns: 17cqw minmax(0, 1fr);
+  align-items: center;
+  gap: 0.8cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1cqw;
+  background: var(--color-paper, #eef0ec);
+  padding: 0.65cqw;
+}
+
+.gog-narrow-row > span {
+  color: var(--color-steel, #5c666b);
+  font-size: 2.9cqw;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.gog-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.3cqw;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  padding-top: 1cqw;
+}
+
+.gog-tally-title {
+  margin: 0;
+  font-size: 3.15cqw;
+  font-weight: 780;
+  line-height: 1;
+}
+
+.gog-note {
+  margin: 0.45cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.55cqw;
+  line-height: 1.1;
+}
+
+.gog-tally {
+  display: flex;
+  max-width: 58%;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.55cqw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.gog-tally li {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.55cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 999px;
+  padding: 0.55cqw 0.8cqw;
+  background: var(--color-paper, #eef0ec);
+  font-size: 2.75cqw;
+  font-weight: 680;
+  line-height: 1;
+}
+
+.gog-dish {
+  max-width: 13cqw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gog-roll {
+  display: inline-flex;
+  min-width: 1ch;
+  height: 1em;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--color-ink, #14181a);
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+}
+
+.gog-roll > span {
+  display: block;
+  animation-name: gog-count-roll;
+  animation-duration: 240ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-iteration-count: 1;
+}
+
+.gog-tally-empty {
+  color: var(--color-steel, #5c666b);
+}
+
+@container (max-width: 399px) {
+  .gog-wide {
+    display: none;
+  }
+
+  .gog-narrow {
+    display: flex;
+  }
+
+  .gog-note {
+    display: none;
+  }
+
+  .gog-card {
+    gap: 0.8cqw;
+    padding-block: 1cqw;
+  }
+
+  .gog-narrow,
+  .gog-narrow-rows {
+    gap: 0.5cqw;
+  }
+
+  .gog-narrow-row {
+    min-height: 0;
+    padding-block: 0.25cqw;
+  }
+
+  .gog-narrow-row select {
+    height: 5.6cqw;
+  }
+
+  .gog-foot {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.75cqw;
+  }
+
+  .gog-tally {
+    max-width: none;
+    justify-content: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gog-roll > span {
+    animation-name: none;
+  }
+
+  [data-preview-item] .gog-roll > span {
+    animation-name: gog-count-roll;
+  }
+}

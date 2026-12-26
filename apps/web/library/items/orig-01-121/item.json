@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-121",
+  "n": 565,
+  "name": "Felt letter board",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "felt-letter-board.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "felt letter board",
+      "seeded random offset"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a short daily menu message with the handmade unevenness of a felt letter board.",
+  "changes": []
+}

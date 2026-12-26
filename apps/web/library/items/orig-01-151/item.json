@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-151",
+  "n": 595,
+  "name": "Coffee drink layers",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "coffee-drink-layers.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "espresso drink diagram",
+      "stacked layers chart"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A coffee menu that needs to explain how espresso drinks differ without a large diagram.",
+  "changes": []
+}

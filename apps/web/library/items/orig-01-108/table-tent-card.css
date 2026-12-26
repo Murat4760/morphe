@@ -1,0 +1,241 @@
+.ttt {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 1%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.ttt *,
+.ttt *::before,
+.ttt *::after {
+  box-sizing: border-box;
+}
+
+.ttt-layout {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: minmax(0, 1fr) 25cqw;
+  align-items: center;
+  gap: 2.5cqw;
+  padding: 1.2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.ttt-scene {
+  position: relative;
+  width: 100%;
+  height: 49cqw;
+  min-height: 0;
+  overflow: visible;
+  border-radius: 1.4cqw;
+  cursor: grab;
+  outline-offset: 3px;
+  perspective: 86cqw;
+  perspective-origin: 50% 44%;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.ttt-scene:active {
+  cursor: grabbing;
+}
+
+.ttt-scene:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+}
+
+.ttt-camera {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+}
+
+.ttt[data-motion="full"] .ttt-camera {
+  transform: rotateY(24deg) translateZ(8cqw);
+}
+
+.ttt-prism {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform-origin: 50% 50%;
+  will-change: transform;
+  --ttt-radius: 10.1cqw;
+}
+
+.ttt-face {
+  position: absolute;
+  top: calc(50% - 17.5cqw);
+  left: calc(50% - 17.5cqw);
+  display: grid;
+  width: 35cqw;
+  height: 35cqw;
+  align-content: start;
+  overflow: hidden;
+  padding: 2.3cqw 2.4cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.5cqw;
+  border-radius: 1.15cqw;
+  background:
+    linear-gradient(135deg, rgba(20, 24, 26, 0.035), transparent 42%),
+    var(--color-paper, #eef0ec);
+  backface-visibility: hidden;
+  box-shadow: 0 0.45cqw 1.2cqw rgba(20, 24, 26, 0.08);
+  line-height: 1;
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+
+.ttt-face::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 0.7cqw;
+  background: var(--color-ink, #14181a);
+}
+
+.ttt-kicker {
+  margin: 0.3cqw 0 0;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.75cqw;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ttt-face h2 {
+  margin: 0.55cqw 0 0;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.25cqw;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 0.95;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ttt-face ul {
+  display: grid;
+  gap: 0.7cqw;
+  margin: 1.35cqw 0 0;
+  padding: 0;
+  font-size: 3.25cqw;
+  font-weight: 650;
+  line-height: 1.12;
+  list-style: none;
+}
+
+.ttt-face li {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ttt-face li::before {
+  content: "·";
+  margin-right: 0.45cqw;
+  color: var(--color-steel, #5c666b);
+}
+
+.ttt-foot {
+  margin: 1.25cqw 0 0;
+  overflow: hidden;
+  padding-top: 0.75cqw;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  color: var(--color-steel, #5c666b);
+  font-size: 2.9cqw;
+  font-weight: 650;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ttt-shadow {
+  position: absolute;
+  bottom: 5.2cqw;
+  left: 50%;
+  width: 34cqw;
+  height: 3.6cqw;
+  border-radius: 50%;
+  background: rgba(20, 24, 26, 0.32);
+  filter: blur(1cqw);
+  transform-origin: center;
+  translate: -50% 0;
+  pointer-events: none;
+}
+
+.ttt-controls {
+  display: grid;
+  align-content: center;
+  gap: 1cqw;
+}
+
+.ttt-controls button {
+  min-width: 0;
+  min-height: 44px;
+  height: 15.6cqw;
+  padding: 0 0.6cqw;
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1cqw;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.2cqw;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  touch-action: manipulation;
+  transition-property: background-color, border-color, color, transform;
+  transition-duration: 150ms, 150ms, 150ms, 100ms;
+  transition-timing-function: ease-out, ease-out, ease-out, ease-out;
+  white-space: nowrap;
+}
+
+.ttt-controls button:hover {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-white, #ffffff);
+}
+
+.ttt-controls button:active {
+  transform: scale(0.98);
+}
+
+.ttt-controls button[data-active="true"] {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.ttt-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

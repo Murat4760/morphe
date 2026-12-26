@@ -1,0 +1,43 @@
+{
+  "id": "ANIM-11-001",
+  "n": 713,
+  "name": "Shopfront icons",
+  "kit": "ANIM-11",
+  "category": "info",
+  "slots": [
+    "wrapper",
+    "footer"
+  ],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "shopfront-icons.css",
+    "animated-icon.tsx",
+    "storefront.tsx",
+    "shopping-bag.tsx",
+    "tag.tsx",
+    "gift.tsx",
+    "package.tsx",
+    "truck.tsx",
+    "receipt.tsx",
+    "wallet.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/theoluciano/phosphor-animated",
+    "commit": "3a64f48b6dd1102907c00e3f05df1c12111dfd97",
+    "path": "src/registry/icons/storefront.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Marking ordering, pickup, delivery, gift and payment services with quiet looping icons.",
+  "changes": [
+    "Copied animated-icon.tsx and the eight requested icon components from upstream without retuning their geometry or choreography.",
+    "Added a small preview check in the shared runtime so an explicit library preview Play can still animate when the operating system requests reduced motion; ordinary reduced-motion rendering remains still.",
+    "Narrowed the shared runtime SVG rest-spread type around Motion\u2019s incompatible fx/fy filter typings; runtime props are unchanged.",
+    "Added the labelled service strip wrapper and responsive sizing."
+  ]
+}

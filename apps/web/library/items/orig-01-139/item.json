@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-139",
+  "n": 583,
+  "name": "Text around a plate",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "gallery"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "text-around-plate.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "CSS shape-outside",
+      "text wrap in print layout"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Introducing one signature plate with a short editorial paragraph that follows its curve.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-100",
+  "n": 544,
+  "name": "Glazed tile wall",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "glazed-tile-wall.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "handmade ceramic tile",
+      "seeded random pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant hero or section background that needs handmade texture without a photograph.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-155",
+  "n": 599,
+  "name": "Substitution prompt",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "substitution-prompt.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "out-of-stock substitution flow",
+      "radio group pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "An order flow that needs a clear choice when a dish becomes unavailable after checkout has started.",
+  "changes": []
+}

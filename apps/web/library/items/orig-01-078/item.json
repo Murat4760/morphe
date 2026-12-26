@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-078",
+  "n": 522,
+  "name": "Basket summary bar",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu", "nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "basket-summary-bar.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "sticky cart bar",
+      "WAI-ARIA disclosure pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A small menu ordering basket that keeps count and total visible without taking over the page.",
+  "changes": []
+}

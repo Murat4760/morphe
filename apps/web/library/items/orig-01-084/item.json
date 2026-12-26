@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-084",
+  "n": 528,
+  "name": "Group pre-order grid",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "group-preorder-grid.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "data grid entry",
+      "pivot summary"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A small group set-menu pre-order where missing choices and the kitchen tally must stay visible together.",
+  "changes": []
+}

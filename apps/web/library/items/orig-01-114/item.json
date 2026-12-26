@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-114",
+  "n": 558,
+  "name": "Time-of-day wash",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "time-of-day-wash.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "time-based theming",
+      "WCAG contrast ratio"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet restaurant hero background that follows the local time without making the message hard to read.",
+  "changes": []
+}

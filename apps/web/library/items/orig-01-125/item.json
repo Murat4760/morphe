@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-125",
+  "n": 569,
+  "name": "Step-free route line",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "step-free-route-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "transit line diagram",
+      "access statement"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "An access note that shows the practical route from the street to the table, with measurements.",
+  "changes": []
+}

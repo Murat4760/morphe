@@ -1,0 +1,240 @@
+.cbn {
+  container-type: inline-size;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.cbn *,
+.cbn *::before,
+.cbn *::after {
+  box-sizing: border-box;
+}
+
+.cbn-card {
+  width: 100%;
+  padding: 1.5cqw 1.7cqw 1.7cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-top: 0.75cqw solid var(--color-ink, #14181a);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.7cqw;
+  background: var(--color-white, #ffffff);
+  animation-name: cbn-notice-in;
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-fill-mode: both;
+}
+
+.cbn-head {
+  display: grid;
+  gap: 0.25cqw;
+}
+
+.cbn-kicker {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.9cqw;
+  font-weight: 750;
+  letter-spacing: 0.045em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.cbn-head h2 {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 5.1cqw;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.cbn-intro {
+  margin: 0.35cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.35cqw;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.cbn-list {
+  display: grid;
+  gap: 0.6cqw;
+  margin: 1cqw 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cbn-list li {
+  display: grid;
+  min-width: 0;
+  gap: 0.35cqw;
+  padding: 0.75cqw 0.9cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1cqw;
+  background: var(--color-paper, #eef0ec);
+}
+
+.cbn-dish {
+  overflow: hidden;
+  font-size: 3.75cqw;
+  font-weight: 800;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cbn-change {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35cqw 0.55cqw;
+  font-size: 3.2cqw;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.cbn-was {
+  color: var(--color-steel, #5c666b);
+  font-weight: 650;
+}
+
+.cbn-arrow {
+  color: var(--color-steel, #5c666b);
+  font-weight: 800;
+}
+
+.cbn-now {
+  color: var(--color-ink, #14181a);
+  font-weight: 850;
+}
+
+.cbn-list li[data-unavailable="true"] .cbn-now {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+.cbn-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.cbn-none {
+  margin: 1cqw 0 0;
+  padding: 0.9cqw;
+  border: 1px dashed var(--color-rail, #c9cec8);
+  border-radius: 1cqw;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.5cqw;
+  line-height: 1.2;
+}
+
+.cbn-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8cqw;
+  margin-top: 1.1cqw;
+}
+
+.cbn-action {
+  min-width: 0;
+  min-height: 36px;
+  height: 14.5cqw;
+  padding: 0 0.8cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1cqw;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.7cqw;
+  font-weight: 800;
+  line-height: 1;
+  transition-property: transform, background-color, color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+  touch-action: manipulation;
+}
+
+.cbn-action:hover {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.cbn-action:active {
+  transform: scale(0.985);
+}
+
+.cbn-primary {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.cbn-primary:hover {
+  background: transparent;
+  color: var(--color-ink, #14181a);
+}
+
+.cbn-status {
+  display: flex;
+  min-height: 36px;
+  height: 14.5cqw;
+  align-items: center;
+  margin: 1.1cqw 0 0;
+  padding: 0 1cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1cqw;
+  background: var(--color-paper, #eef0ec);
+  font-size: 3.5cqw;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.cbn button:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+@keyframes cbn-notice-in {
+  from {
+    opacity: 0;
+    transform: translateY(12%) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cbn-card {
+    animation-name: none;
+  }
+
+  [data-preview-item] .cbn-card {
+    animation-name: cbn-notice-in !important;
+    animation-duration: 420ms !important;
+    animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1) !important;
+    animation-fill-mode: both !important;
+  }
+}

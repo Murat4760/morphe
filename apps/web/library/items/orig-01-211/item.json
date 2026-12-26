@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-211",
+  "n": 699,
+  "name": "Colour-in placemat",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "colour-in-placemat.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["paint by region", "SVG to canvas export"]
+  },
+  "licence": "MIT",
+  "goodFor": "A family restaurant page that gives children a small colouring activity while adults read the menu.",
+  "changes": []
+}

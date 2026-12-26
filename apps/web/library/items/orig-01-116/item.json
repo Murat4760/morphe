@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-116",
+  "n": 560,
+  "name": "Regular nights grid",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["wrapper", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "regular-nights-grid.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "weekly timetable",
+      "container queries"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing repeating weekly restaurant events with prices and a clear booking route.",
+  "changes": []
+}

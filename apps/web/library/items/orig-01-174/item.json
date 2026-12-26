@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-174",
+  "n": 628,
+  "name": "Half-and-half pizza",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "half-and-half-pizza.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "half-and-half order",
+      "seeded scatter"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting diners compare two pizza halves while making the pricing rule clear before they order.",
+  "changes": []
+}

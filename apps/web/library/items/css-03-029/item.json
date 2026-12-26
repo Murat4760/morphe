@@ -1,0 +1,29 @@
+{
+  "id": "CSS-03-029",
+  "n": 625,
+  "name": "Foil member card",
+  "kit": "CSS-03",
+  "category": "proof",
+  "slots": ["reviews", "wrapper"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "holo-card.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/holo-card/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A small restaurant membership or loyalty card that should feel printed in foil without naming a guest.",
+  "changes": [
+    "Ported the upstream document-scanning holo-card JavaScript to a React effect scoped to this card, with the same spring tilt, pointer, touch, arrow-key, Escape, Home, blur and off-screen behaviour.",
+    "Copied the upstream holo-card stylesheet and converted its animation shorthand to animation-name, duration, timing-function, iteration-count and direction longhands.",
+    "Declared the upstream --ease-out and --ease-inout token values on .holo-stage because the kit's shared tokens.css is not part of the item.",
+    "Scoped the upstream .js sway rules under .foil-member-card and added cleanup for listeners, animation frames and the intersection observer.",
+    "Replaced the upstream gym demo content with original restaurant member-card presentation and content: an invented initial and number, no person name and no visit count.",
+    "Kept the upstream Pause sway control and reduced-motion static state, with a preview-scoped exception so explicit library preview Play can still demonstrate the motion.",
+    "Wrapped the card in its own untilted measurement stage so pointer coordinates span the card rather than the grid side panel, and hid the inert hint and Pause control in standalone reduced motion."
+  ]
+}

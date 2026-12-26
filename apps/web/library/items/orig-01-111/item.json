@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-111",
+  "n": 555,
+  "name": "What happens next list",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "what-happens-next.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "post-booking next steps",
+      "relative date calculation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a guest exactly what happens after a table booking and which steps are already done.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-115",
+  "n": 559,
+  "name": "What a price covers",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["menu", "text"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "what-a-price-covers.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "stacked bar",
+      "cost transparency"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing guests a simple, honest sample split of what one dish price pays for.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-218",
+  "n": 708,
+  "name": "Printed tray liner",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "printed-tray-liner.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "printed greaseproof paper",
+      "SVG pattern element"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A faint printed-paper background behind a short menu, counter special or takeaway panel.",
+  "changes": []
+}

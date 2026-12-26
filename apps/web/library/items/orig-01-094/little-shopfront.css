@@ -1,0 +1,122 @@
+.lsp {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-bottom-width: 4px;
+  border-radius: clamp(8px, 2cqw, 13px);
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.lsp * {
+  box-sizing: border-box;
+}
+
+.lsp-canvas,
+.lsp-fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lsp-canvas {
+  z-index: 1;
+  display: block;
+  touch-action: pan-y;
+}
+
+.lsp-fallback {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(180deg, var(--color-paper, #eef0ec), var(--color-rail, #c9cec8));
+}
+
+.lsp[data-ready="true"] .lsp-fallback-shop {
+  display: none;
+}
+
+.lsp-fallback-shop {
+  position: relative;
+  width: 58%;
+  height: 48%;
+  border: 2px solid var(--color-ink, #14181a);
+  border-bottom-width: 5px;
+  background: #8f5146;
+}
+
+.lsp-fallback-shop::before,
+.lsp-fallback-shop::after {
+  position: absolute;
+  top: 34%;
+  width: 24%;
+  height: 28%;
+  border: 2px solid var(--color-paper, #eef0ec);
+  background: #263236;
+  content: "";
+}
+
+.lsp-fallback-shop[data-open="true"]::before,
+.lsp-fallback-shop[data-open="true"]::after {
+  background: #ffd891;
+  box-shadow: 0 0 16px rgb(255 180 95 / 0.65);
+}
+
+.lsp-fallback-shop::before {
+  left: 9%;
+}
+
+.lsp-fallback-shop::after {
+  right: 9%;
+}
+
+.lsp-state {
+  position: absolute;
+  z-index: 2;
+  top: clamp(6px, 2cqw, 12px);
+  left: clamp(6px, 2cqw, 12px);
+  max-width: calc(100% - 24px);
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  margin: 0;
+  overflow: hidden;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-bottom-width: 3px;
+  border-radius: 7px;
+  background: rgb(238 240 236 / 0.9);
+  padding: clamp(5px, 1.3cqw, 8px) clamp(7px, 1.7cqw, 10px);
+  font-size: clamp(8px, 2.35cqw, 13px);
+  line-height: 1.1;
+  backdrop-filter: blur(6px);
+}
+
+.lsp-state strong {
+  flex: none;
+  font-size: 1.05em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.lsp-state span {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-weight: 620;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lsp-state[data-open="false"] strong {
+  color: var(--color-steel, #5c666b);
+}
+
+@container (max-width: 340px) {
+  .lsp-state {
+    top: auto;
+    bottom: 6px;
+  }
+}

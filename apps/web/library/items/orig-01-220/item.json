@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-220",
+  "n": 711,
+  "name": "Flavour wheel",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "flavour-wheel.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "tasting wheel",
+      "sunburst diagram"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests explore tasting families, finer notes and matching alcohol-free drinks on a menu.",
+  "changes": []
+}

@@ -1,0 +1,215 @@
+.rbo {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 1%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.rbo *,
+.rbo *::before,
+.rbo *::after {
+  box-sizing: border-box;
+}
+
+.rbo-card {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  padding: 1.2cqw 1.4cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.55cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.rbo-empty {
+  align-items: center;
+  justify-content: center;
+  font-size: 4cqw;
+}
+
+.rbo-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5cqw;
+}
+
+.rbo-head h2 {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.35cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.rbo-head p {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.9cqw;
+  font-weight: 650;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.rbo-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65cqw;
+  margin-top: 1cqw;
+}
+
+.rbo-option {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.rbo-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+}
+
+.rbo-option span {
+  display: inline-flex;
+  min-height: 24px;
+  height: 7cqw;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1.15cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.9cqw;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  font-size: 3.55cqw;
+  font-weight: 720;
+  line-height: 1;
+  white-space: nowrap;
+  transition-property: background-color, border-color, color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.rbo-option:hover span {
+  border-color: var(--color-ink, #14181a);
+}
+
+.rbo-option input:focus-visible + span {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.rbo-option[data-active="true"] span {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.rbo-summary {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9cqw;
+  margin-top: 1.05cqw;
+  padding-top: 1cqw;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.rbo-summary strong {
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.8cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.rbo-summary strong small {
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+  font-size: 0.48em;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.rbo-summary span {
+  color: var(--color-steel, #5c666b);
+  font-size: 3.25cqw;
+  font-weight: 650;
+}
+
+.rbo-quotes {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+  align-content: center;
+  gap: 0.75cqw;
+  margin-top: 0.55cqw;
+}
+
+.rbo-quote {
+  min-width: 0;
+  margin: 0;
+  animation-name: rbo-quote-in;
+  animation-duration: 210ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.rbo-quote:nth-child(2) {
+  animation-delay: 55ms;
+}
+
+.rbo-quote blockquote,
+.rbo-quote p {
+  margin: 0;
+}
+
+.rbo-quote p {
+  overflow-wrap: break-word;
+  font-size: 3.85cqw;
+  font-weight: 620;
+  line-height: 1.17;
+}
+
+@keyframes rbo-quote-in {
+  from {
+    opacity: 0;
+    transform: translateY(12%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rbo-quote {
+    animation-name: none;
+  }
+
+  [data-preview-item] .rbo-quote {
+    animation-name: rbo-quote-in !important;
+    animation-duration: 210ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+}

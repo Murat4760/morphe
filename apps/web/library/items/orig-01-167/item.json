@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-167",
+  "n": 611,
+  "name": "Lost item report",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "lost-item-report.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "guided form",
+      "radio group on a floor plan"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Turning a lost property note into a short guided report without sending anything from the card.",
+  "changes": []
+}

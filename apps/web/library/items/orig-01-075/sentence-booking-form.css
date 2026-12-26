@@ -1,0 +1,160 @@
+.sbf {
+  container-type: inline-size;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1.5%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.sbf *,
+.sbf *::before,
+.sbf *::after {
+  box-sizing: border-box;
+}
+
+.sbf-card {
+  width: 100%;
+  padding: 1.4cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 2cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.sbf-sentence {
+  margin: 0;
+  font-size: clamp(0.875rem, 3.3cqw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+  text-wrap: pretty;
+}
+
+.sbf-part {
+  display: inline-block;
+  vertical-align: middle;
+  margin: 0 0.05em;
+}
+
+.sbf-control {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.28em;
+  border: 0;
+  border-bottom: 0.16em solid var(--color-ink, #14181a);
+  border-radius: 0.35em 0.35em 0 0;
+  background-color: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+  touch-action: manipulation;
+  transition-property: width, background-color, border-color, color;
+  transition-duration: 180ms, 140ms, 140ms, 140ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1), ease-out, ease-out, ease-out;
+}
+
+.sbf-control:hover {
+  background-color: var(--color-paper, #eef0ec);
+}
+
+.sbf-control:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.sbf-time {
+  width: 6.8em;
+  font-size: 0.92em;
+  text-align: left;
+}
+
+.sbf-button {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.8cqw;
+  padding: 0.45em 0.75em;
+  border: 2px solid var(--color-ink, #14181a);
+  border-radius: 0.55em;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  cursor: pointer;
+  font-size: clamp(0.8125rem, 2.85cqw, 1.05rem);
+  font-weight: 750;
+  line-height: 1.12;
+  text-align: center;
+  touch-action: manipulation;
+  transition-property: background-color, color, transform;
+  transition-duration: 140ms, 140ms, 100ms;
+  transition-timing-function: ease-out, ease-out, ease-out;
+}
+
+.sbf-button:hover {
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+}
+
+.sbf-button:active {
+  transform: scale(0.985);
+}
+
+.sbf-note {
+  margin: 0.55em 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: clamp(0.75rem, 2.55cqw, 0.9rem);
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.sbf-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sbf-control {
+    transition-duration: 0ms, 0ms, 0ms, 0ms;
+  }
+
+  .sbf-button {
+    transition-duration: 0ms, 0ms, 0ms;
+  }
+
+  .sbf-button:active {
+    transform: none;
+  }
+
+  [data-preview-item] .sbf-control {
+    transition-property: width, background-color, border-color, color !important;
+    transition-duration: 180ms, 140ms, 140ms, 140ms !important;
+    transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1), ease-out, ease-out, ease-out !important;
+  }
+
+  [data-preview-item] .sbf-button {
+    transition-property: background-color, color, transform !important;
+    transition-duration: 140ms, 140ms, 100ms !important;
+    transition-timing-function: ease-out, ease-out, ease-out !important;
+  }
+
+  [data-preview-item] .sbf-button:active {
+    transform: scale(0.985);
+  }
+}

@@ -1,0 +1,44 @@
+/*
+ * gear-sale-countdown: a countdown ticked by a clock escapement. gear-sale-countdown.js draws the
+ * escape wheel, the anchor and the pendulum, and runs each beat with element.animate(); this file
+ * colours them. The anchor and pendulum swing as one piece about the pivot; the wheel holds, drops
+ * half a tooth when a pallet lets go, and recoils onto the other pallet.
+ */
+.gear-sale-countdown .gsc-works { display: block; width: 100%; height: auto; overflow: visible; }
+.gear-sale-countdown .gsc-wheel path { fill: var(--gsc-wheel, #5b6470); }
+.gear-sale-countdown .gsc-wheel, .gear-sale-countdown .gsc-wheel path, .gear-sale-countdown .gsc-anchor, .gear-sale-countdown .gsc-swing { transform-box: view-box; transform-origin: 0 0; }
+.gear-sale-countdown .gsc-arm { fill: none; stroke: var(--gsc-anchor, #1d1f24); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+.gear-sale-countdown .gsc-pallet { stroke: var(--gsc-anchor, #1d1f24); stroke-width: 5; stroke-linecap: butt; }
+.gear-sale-countdown .gsc-rod { stroke: var(--gsc-rod, #9aa1ab); stroke-width: 3; stroke-linecap: round; }
+.gear-sale-countdown .gsc-bob { fill: var(--gsc-bob, #d2361e); }
+.gear-sale-countdown .gsc-arbor, .gear-sale-countdown .gsc-pivot { fill: var(--gsc-pin, #e9e4da); stroke: var(--gsc-anchor, #1d1f24); stroke-width: 1.5; }
+.gear-sale-countdown .gsc-time { font-variant-numeric: tabular-nums; }
+.gear-sale-countdown.is-ended .gsc-time { color: var(--gsc-ended, #8a8f98); }
+.js .gear-sale-countdown:not(.is-ready) .gsc-works { visibility: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  /* the script sets each beat straight away: no swing, no drop, no recoil */
+  .gear-sale-countdown .gsc-wheel path, .gear-sale-countdown .gsc-anchor, .gear-sale-countdown .gsc-swing { animation-name: none; animation-duration: 0s; animation-timing-function: linear; animation-iteration-count: 1; transition: none; }
+}
+
+/* Morphe additions: the kit's shared tokens are copied onto the pattern root. */
+.gear-sale-countdown {
+  container-type: inline-size;
+  --ease-inout: cubic-bezier(.4, 0, .2, 1);
+  --ease-spring: cubic-bezier(.3, 1.6, .5, 1);
+  --gsc-anchor: #14181a;
+  --gsc-wheel: #5c666b;
+  --gsc-rod: #8f989c;
+  --gsc-bob: #a33f2c;
+  --gsc-pin: #eef0ec;
+  --gsc-ended: #5c666b;
+}
+
+@supports (animation-timing-function: linear(0, 1)) {
+  .gear-sale-countdown {
+    --ease-spring: linear(0, 0.039, 0.14, 0.282, 0.444, 0.61, 0.767, 0.905, 1.018, 1.104, 1.162, 1.195, 1.205, 1.198, 1.178, 1.149, 1.116, 1.082, 1.05, 1.021, 0.998, 0.98, 0.967, 0.96, 0.958, 0.959, 0.963, 0.969, 0.976, 0.983, 0.989, 0.995, 1);
+  }
+}
+
+.gear-sale-countdown .gsc-copy { min-width: 0; }
+.gear-sale-countdown .gsc-time { margin: 0; font-size: 5.7cqw; font-weight: 800; line-height: 1; letter-spacing: -0.04em; }

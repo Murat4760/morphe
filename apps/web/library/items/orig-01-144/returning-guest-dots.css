@@ -1,0 +1,113 @@
+.rgd {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.rgd *,
+.rgd *::before,
+.rgd *::after {
+  box-sizing: border-box;
+}
+
+.rgd-card {
+  display: grid;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 3cqw;
+  padding: 2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.7cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.rgd-chart {
+  display: grid;
+  width: 37cqw;
+  max-width: 100%;
+  aspect-ratio: 1;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 0.55cqw;
+  align-content: center;
+  padding: 0.55cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1.4cqw;
+  background: var(--color-paper, #eef0ec);
+}
+
+.rgd-dot {
+  display: block;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 50%;
+  background: var(--color-white, #ffffff);
+}
+
+.rgd-dot[data-filled="true"] {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+}
+
+.rgd[data-motion="full"] .rgd-dot[data-filled="true"] {
+  animation-name: rgd-dot-in;
+  animation-duration: 390ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-delay: var(--rgd-delay, 0ms);
+  animation-fill-mode: both;
+}
+
+.rgd-copy {
+  min-width: 0;
+}
+
+.rgd-caption {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.25cqw;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.rgd-sentence {
+  margin: 1cqw 0 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.75cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.08;
+  text-wrap: pretty;
+}
+
+.rgd-note {
+  margin: 1cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.25cqw;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+@keyframes rgd-dot-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.28);
+  }
+  58% {
+    opacity: 1;
+    transform: scale(1.14);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

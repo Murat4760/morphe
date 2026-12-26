@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-166",
+  "n": 610,
+  "name": "Enamel address plate",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["location", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "enamel-address-plate.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "enamel house number plate",
+      "layered CSS shadows"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a street number and street beside directions with a durable enamel-sign character.",
+  "changes": []
+}

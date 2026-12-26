@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-089",
+  "n": 533,
+  "name": "Menu scrollspy chips",
+  "kit": "ORIG-01",
+  "category": "nav",
+  "slots": ["nav", "menu"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "menu-scrollspy-chips.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "scrollspy",
+      "IntersectionObserver"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Keeping long restaurant menus easy to scan while showing guests which section they are reading.",
+  "changes": []
+}

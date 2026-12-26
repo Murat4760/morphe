@@ -1,0 +1,294 @@
+.pwv,
+.pwv * {
+  box-sizing: border-box;
+}
+
+.pwv {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  grid-template-rows: minmax(0, 1fr);
+  overflow: hidden;
+  container-type: inline-size;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.pwv-safe {
+  min-width: 0;
+  min-height: 0;
+  padding: 2cqw;
+}
+
+.pwv-card {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 1.5cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.7cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.pwv-head {
+  display: flex;
+  height: 4.5cqw;
+  flex: none;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.pwv-head h2,
+.pwv-head p {
+  margin: 0;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.pwv-head h2 {
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.pwv-head p {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.5cqw;
+  font-weight: 650;
+  text-overflow: ellipsis;
+}
+
+.pwv-photo {
+  position: relative;
+  flex: none;
+  height: 23cqw;
+  margin: 0.7cqw 0 0;
+  overflow: hidden;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1.2cqw;
+  background: var(--color-rail, #c9cec8);
+}
+
+.pwv-photo-stack,
+.pwv-photo-stack img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.pwv-photo-stack img {
+  object-fit: cover;
+  opacity: 0;
+  transition-property: opacity;
+  transition-duration: 180ms;
+  transition-timing-function: ease-out;
+  user-select: none;
+}
+
+.pwv-photo-stack img[data-active="true"] {
+  opacity: 1;
+}
+
+.pwv-photo figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1cqw;
+  padding: 0.8cqw 1cqw;
+  background: linear-gradient(transparent, rgba(20, 24, 26, 0.82));
+  color: #ffffff;
+  font-size: 2.5cqw;
+  line-height: 1;
+}
+
+.pwv-photo figcaption strong,
+.pwv-photo figcaption span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pwv-photo figcaption strong {
+  font-size: 2.9cqw;
+}
+
+.pwv-plan {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  margin-top: 0.8cqw;
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1.2cqw;
+  background: var(--color-paper, #eef0ec);
+}
+
+.pwv-plan-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.pwv-wall {
+  fill: var(--color-white, #ffffff);
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 0.8;
+}
+
+.pwv-table {
+  fill: var(--color-paper, #eef0ec);
+  stroke: var(--color-steel, #5c666b);
+  stroke-width: 0.55;
+}
+
+.pwv-oven {
+  fill: var(--color-ink, #14181a);
+}
+
+.pwv-door {
+  stroke: var(--color-ink, #14181a);
+  stroke-linecap: round;
+  stroke-width: 1.3;
+}
+
+.pwv-plan-art text {
+  fill: var(--color-steel, #5c666b);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+  font-size: 2px;
+  font-weight: 700;
+}
+
+.pwv-plan-art .pwv-oven-label {
+  fill: var(--color-paper, #eef0ec);
+}
+
+.pwv-cone {
+  opacity: 0;
+  transition-property: transform, opacity;
+  transition-duration: 260ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.pwv-cone-rotor {
+  transform-box: view-box;
+  transform-origin: 0 0;
+  transition-property: transform;
+  transition-duration: 260ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.pwv-cone path {
+  fill: var(--color-ink, #14181a);
+  fill-opacity: 0.22;
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.pwv-cone[data-active="true"] {
+  opacity: 1;
+}
+
+.pwv-mark {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  width: max(5.4cqw, 24px);
+  height: max(5.4cqw, 24px);
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: max(2.8cqw, 11px);
+  font-weight: 800;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+  transition-property: background-color, color, box-shadow;
+  transition-duration: 160ms;
+  transition-timing-function: ease-out;
+  touch-action: manipulation;
+}
+
+.pwv-mark[data-active="true"] {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  box-shadow: 0 0 0 0.7cqw rgba(20, 24, 26, 0.14);
+}
+
+.pwv-list {
+  display: grid;
+  flex: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7cqw;
+  padding-top: 0.8cqw;
+}
+
+.pwv-list button {
+  display: flex;
+  min-width: 0;
+  min-height: max(6cqw, 24px);
+  align-items: center;
+  justify-content: center;
+  gap: 0.55cqw;
+  padding: 0 0.5cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.9cqw;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 2.45cqw;
+  font-weight: 740;
+  line-height: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition-property: background-color, border-color, color;
+  transition-duration: 160ms;
+  transition-timing-function: ease-out;
+  white-space: nowrap;
+  touch-action: manipulation;
+}
+
+.pwv-list button span {
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.1cqw;
+}
+
+.pwv-list button[data-active="true"] {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.pwv-mark:focus-visible,
+.pwv-list button:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pwv-photo-stack img,
+  .pwv-cone,
+  .pwv-cone-rotor,
+  .pwv-mark,
+  .pwv-list button {
+    transition: none;
+  }
+}

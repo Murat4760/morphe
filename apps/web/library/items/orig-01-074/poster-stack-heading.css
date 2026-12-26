@@ -1,0 +1,147 @@
+.psh {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.psh *,
+.psh *::before,
+.psh *::after {
+  box-sizing: border-box;
+}
+
+.psh-frame {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  align-items: center;
+  padding: 2.1cqw 1.2cqw;
+  border-top: 0.55cqw solid var(--color-ink, #14181a);
+  border-bottom: 0.55cqw solid var(--color-ink, #14181a);
+  background: var(--color-white, #ffffff);
+  overflow: hidden;
+}
+
+.psh-frame::before,
+.psh-frame::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 0.28cqw;
+  background: var(--color-rail, #c9cec8);
+  pointer-events: none;
+}
+
+.psh-frame::before {
+  left: 0.55cqw;
+}
+
+.psh-frame::after {
+  right: 0.55cqw;
+}
+
+.psh-empty {
+  align-items: center;
+  justify-content: center;
+  font-size: 4cqw;
+}
+
+.psh-heading {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+}
+
+.psh-line {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-stretch: 118%;
+  font-weight: 850;
+  letter-spacing: -0.025em;
+  line-height: 0.84;
+  overflow-wrap: break-word;
+  text-transform: uppercase;
+}
+
+.psh-line + .psh-line {
+  margin-top: 0.18em;
+}
+
+.psh-measure {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: inline-block;
+  width: max-content;
+  font-size: 100px;
+  /* em tracking is inherited as a length, so recompute it at the probe size */
+  letter-spacing: -0.025em;
+  line-height: 1;
+  visibility: hidden;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.psh-text {
+  display: block;
+  visibility: hidden;
+  transform-origin: 50% 50%;
+}
+
+.psh[data-ready="true"] .psh-text {
+  visibility: visible;
+  animation-name: psh-line-in;
+  animation-duration: 280ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.psh[data-ready="true"] .psh-line[data-index="1"] .psh-text {
+  animation-delay: 65ms;
+}
+
+.psh[data-ready="true"] .psh-line[data-index="2"] .psh-text {
+  animation-delay: 130ms;
+}
+
+.psh[data-ready="true"] .psh-line[data-index="3"] .psh-text {
+  animation-delay: 195ms;
+}
+
+@keyframes psh-line-in {
+  from {
+    opacity: 0;
+    transform: scale(0.965) translateY(7%);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .psh[data-ready="true"] .psh-text {
+    animation-name: none;
+  }
+
+  [data-preview-item] .psh[data-ready="true"] .psh-text {
+    animation-name: psh-line-in !important;
+    animation-duration: 280ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+}

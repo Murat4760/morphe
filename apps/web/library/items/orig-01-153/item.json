@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-153",
+  "n": 597,
+  "name": "Wood table top",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "menu"],
+  "trigger": "load",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "wood-table-top.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "SVG feTurbulence texture",
+      "wood grain"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A warm restaurant menu or food section background that stays completely still and works as a small repeating tile.",
+  "changes": []
+}

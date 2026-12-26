@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-094",
+  "n": 538,
+  "name": "Little shopfront",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["hero", "location"],
+  "trigger": "load",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "three": "^0.187.0",
+    "@types/three": "^0.187.0"
+  },
+  "files": ["component.tsx", "little-shopfront.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["low-poly diorama", "time-based state"]
+  },
+  "licence": "MIT",
+  "goodFor": "A location or hero card that shows whether the shop is open through a small code-built three.js storefront.",
+  "changes": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-213",
+  "n": 702,
+  "name": "Shortcut list sheet",
+  "kit": "ORIG-01",
+  "category": "nav",
+  "slots": ["nav", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "shortcut-list-sheet.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["keyboard shortcut help", "kbd element"]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant page with keyboard shortcuts for jumping to the menu, booking form, or opening hours.",
+  "changes": []
+}

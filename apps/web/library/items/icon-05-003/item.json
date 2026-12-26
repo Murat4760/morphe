@@ -1,0 +1,29 @@
+{
+  "id": "ICON-05-003",
+  "n": 706,
+  "name": "Wedding party doodles",
+  "kit": "ICON-05",
+  "category": "gallery",
+  "slots": ["booking", "gallery"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["LICENSE-oreo.md", "assets.ts", "artwork.ts", "component.tsx", "wedding-party-doodles.css"],
+  "source": {
+    "repo": "https://github.com/oreo-design/doodle-icons",
+    "commit": "deb03773adde7207c17f4dc58c901e230dd98018",
+    "path": "icons-animated/love-letter.svg"
+  },
+  "licence": "MIT",
+  "goodFor": "Private-event invitations, celebration menus and wedding gallery accents that need hand-drawn romantic doodles with written labels nearby.",
+  "changes": [
+    "Copied the exact path geometry, drawing durations, delays and boil-filter settings from icons-animated/love-letter.svg, love-lock.svg, heart-arrow.svg, hearts.svg, sparkle-heart.svg, ring.svg, rose.svg and tulip.svg into local artwork data.",
+    "Packaged the exact upstream MIT licence as LICENSE-oreo.md.",
+    "Moved the shared SVG presentation rules and draw keyframes into scoped CSS so the copied icons do not style every bare path on the page; keyframes and boil-filter ids are uniquely scoped for repeated inline sets.",
+    "Added animation-iteration-count: 1 to make explicit the upstream default single draw iteration.",
+    "Reduced-motion standalone renders show the finished artwork without drawing or boiling. In the library preview reduced motion is explicitly overridden so the recorded item still demonstrates the copied animation.",
+    "The boiling displacement filter is applied only while an icon is on screen; the seed animation and filter are removed when it leaves the viewport or motion is reduced, stopping the constant repaint cost. Off-screen re-entry can restart the draw.",
+    "Wrapped the SVGs in a small React API. Icons are decorative by default; an optional title prop makes an icon an accessible image."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-216",
+  "n": 705,
+  "name": "Recipe index box",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "recipe-index-box.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "index card file",
+      "WAI-ARIA tabs pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu information feature that presents a few concise house recipes or dish cards in a tactile index box.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-130",
+  "n": 574,
+  "name": "No-match dish helper",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "no-match-dish-helper.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "did-you-mean suggestion",
+      "Levenshtein distance"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Turning an empty dish search into a spelling suggestion or a one-tap filter fix.",
+  "changes": []
+}

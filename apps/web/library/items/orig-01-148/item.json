@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-148",
+  "n": 592,
+  "name": "Table request buttons",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "table-request-buttons.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "service call button",
+      "optimistic UI with undo"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor" :"Letting a table ask for water, the bill or help with a clear undo window.",
+  "changes": []
+}

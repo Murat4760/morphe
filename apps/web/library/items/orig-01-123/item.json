@@ -1,0 +1,26 @@
+{
+  "id": "ORIG-01-123",
+  "n": 567,
+  "name": "Cake tier builder",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "three": "^0.187.0",
+    "@types/three": "^0.187.0"
+  },
+  "files": ["component.tsx", "cake-tier-builder.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "product configurator",
+      "procedural geometry"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A celebration cake booking page where guests choose tiers, sizes, icing and a topper before calling.",
+  "changes": []
+}

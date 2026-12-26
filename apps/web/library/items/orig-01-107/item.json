@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-107",
+  "n": 551,
+  "name": "Meal deal builder",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "meal-deal-builder.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "bundle builder",
+      "slot filling"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests combine a main, side and drink while making the bundle saving clear.",
+  "changes": []
+}

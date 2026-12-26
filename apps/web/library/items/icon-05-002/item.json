@@ -1,0 +1,28 @@
+{
+  "id": "ICON-05-002",
+  "n": 694,
+  "name": "Autumn harvest doodles",
+  "kit": "ICON-05",
+  "category": "gallery",
+  "slots": ["menu", "gallery"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "autumn-harvest-doodles.css", "doodle-data.ts"],
+  "source": {
+    "repo": "https://github.com/oreo-design/doodle-icons",
+    "commit": "deb03773adde7207c17f4dc58c901e230dd98018",
+    "path": "icons-animated/pumpkin.svg"
+  },
+  "licence": "MIT",
+  "goodFor": "Framing a seasonal autumn menu note or gallery card with hand-drawn pumpkin, leaf and harvest illustrations.",
+  "changes": [
+    "Inline the ten named upstream SVG drawings as React path data instead of separate SVG files.",
+    "Scope path animation selectors under the component class, split animation properties into longhands and prefix every wobble filter id with the React instance id and icon name.",
+    "Add a small stagger across the icon set while preserving each path's upstream duration and delay.",
+    "Use the host ink color through currentColor rather than the upstream fixed near-black hex.",
+    "Omit the transparent 48 by 48 rect element present in each upstream SVG because it has no visual effect in the inlined React SVGs.",
+    "Pause the constantly repainting SVG turbulence animations off screen and render fully drawn stills for standalone reduced motion."
+  ]
+}

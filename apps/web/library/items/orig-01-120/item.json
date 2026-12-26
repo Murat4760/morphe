@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-120",
+  "n": 564,
+  "name": "Guest question board",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "guest-question-board.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "community question and answer",
+      "vote-sorted list"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting future guests see which practical questions matter most and how the house answers them.",
+  "changes": []
+}

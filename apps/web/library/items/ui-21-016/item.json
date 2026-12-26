@@ -1,0 +1,29 @@
+{
+  "id": "UI-21-016",
+  "n": 616,
+  "name": "Signature drink stage",
+  "kit": "UI-21",
+  "category": "menu",
+  "slots": ["menu", "hero"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "hero-product-stage.css"],
+  "source": {
+    "repo": "https://github.com/tammo1007/freedesignmd-library",
+    "commit": "ac4258d5449a3c280aed4b1ac737684ce7646ede",
+    "path": "library/heroes/HeroProductStage.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a small set of signature drinks with one large photograph, tasting notes and a pointer-following stage light.",
+  "changes": [
+    "Added the client directive, moved the upstream inline stylesheet into hero-product-stage.css and imported it from the component.",
+    "Converted animation shorthand declarations and reduced-motion resets to animation longhands.",
+    "Changed viewport width units and viewport media queries to container units and container queries, replaced fixed root minimum height and padding with container-friendly sizing, and let the stage shrink inside an embedded card.",
+    "Removed the upstream Demo export, perfume edition defaults and image assumptions, the bag count and navigation row, the eyebrow, the shipping promise and the sample/engraving line; drink content and images are required props.",
+    "Adapted the perfume copy fields for drinks: note labels are First, Middle and Finish; specifications are sweetness, strength and serve; the action orders the drink.",
+    "Added an optional normalised demoPointer and wake hook so previews can drive the same spotlight spring without dispatching synthetic pointer events.",
+    "Made reduced-motion checks preview-aware and reactive, so standalone reduced motion stays centred and instant while explicit preview Play can animate."
+  ]
+}

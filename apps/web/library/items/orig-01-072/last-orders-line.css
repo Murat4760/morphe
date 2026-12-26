@@ -1,0 +1,137 @@
+.lol {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.lol *,
+.lol *::before,
+.lol *::after {
+  box-sizing: border-box;
+}
+
+.lol-card {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2cqw 2.2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 2cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.lol-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5cqw;
+  padding-bottom: 1.25cqw;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+}
+
+.lol-head h2 {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.8cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1;
+}
+
+.lol-head p {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.3cqw;
+  font-weight: 650;
+  line-height: 1.1;
+  text-align: right;
+}
+
+.lol-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.lol-line {
+  margin: 2.1cqw 0 0;
+  font-size: 5.2cqw;
+  font-weight: 720;
+  letter-spacing: -0.012em;
+  line-height: 1.16;
+  text-wrap: pretty;
+}
+
+.lol-state {
+  display: block;
+  animation-name: lol-state-in;
+  animation-duration: 230ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.lol-state strong,
+.lol-state time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 830;
+  white-space: nowrap;
+}
+
+.lol-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65cqw 1.4cqw;
+  margin-top: 2cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.15cqw;
+  font-weight: 650;
+  letter-spacing: 0.025em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.lol-meta span {
+  white-space: nowrap;
+}
+
+.lol-meta time {
+  color: var(--color-ink, #14181a);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes lol-state-in {
+  from {
+    opacity: 0;
+    transform: translateY(14%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lol-state {
+    animation-name: none;
+  }
+
+  [data-preview-item] .lol-state {
+    animation-name: lol-state-in !important;
+    animation-duration: 230ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+}

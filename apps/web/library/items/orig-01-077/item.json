@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-077",
+  "n": 521,
+  "name": "Thumbnail rail viewer",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "thumbnail-rail-viewer.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "product image gallery",
+      "roving tabindex"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact menu or product gallery where guests can move through a few clear photos with captions.",
+  "changes": []
+}

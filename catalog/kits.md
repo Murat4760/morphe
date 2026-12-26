@@ -1,6 +1,6 @@
 # Kit catalog
 
-35 rows. Repo facts are from the GitHub API on 2026-11-29; the date column is the last push. Kits with a non-open licence (Commons Clause, custom or unclear terms) are not listed.
+40 rows. Repo facts are from the GitHub API on 2026-11-29 (the last five rows: 2026-12-25); the date column is the last push. Kits with a non-open licence (Commons Clause, custom or unclear terms) are not listed.
 
 Verdicts: "Maintainer" is the 24 November decision. "Evidence" follows the rules in kits.json. Where they differ, both stand.
 
@@ -41,6 +41,11 @@ Verdicts: "Maintainer" is the 24 November decision. "Evidence" follows the rules
 | ICON-03 | Phosphor Icons core | MIT | 430 | 2026-01-06 | none | - | watch | pending |
 | ICON-04 | Matita icons | MIT | 54 | 2026-12-20 | none | - | watch | pending |
 | ORIG-01 | Morphe originals | MIT | - | - | none | - | watch | pending |
+| ANIM-06 | LivelyIcons | MIT + Lucide ISC | 2 | 2026-02-10 | none | - | watch | pending |
+| ANIM-10 | AnimateIcons | MIT + Lucide ISC | 1601 | 2026-12-03 | none | - | keep | pending |
+| ANIM-11 | Phosphor Animated | MIT | 8 | 2026-08-28 | none | - | watch | pending |
+| ANIM-12 | Hamburger React | MIT | 1034 | 2026-12-24 | none | - | watch | pending |
+| ICON-05 | Oreo Doodle Icons | MIT | 187 | 2026-12-15 | none | - | watch | pending |
 
 ## Why each evidence verdict
 
@@ -78,4 +83,9 @@ Verdicts: "Maintainer" is the 24 November decision. "Evidence" follows the rules
 - UI-22 UIARC: watch. The repo is 2 months old (created 2026-09-24). Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them.
 - ICON-03 Phosphor Icons core: watch. Last push was 11 months ago (2026-01-06). Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them.
 - ICON-04 Matita icons: watch. The repo is 2 months old (created 2026-10-02). Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them.
-- ORIG-01 Morphe originals: watch. Written in this repo, so the repo age, activity and install rules do not apply. Originals are allowed only to fill gaps, at most 20% of the library.
+- ORIG-01 Morphe originals: watch. Written in this repo, so the repo age, activity and install rules do not apply. Originals are allowed only to fill gaps.
+- ANIM-06 LivelyIcons: watch. No push for ten months and under a year old. Review 2026-12-25 kept components from it.
+- ANIM-10 AnimateIcons: keep. Active, over a year old and nothing to install. Review 2026-12-25 kept components from it.
+- ANIM-11 Phosphor Animated: watch. The repo is four months old (created 2026-08-19). Review 2026-12-25 kept components from it.
+- ANIM-12 Hamburger React: watch. GitHub reports a push on 2026-12-24, but the last commit on master is from 2024-12-22. Review 2026-12-25 kept components from it.
+- ICON-05 Oreo Doodle Icons: watch. The repo is three months old (created 2026-09-02). Review 2026-12-25 kept components from it.

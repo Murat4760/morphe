@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-119",
+  "n": 563,
+  "name": "Pizza size rings",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "pizza-size-rings.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "to-scale size comparison",
+      "concentric circles"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Comparing pizza sizes honestly before a guest chooses slices, servings and price a head.",
+  "changes": []
+}

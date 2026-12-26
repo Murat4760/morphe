@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-106",
+  "n": 550,
+  "name": "Plan with photo viewpoints",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "photo-viewpoints.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "floor plan photo viewpoints",
+      "SVG view cone"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing which direction restaurant photos were taken from on a small room plan.",
+  "changes": []
+}

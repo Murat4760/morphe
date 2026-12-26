@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-209",
+  "n": 692,
+  "name": "Kitchen unit converter",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "kitchen-unit-converter.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["ingredient density table", "balance scale"]
+  },
+  "licence": "MIT",
+  "goodFor": "Converting small recipe amounts for a menu note or preparation card while showing that kitchen rounding is approximate.",
+  "changes": []
+}

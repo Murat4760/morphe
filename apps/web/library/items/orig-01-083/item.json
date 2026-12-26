@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-083",
+  "n": 527,
+  "name": "Bilingual dish line",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["menu", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "bilingual-dish-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "bilingual menu typesetting",
+      "HTML bdi element"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu line where the original dish name and its translation must stay readable beside a fixed price.",
+  "changes": []
+}

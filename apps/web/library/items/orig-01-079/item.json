@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-079",
+  "n": 523,
+  "name": "Exploded dish layers",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["menu", "hero"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "exploded-dish-layers.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "exploded-view drawing",
+      "CSS 3D transforms"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing what is inside a layered sandwich, cake or special dish without loading a model.",
+  "changes": []
+}

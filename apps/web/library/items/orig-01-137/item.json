@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-137",
+  "n": 581,
+  "name": "Pay-it-forward board",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["wrapper", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "pay-it-forward-board.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "suspended coffee custom",
+      "bread on the hook custom"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a restaurant's shared prepaid coffees or breads without taking payment in the interface.",
+  "changes": []
+}

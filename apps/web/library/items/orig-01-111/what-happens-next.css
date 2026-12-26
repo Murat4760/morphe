@@ -1,0 +1,199 @@
+.whn,
+.whn * {
+  box-sizing: border-box;
+}
+
+.whn {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.whn-card {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.5cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.whn-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2cqw;
+  padding-bottom: 1.1cqw;
+  border-bottom: 1px solid var(--color-ink, #14181a);
+}
+
+.whn-heading {
+  min-width: 0;
+}
+
+.whn-heading p {
+  margin: 0 0 0.35cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.75cqw;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.whn-heading h2 {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.7cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.whn-booking {
+  max-width: 34cqw;
+  margin: 0;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.9cqw;
+  font-weight: 650;
+  line-height: 1.1;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.whn-list {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+  align-content: stretch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.whn-step {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: 5.5cqw minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.15cqw;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+  animation-name: whn-row-in;
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-fill-mode: both;
+  animation-delay: calc(var(--step-index) * 70ms);
+}
+
+.whn[data-motion="reduced"] .whn-step {
+  animation-name: none;
+  animation-duration: 0ms;
+  animation-delay: 0ms;
+}
+
+.whn-step:last-child {
+  border-bottom: 0;
+}
+
+.whn-marker {
+  display: flex;
+  width: 5.1cqw;
+  height: 5.1cqw;
+  align-items: center;
+  justify-content: center;
+  border: 0.38cqw solid var(--color-ink, #14181a);
+  border-radius: 50%;
+  font-size: 2.8cqw;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.whn-step[data-done="true"] .whn-marker {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.whn-step[data-next="true"] .whn-marker {
+  box-shadow: 0 0 0 0.55cqw rgba(20, 24, 26, 0.09);
+}
+
+.whn-copy {
+  display: grid;
+  min-width: 0;
+  gap: 0.2cqw;
+}
+
+.whn-copy strong {
+  overflow: hidden;
+  font-size: 3.45cqw;
+  font-weight: 800;
+  line-height: 1.08;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.whn-copy span {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.95cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  line-height: 1.08;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.whn-state {
+  padding: 0.75cqw 1cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 999px;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.45cqw;
+  font-weight: 750;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.whn-step[data-done="true"] .whn-state {
+  border-color: var(--color-ink, #14181a);
+  color: var(--color-ink, #14181a);
+}
+
+.whn-step[data-next="true"] .whn-state {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.whn-empty {
+  margin: auto;
+  font-size: 4cqw;
+}
+
+@keyframes whn-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.8cqw);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

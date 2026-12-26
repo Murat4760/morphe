@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-162",
+  "n": 606,
+  "name": "Three-stage job photos",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "three-stage-job-photos.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "before, during and after sequence",
+      "stepped slider"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing before, during and after for a short making or repair job with time and work explained.",
+  "changes": []
+}

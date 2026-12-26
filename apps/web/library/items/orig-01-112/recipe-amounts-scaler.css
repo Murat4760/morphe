@@ -1,0 +1,171 @@
+.ras,
+.ras * {
+  box-sizing: border-box;
+}
+
+.ras {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.ras-card {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.5cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.ras-head {
+  display: flex;
+  min-height: 15.7cqw;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2cqw;
+  padding-bottom: 1.2cqw;
+  border-bottom: 1px solid var(--color-ink, #14181a);
+}
+
+.ras-heading {
+  min-width: 0;
+}
+
+.ras-heading p {
+  margin: 0 0 0.35cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.65cqw;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.ras-heading h2 {
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ras-stepper {
+  display: grid;
+  flex: none;
+  grid-template-columns: 15.7cqw 17cqw 15.7cqw;
+  align-items: center;
+  gap: 0.7cqw;
+}
+
+.ras-step {
+  display: flex;
+  width: 15.7cqw;
+  height: 15.7cqw;
+  align-items: center;
+  justify-content: center;
+  border: 0.45cqw solid var(--color-ink, #14181a);
+  border-radius: 1cqw;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 6cqw;
+  font-weight: 750;
+  line-height: 1;
+  touch-action: manipulation;
+  transition: background-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ras-step:hover:not(:disabled) {
+    background: var(--color-ink, #14181a);
+    color: var(--color-paper, #eef0ec);
+  }
+}
+
+.ras-step:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.ras-step:disabled {
+  border-color: var(--color-rail, #c9cec8);
+  color: var(--color-steel, #5c666b);
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.ras-servings {
+  overflow: hidden;
+  font-size: 3cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  line-height: 1.1;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ras-recipe {
+  display: block;
+  min-height: 0;
+  margin: auto 0;
+  overflow: hidden;
+  padding: 0.4cqw;
+  font-size: 3.65cqw;
+  font-weight: 560;
+  line-height: 1.28;
+  text-wrap: pretty;
+}
+
+.ras-ingredient {
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.ras-amount-shell {
+  display: inline-block;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-steel, #5c666b);
+  vertical-align: bottom;
+}
+
+.ras-amount {
+  display: inline-block;
+  padding: 0 0.2cqw 0.1cqw;
+  animation-name: ras-amount-in;
+  animation-duration: 220ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-fill-mode: both;
+  animation-iteration-count: 1;
+}
+
+.ras[data-motion="reduced"] .ras-amount {
+  animation-name: none;
+  animation-duration: 0ms;
+}
+
+@keyframes ras-amount-in {
+  from {
+    opacity: 0;
+    transform: translateY(72%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

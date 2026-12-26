@@ -1,0 +1,222 @@
+.scc,
+.scc *,
+.scc *::before,
+.scc *::after {
+  box-sizing: border-box;
+}
+
+.scc {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 1.6% 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.scc-shell {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  gap: 0.75cqw;
+}
+
+.scc-top {
+  display: flex;
+  min-height: 9cqw;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1cqw;
+}
+
+.scc-identity {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 1cqw;
+}
+
+.scc-monogram {
+  display: flex;
+  width: 7.8cqw;
+  height: 7.8cqw;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-ink, #14181a);
+  border-bottom-width: 0.38cqw;
+  border-radius: 1cqw;
+  background: var(--color-white, #ffffff);
+  font-size: 3.8cqw;
+  font-weight: 860;
+  line-height: 1;
+}
+
+.scc-identity h3 {
+  overflow: hidden;
+  margin: 0;
+  font-size: 4cqw;
+  font-weight: 830;
+  letter-spacing: -0.022em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scc-status {
+  display: inline-flex;
+  min-height: 7.4cqw;
+  flex: none;
+  align-items: center;
+  gap: 0.55cqw;
+  padding: 0 1cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  font-size: 3cqw;
+  font-weight: 780;
+  line-height: 1;
+  opacity: 0;
+  transform: scale(0.92);
+  transition-property: opacity, transform;
+  transition-duration: 190ms;
+  transition-timing-function: ease-out;
+  white-space: nowrap;
+}
+
+.scc-status::before {
+  content: "✓";
+  font-size: 3.3cqw;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.scc-status[data-status="copied"],
+.scc-status[data-status="error"],
+.scc-status[data-status="saved"] {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.scc-status[data-status="error"] {
+  border-color: #8f2f21;
+  background: #8f2f21;
+}
+
+.scc-status[data-status="error"]::before {
+  content: "!";
+}
+
+.scc-details {
+  display: grid;
+  flex: 1;
+  min-height: 0;
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  gap: 0.5cqw;
+  margin: 0;
+}
+
+.scc-details > div {
+  display: grid;
+  min-height: 6.8cqw;
+  grid-template-columns: 12cqw minmax(0, 1fr);
+  align-items: center;
+  gap: 0.8cqw;
+  padding: 0 1cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.3cqw;
+  border-radius: 0.75cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.scc-details dt,
+.scc-details dd {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  font-size: 3.15cqw;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.scc-details dt {
+  color: var(--color-steel, #5c666b);
+  font-weight: 750;
+}
+
+.scc-details dd {
+  color: var(--color-ink, #14181a);
+  font-weight: 650;
+}
+
+.scc-details a {
+  color: inherit;
+  text-decoration-color: color-mix(in srgb, currentColor 42%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35cqw;
+}
+
+.scc-actions {
+  display: grid;
+  flex: none;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.8cqw;
+}
+
+.scc-actions button {
+  display: flex;
+  min-width: 0;
+  min-height: 15.7cqw;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-bottom-width: 0.45cqw;
+  border-radius: 0.9cqw;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.45cqw;
+  font-weight: 800;
+  letter-spacing: -0.014em;
+  line-height: 1;
+  touch-action: manipulation;
+  transition-property: background-color, color, transform;
+  transition-duration: 150ms, 150ms, 100ms;
+  transition-timing-function: ease-out;
+  white-space: nowrap;
+}
+
+.scc-actions button:first-child {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.scc-actions button:focus-visible,
+.scc-details a:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.scc-actions button:active {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .scc-actions button:hover {
+    border-color: var(--color-steel, #5c666b);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scc-status {
+    transition-property: none !important;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "CSS-03-028",
+  "n": 619,
+  "name": "Escapement countdown",
+  "kit": "CSS-03",
+  "category": "booking",
+  "slots": ["booking", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "escapement-countdown.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/gear-sale-countdown/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A booking deadline or seating cutoff where the passing seconds should feel mechanical without using sale or scarcity copy.",
+  "changes": [
+    "Port the upstream gear-sale-countdown drawing and beat engine into a React effect scoped to the component root, preserving the escape wheel, anchor, pendulum, pallet drop, recoil, events and zero stop.",
+    "Count down to an end-time prop with Date.now rather than trusting the upstream data-left sale example, so sleep and pause gaps cannot drift the remaining time.",
+    "Copy the upstream stylesheet and replace only its reduced-motion animation shorthand with longhands; add the kit easing tokens and specimen colours on the pattern root because shared tokens.css cannot be imported.",
+    "Add container-type and container-query units to the countdown sizing so the mechanism and time scale inside library cards without viewport breakpoints.",
+    "Make the gscSet element method move the effective end time instead of only changing the display until the next tick.",
+    "Wrap the generated time and host content in a small gsc-copy container and expose paused and onEnd props for React hosts.",
+    "Keep standalone reduced-motion frames as a readable still; an explicitly played library preview can run the escapement.",
+    "Clean up timers, generated SVG nodes, Web Animations and element methods on unmount."
+  ]
+}

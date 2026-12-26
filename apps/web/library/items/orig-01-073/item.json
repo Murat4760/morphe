@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-073",
+  "n": 517,
+  "name": "Grouped service hours",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "grouped-service-hours.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "opening hours grouping",
+      "HTML time element"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Turning daily kitchen, bar and takeaway hours into compact readable opening lines.",
+  "changes": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-091",
+  "n": 535,
+  "name": "Cover mosaic with count",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "cover-mosaic.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["listing photo mosaic", "focus return after dialog"]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant gallery that needs a compact cover mosaic with the full photo set one tap away.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-159",
+  "n": 603,
+  "name": "Languages spoken row",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["footer", "location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "languages-spoken-row.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "endonym language list",
+      "HTML lang attribute"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing which languages the restaurant team speaks and when a speaker is in.",
+  "changes": []
+}

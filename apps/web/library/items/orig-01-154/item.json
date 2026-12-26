@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-154",
+  "n": 598,
+  "name": "Save contact card",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["footer", "button"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "save-contact-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "vCard (RFC 6350)",
+      "Blob download"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact contact card for a restaurant footer or booking confirmation where guests can save details to their phone.",
+  "changes": []
+}

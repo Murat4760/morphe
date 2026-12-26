@@ -1,0 +1,44 @@
+.citrus-drift {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.citrus-symbol-source {
+  position: absolute;
+}
+
+.citrus-slice {
+  position: absolute;
+  display: block;
+  aspect-ratio: 3 / 2;
+  overflow: visible;
+  transform: rotate(var(--citrus-rotation));
+  transform-origin: center;
+  animation-name: citrus-slice-drift;
+  animation-duration: var(--citrus-duration);
+  animation-timing-function: cubic-bezier(0.45, 0, 0.55, 1);
+  animation-iteration-count: infinite;
+  animation-delay: var(--citrus-delay);
+  will-change: transform;
+}
+
+.citrus-drift[data-motion="still"] .citrus-slice {
+  animation-name: none;
+}
+
+.citrus-drift[data-motion="paused"] .citrus-slice {
+  animation-play-state: paused;
+}
+
+@keyframes citrus-slice-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(var(--citrus-rotation));
+  }
+
+  50% {
+    transform: translate3d(var(--citrus-drift-x), var(--citrus-drift-y), 0) rotate(calc(var(--citrus-rotation) + var(--citrus-turn)));
+  }
+}

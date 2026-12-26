@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-141",
+  "n": 585,
+  "name": "Terrace string lights",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": true,
+  "deps": {},
+  "files": ["component.tsx", "terrace-string-lights.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "catenary curve",
+      "staggered switch-on"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Setting an evening terrace mood behind a short restaurant hero message.",
+  "changes": []
+}

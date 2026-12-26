@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-156",
+  "n": 600,
+  "name": "Team tenure bars",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["wrapper", "reviews"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "team-tenure-bars.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "range bars on a year axis",
+      "staff tenure"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet proof point showing how long key restaurant roles have stayed with the house.",
+  "changes": []
+}

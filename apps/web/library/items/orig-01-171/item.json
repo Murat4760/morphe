@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-171",
+  "n": 623,
+  "name": "Instant photo develop",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "instant-photo-develop.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "instant film",
+      "CSS filter transitions"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A dish photograph that can appear as a small instant print developing while the page settles.",
+  "changes": []
+}

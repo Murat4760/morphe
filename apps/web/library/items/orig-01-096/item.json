@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-096",
+  "n": 540,
+  "name": "Running late reply",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "running-late-reply.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "quick reply chips",
+      "grace period rule"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting a guest warn the restaurant that they are late and immediately learn whether the table can be kept.",
+  "changes": []
+}

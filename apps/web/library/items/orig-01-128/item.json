@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-128",
+  "n": 572,
+  "name": "Clean-break ingredient line",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["menu", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "clean-break-ingredient-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "inline list separators",
+      "overflow clipping"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact list of dish ingredients where wrapping lines must never begin or end with a separator dot.",
+  "changes": []
+}

@@ -1,0 +1,317 @@
+.fpw,
+.fpw * {
+  box-sizing: border-box;
+}
+
+.fpw {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.fpw-card {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: minmax(0, 57fr) minmax(0, 43fr);
+  gap: 1.4cqw;
+  padding: 1.7cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.55cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.fpw-chart {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.fpw-chart svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+}
+
+.fpw-grid {
+  fill: none;
+  stroke: var(--color-rail, #c9cec8);
+  stroke-width: 0.8;
+}
+
+.fpw-grid--outer {
+  stroke-width: 1.3;
+}
+
+.fpw-axis-line {
+  stroke: var(--color-rail, #c9cec8);
+  stroke-dasharray: 1.5 2.5;
+  stroke-width: 0.8;
+}
+
+.fpw-axis-label {
+  fill: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.fpw-shape {
+  opacity: 0;
+  transform: scale(0.72);
+  transform-box: fill-box;
+  transform-origin: center;
+  transition-property: transform, opacity;
+  transition-duration: 520ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.fpw-shape--compare {
+  transition-delay: 80ms;
+}
+
+.fpw[data-grown] .fpw-shape--main,
+.fpw[data-compared] .fpw-shape--compare {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.fpw-fill--main {
+  fill: var(--color-ink, #14181a);
+  fill-opacity: 0.2;
+  stroke: none;
+}
+
+.fpw-line--main {
+  fill: none;
+  stroke: var(--color-ink, #14181a);
+  stroke-linejoin: round;
+  stroke-width: 3.4;
+}
+
+.fpw-fill--compare {
+  fill: var(--color-steel, #5c666b);
+  fill-opacity: 0.13;
+  stroke: none;
+}
+
+.fpw-line--compare {
+  fill: none;
+  stroke: var(--color-steel, #5c666b);
+  stroke-dasharray: 5 3.5;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.fpw-panel {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  padding: 0.4cqw 0.2cqw 0;
+}
+
+.fpw-heading {
+  min-width: 0;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+  padding-bottom: 0.8cqw;
+}
+
+.fpw-heading p,
+.fpw-heading h2,
+.fpw-heading span {
+  margin: 0;
+}
+
+.fpw-heading p {
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.8cqw;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.fpw-heading h2 {
+  margin-top: 0.4cqw;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.35cqw;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.98;
+  overflow-wrap: anywhere;
+}
+
+.fpw-heading span {
+  display: block;
+  margin-top: 0.35cqw;
+  color: var(--color-steel, #5c666b);
+  font-size: 3cqw;
+  font-weight: 650;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.fpw-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35cqw 1.1cqw;
+  margin-top: 0.7cqw;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.65cqw;
+  font-weight: 650;
+  line-height: 1.15;
+}
+
+.fpw-legend span {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.45cqw;
+}
+
+.fpw-key {
+  display: inline-block;
+  width: 1.7cqw;
+  height: 0;
+  flex: none;
+  border-top: 0.42cqw solid var(--color-ink, #14181a);
+}
+
+.fpw-key--compare {
+  border-top-style: dashed;
+  border-top-color: var(--color-steel, #5c666b);
+}
+
+.fpw-values {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35cqw 0.9cqw;
+  margin: 0.8cqw 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fpw-values li {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5cqw;
+  border-bottom: 1px dotted var(--color-rail, #c9cec8);
+  font-size: 3cqw;
+  line-height: 1.2;
+}
+
+.fpw-values span {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-weight: 650;
+  text-overflow: ellipsis;
+}
+
+.fpw-values strong {
+  flex: none;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+}
+
+.fpw-values em {
+  color: var(--color-steel, #5c666b);
+  font-style: normal;
+  font-weight: 700;
+}
+
+.fpw-difference {
+  min-height: 6.2cqw;
+  margin: 0.7cqw 0 0;
+  color: var(--color-ink, #14181a);
+  font-size: 3.05cqw;
+  font-weight: 700;
+  line-height: 1.18;
+  overflow-wrap: anywhere;
+}
+
+.fpw-toggle {
+  min-height: 44px;
+  margin-top: auto;
+  padding: 0.35cqw 1.1cqw;
+  border: 0.28cqw solid var(--color-ink, #14181a);
+  border-radius: 0.8cqw;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3.2cqw;
+  font-weight: 800;
+  line-height: 1.1;
+  touch-action: manipulation;
+  transition-property: background-color, color, transform;
+  transition-duration: 150ms, 150ms, 100ms;
+  transition-timing-function: ease-out;
+}
+
+.fpw-toggle:hover {
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+}
+
+.fpw-toggle:active {
+  transform: scale(0.98);
+}
+
+@container (max-width: 340px) {
+  .fpw-card {
+    grid-template-columns: minmax(0, 52fr) minmax(0, 48fr);
+  }
+
+  .fpw-difference {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fpw-shape {
+    transition-property: none;
+    transition-duration: 0ms;
+  }
+
+  .fpw-shape--main {
+    opacity: 1;
+    transform: none;
+  }
+
+  .fpw-shape--compare {
+    transform: none;
+  }
+
+  [data-preview-item] .fpw-shape {
+    transition-property: transform, opacity !important;
+    transition-duration: 520ms !important;
+    transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1) !important;
+  }
+
+  [data-preview-item] .fpw-shape--main {
+    opacity: 0;
+    transform: scale(0.72);
+  }
+
+  [data-preview-item] .fpw[data-grown] .fpw-shape--main,
+  [data-preview-item] .fpw[data-compared] .fpw-shape--compare {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

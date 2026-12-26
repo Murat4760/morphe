@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-134",
+  "n": 578,
+  "name": "Pairing lines",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "pairing-lines.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["two-column link diagram", "SVG path drawing"]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu pairing explorer that links dishes and drinks with drawn lines and short sensory reasons.",
+  "changes": []
+}

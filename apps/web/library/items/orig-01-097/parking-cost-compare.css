@@ -1,0 +1,209 @@
+.pcc {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 1% 2% 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.pcc *,
+.pcc *::before,
+.pcc *::after {
+  box-sizing: border-box;
+}
+
+.pcc-empty {
+  margin: 0;
+  padding: 1em;
+  font-size: 1rem;
+}
+
+.pcc-panel {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 1cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.7cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.pcc-controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+  gap: 1cqw;
+}
+
+.pcc-control {
+  display: flex;
+  min-width: 0;
+  min-height: 44px;
+  height: 15.7cqw;
+  align-items: center;
+  gap: 0.7cqw;
+  padding: 0 0.75cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1cqw;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+}
+
+.pcc-control:focus-within {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.pcc-control > span {
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.5cqw;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.pcc-control input,
+.pcc-control select {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink, #14181a);
+  font: inherit;
+  font-size: 3.85cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  line-height: 1;
+  outline: none;
+  touch-action: manipulation;
+}
+
+.pcc-control select {
+  cursor: pointer;
+}
+
+.pcc-results {
+  display: grid;
+  gap: 0.75cqw;
+  margin-top: 1cqw;
+}
+
+.pcc-choice {
+  display: grid;
+  height: 15cqw;
+  min-width: 0;
+  align-content: center;
+  gap: 0.55cqw;
+  padding: 0.8cqw 1cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.9cqw;
+  background: var(--color-paper, #eef0ec);
+}
+
+.pcc-choice[data-suitable="false"] {
+  border-style: dashed;
+}
+
+.pcc-choice-top,
+.pcc-choice-meta {
+  display: flex;
+  min-width: 0;
+  line-height: 1.08;
+  white-space: nowrap;
+}
+
+.pcc-choice-top {
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8cqw;
+}
+
+.pcc-choice-meta {
+  align-items: baseline;
+}
+
+.pcc-choice-top h3 {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--color-ink, #14181a);
+  font-size: 4.5cqw;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  text-overflow: ellipsis;
+}
+
+.pcc-mark {
+  flex: none;
+  padding: 0.25cqw 0.45cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 0.45cqw;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  font-size: 3.15cqw;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.pcc-choice-meta {
+  gap: 1.6cqw;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.85cqw;
+  font-weight: 650;
+}
+
+.pcc-choice-meta strong {
+  display: inline-block;
+  color: var(--color-ink, #14181a);
+  animation-name: pcc-cost-roll;
+  animation-duration: 260ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+}
+
+.pcc-choice-meta span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pcc-choice-meta span + span::before {
+  content: "\00b7";
+  margin-right: 1.6cqw;
+}
+
+@keyframes pcc-cost-roll {
+  from {
+    opacity: 0;
+    transform: translateY(55%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pcc-choice-meta strong {
+    animation-name: none;
+  }
+
+  [data-preview-item] .pcc-choice-meta strong {
+    animation-name: pcc-cost-roll !important;
+    animation-duration: 260ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+}

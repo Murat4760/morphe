@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-133",
+  "n": 577,
+  "name": "Gallery subject filter",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "gallery-subject-filter.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["filterable gallery", "FLIP animation"]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact photo gallery where visitors filter food, drinks and room photos with counted chips.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-104",
+  "n": 548,
+  "name": "Team picks row",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["menu", "reviews"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "team-picks-row.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "staff picks shelf",
+      "linked highlighting"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting kitchen and floor roles recommend dishes in their own words on a menu or proof section.",
+  "changes": []
+}

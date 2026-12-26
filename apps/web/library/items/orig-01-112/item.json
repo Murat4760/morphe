@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-112",
+  "n": 556,
+  "name": "Recipe amounts scaler",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "recipe-amounts-scaler.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "recipe scaling",
+      "Unicode vulgar fractions"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting cooks scale a short recipe while keeping fractions and unit rounding easy to read.",
+  "changes": []
+}

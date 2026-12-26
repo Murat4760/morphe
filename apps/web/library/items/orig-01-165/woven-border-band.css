@@ -1,0 +1,11 @@
+.wbb {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wbb-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-072",
+  "n": 516,
+  "name": "Last orders line",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["location", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "last-orders-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "time-based status line",
+      "aria-live polite"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing guests whether they can still order food, only drinks, or should come back later.",
+  "changes": []
+}

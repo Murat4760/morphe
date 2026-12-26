@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-214",
+  "n": 703,
+  "name": "Paper lantern row",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["hero", "menu"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "paper-lantern-row.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "paper lantern",
+      "CSS preserve-3d"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact seasonal menu feature where a guest can turn lit lanterns through a small set of ingredient words.",
+  "changes": []
+}

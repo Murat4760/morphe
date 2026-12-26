@@ -1,0 +1,316 @@
+.ebe,
+.ebe * {
+  box-sizing: border-box;
+}
+
+.ebe {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.ebe-card {
+  display: flex;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 1.2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.8cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.5cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.ebe-controls {
+  display: grid;
+  flex: none;
+  gap: 0.8cqw;
+}
+
+.ebe-control-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8cqw;
+}
+
+.ebe-field {
+  position: relative;
+  height: 15.7cqw;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 1cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.ebe-label {
+  position: absolute;
+  z-index: 3;
+  top: 0.8cqw;
+  left: 1cqw;
+  max-width: calc(100% - 2cqw);
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.15cqw;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ebe-select-field::after {
+  position: absolute;
+  z-index: 2;
+  right: 1.1cqw;
+  bottom: 1.5cqw;
+  width: 1.4cqw;
+  height: 1.4cqw;
+  border-right: 0.35cqw solid var(--color-ink, #14181a);
+  border-bottom: 0.35cqw solid var(--color-ink, #14181a);
+  content: "";
+  pointer-events: none;
+  transform: rotate(45deg);
+}
+
+.ebe-select-field select {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 4.2cqw 3.2cqw 0.8cqw 1cqw;
+  overflow: hidden;
+  border: 0;
+  appearance: none;
+  background: transparent;
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 3cqw;
+  font-weight: 800;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+}
+
+.ebe-slider-field input[type="range"] {
+  position: absolute;
+  inset: 0 15cqw 0 0;
+  width: calc(100% - 15cqw);
+  height: 100%;
+  margin: 0;
+  padding: 0 1cqw;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.ebe-slider-field input[type="range"]::-webkit-slider-runnable-track {
+  height: 0.8cqw;
+  border-radius: 999px;
+  background: var(--color-rail, #c9cec8);
+}
+
+.ebe-slider-field input[type="range"]::-webkit-slider-thumb {
+  width: 3.8cqw;
+  height: 3.8cqw;
+  margin-top: -1.5cqw;
+  border: 0.45cqw solid var(--color-ink, #14181a);
+  border-radius: 50%;
+  appearance: none;
+  background: var(--color-white, #ffffff);
+}
+
+.ebe-slider-field input[type="range"]::-moz-range-track {
+  height: 0.8cqw;
+  border-radius: 999px;
+  background: var(--color-rail, #c9cec8);
+}
+
+.ebe-slider-field input[type="range"]::-moz-range-thumb {
+  width: 3cqw;
+  height: 3cqw;
+  border: 0.45cqw solid var(--color-ink, #14181a);
+  border-radius: 50%;
+  background: var(--color-white, #ffffff);
+}
+
+.ebe-number {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 15cqw;
+  min-width: 0;
+  padding: 4cqw 0.4cqw 0;
+  border: 0;
+  border-left: 1px solid var(--color-rail, #c9cec8);
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font: inherit;
+  font-size: 2.9cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  text-align: center;
+}
+
+.ebe-number::-webkit-inner-spin-button,
+.ebe-number::-webkit-outer-spin-button {
+  margin: 0;
+  appearance: none;
+}
+
+.ebe-result {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  padding-top: 0.9cqw;
+}
+
+.ebe-result-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1cqw;
+}
+
+.ebe-result-title {
+  min-width: 0;
+}
+
+.ebe-result-title p {
+  margin: 0 0 0.25cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.15cqw;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.ebe-result-title h2 {
+  margin: 0;
+  overflow: hidden;
+  font-size: 3.15cqw;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ebe-range {
+  max-width: 55%;
+  overflow: hidden;
+  font-size: 3.5cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 850;
+  line-height: 1.05;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ebe-track {
+  position: relative;
+  height: 1.8cqw;
+  margin-top: 0.65cqw;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--color-rail, #c9cec8);
+}
+
+.ebe-estimate-fill,
+.ebe-budget-position {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 100%;
+  transform-origin: left center;
+  transition-property: transform;
+  transition-duration: 240ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.ebe[data-motion="reduced"] .ebe-estimate-fill,
+.ebe[data-motion="reduced"] .ebe-budget-position {
+  transition-duration: 0ms;
+}
+
+.ebe-estimate-fill {
+  background: var(--color-ink, #14181a);
+}
+
+.ebe-budget-position {
+  pointer-events: none;
+}
+
+.ebe-budget-mark {
+  display: block;
+  width: 0.7cqw;
+  height: 100%;
+  margin-left: -0.35cqw;
+  background: var(--color-white, #ffffff);
+  box-shadow: 0 0 0 0.28cqw var(--color-ink, #14181a);
+}
+
+.ebe-budget-line {
+  margin: 0.45cqw 0 0;
+  overflow: hidden;
+  font-size: 2.55cqw;
+  font-weight: 750;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ebe-lines {
+  display: grid;
+  min-height: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7cqw;
+  margin: auto 0 0;
+  padding-top: 0.55cqw;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+}
+
+.ebe-lines div {
+  min-width: 0;
+}
+
+.ebe-lines dt {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2cqw;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ebe-lines dd {
+  margin: 0.25cqw 0 0;
+  overflow: hidden;
+  font-size: 2.35cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  line-height: 1.1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ebe-empty {
+  margin: auto;
+  font-size: 4cqw;
+}

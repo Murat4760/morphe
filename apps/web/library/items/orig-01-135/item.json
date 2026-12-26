@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-135",
+  "n": 579,
+  "name": "Isometric table plan",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["booking", "location"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "isometric-table-plan.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "isometric projection",
+      "CSS preserve-3d"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests choose a restaurant table by seats, view and window position.",
+  "changes": []
+}

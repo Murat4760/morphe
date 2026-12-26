@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-095",
+  "n": 539,
+  "name": "Daily menu masthead",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "daily-menu-masthead.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "newspaper masthead",
+      "Intl.DateTimeFormat"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A daily changing menu page or board that needs the weekday, date and issue number set like a newspaper head.",
+  "changes": []
+}

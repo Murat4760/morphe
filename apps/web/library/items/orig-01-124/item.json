@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-124",
+  "n": 568,
+  "name": "Menu freshness line",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "menu-freshness-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "last-updated timestamp",
+      "stale content notice",
+      "Intl.RelativeTimeFormat"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu page that needs to say plainly when its prices were last checked.",
+  "changes": []
+}

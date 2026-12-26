@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-118",
+  "n": 562,
+  "name": "Justified photo rows",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "justified-photo-rows.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "justified image layout",
+      "aspect-ratio arithmetic"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Presenting a small restaurant photo set in neat edge-to-edge rows without cropping caused by the layout.",
+  "changes": []
+}

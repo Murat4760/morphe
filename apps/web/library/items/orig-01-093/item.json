@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-093",
+  "n": 537,
+  "name": "Table ready reply",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "table-ready-reply.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["quick reply buttons", "two-step confirmation"]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking status card that lets guests answer when their table becomes ready.",
+  "changes": []
+}

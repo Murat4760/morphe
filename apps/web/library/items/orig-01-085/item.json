@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-085",
+  "n": 529,
+  "name": "Most ordered chart",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["menu", "reviews"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "most-ordered-chart.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "ranking chart",
+      "FLIP animation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact weekly dish ranking where the change since last week matters as much as the order.",
+  "changes": []
+}

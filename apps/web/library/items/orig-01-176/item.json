@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-176",
+  "n": 631,
+  "name": "Chairs-up closed page",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["wrapper", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "chairs-up.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "maintenance page",
+      "SVG scene animation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant closed page that explains the break while keeping the reopening date and phone contact visible.",
+  "changes": []
+}

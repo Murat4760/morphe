@@ -1,0 +1,29 @@
+{
+  "id": "UI-11-044",
+  "n": 634,
+  "name": "Labelled photo cursor",
+  "kit": "UI-11",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/pointer.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A dish or dining-room photo that reveals a small label under a desktop pointer.",
+  "changes": [
+    "Position the pointer absolutely inside its parent instead of fixed at viewport coordinates.",
+    "Use Pointer Events, restrict activation and cursor hiding to fine mouse or pen pointers, and restore parent cursor and position styles on cleanup.",
+    "Give static parents relative positioning while the pointer is mounted so the label stays inside the intended component.",
+    "Add an optional prop-driven demo point so previews can demonstrate the label without synthetic pointer events.",
+    "Apply demo points directly when the pointer first appears and allow demos to disable the entrance animation for reduced-motion stills."
+  ]
+}

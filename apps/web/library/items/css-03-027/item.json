@@ -1,0 +1,29 @@
+{
+  "id": "CSS-03-027",
+  "n": 617,
+  "name": "Geared city clocks",
+  "kit": "CSS-03",
+  "category": "info",
+  "slots": ["location", "booking"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "gear-world-clock.js", "gear-world-clock.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/gear-world-clock/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a restaurant booking desk and a guest city moving together while a call time is chosen.",
+  "changes": [
+    "Mounted the upstream gear SVG structure in React, with city names and home-city-relative minute offsets supplied as props and alternating idlers generated in the same markup pattern.",
+    "Dynamically import the upstream browser engine only on the client and cancel its animations on unmount.",
+    "Exposed setup beside format on window.GearWorldClock and added an empty module export so each mounted React copy can initialise without relying on one document scan.",
+    "Added an idempotence marker to the upstream setup so React Strict Mode cannot attach duplicate keyboard and pointer listeners.",
+    "Made scripted reduced-motion checks preview-aware, so explicit Play in a library preview animates while standalone reduced motion still jumps to the final time.",
+    "Copied the pattern stylesheet and wrote its reduced-motion transition reset as a longhand; demo colours and the local easing token are supplied on the component.",
+    "The demo shows two cities at 280px with invented restaurant booking copy and no upstream meeting-planner content or eyebrow."
+  ]
+}

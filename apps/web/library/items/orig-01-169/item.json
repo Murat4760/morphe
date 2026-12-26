@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-169",
+  "n": 613,
+  "name": "Permission primer",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["location", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "permission-primer.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "permission priming",
+      "Permissions API states"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Explaining the value of location access while keeping the manual route and blocked state clear.",
+  "changes": []
+}

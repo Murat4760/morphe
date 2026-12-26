@@ -1,0 +1,44 @@
+{
+  "id": "ANIM-12-001",
+  "n": 712,
+  "name": "Burger toggle set",
+  "kit": "ANIM-12",
+  "category": "nav",
+  "slots": [
+    "nav",
+    "button"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "burger-toggle-set.css",
+    "Burger.tsx",
+    "Spin.tsx",
+    "Squash.tsx",
+    "Twirl.tsx",
+    "Slant.tsx",
+    "Squeeze.tsx",
+    "Turn.tsx",
+    "Sling.tsx",
+    "Cross.tsx",
+    "index.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/cyntler/hamburger-react",
+    "commit": "4e01b8669d1a497d1970480c8f40a0a9e4557cd3",
+    "path": "src/Spin.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Choosing a compact animated menu button for restaurant navigation or ordering panels.",
+  "changes": [
+    "Copied the eight requested toggle variants plus Burger.tsx and the type/export barrel from upstream.",
+    "Trimmed index.ts to the eight copied variants and removed the default Tilt export.",
+    "Replaced each upstream div with button role by a real button element, giving native Enter and Space activation and a 48px target.",
+    "Removed upstream data-testid attributes and Enter-only keyup handlers.",
+    "Added the grid wrapper, labels, responsive sizing, reduced-motion duration handling and preview-only reduced-motion restoration.",
+    "Changed the upstream onToggle callback return type from any to void to satisfy this repository\u2019s lint rule; runtime behavior is unchanged."
+  ]
+}

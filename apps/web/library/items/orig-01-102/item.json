@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-102",
+  "n": 546,
+  "name": "Bill splitter",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "bill-splitter.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "bill splitting",
+      "integer cent arithmetic"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A group booking or ordering page that needs transparent per-guest amounts.",
+  "changes": []
+}

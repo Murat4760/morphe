@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-172",
+  "n": 624,
+  "name": "Can I bring it?",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "can-i-bring-it.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "autocomplete combobox",
+      "house rules list"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Answering common guest questions about what may be brought to a meal without inventing rules for unknown items.",
+  "changes": []
+}

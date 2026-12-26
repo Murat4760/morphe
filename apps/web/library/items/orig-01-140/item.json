@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-140",
+  "n": 584,
+  "name": "Lead time planner",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "lead-time-planner.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "backward scheduling",
+      "timeline markers"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing guests the latest day to order cakes, trays or bread before a chosen event date.",
+  "changes": []
+}

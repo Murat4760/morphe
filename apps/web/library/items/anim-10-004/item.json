@@ -1,0 +1,40 @@
+{
+  "id": "ANIM-10-004",
+  "n": 696,
+  "name": "Account menu icons",
+  "kit": "ANIM-10",
+  "category": "nav",
+  "slots": [
+    "nav"
+  ],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "use-preview-reduced-motion.ts",
+    "user-settings-0-1-icon.tsx",
+    "user-add-0-1-icon.tsx",
+    "bookmark-icon.tsx",
+    "heart-icon.tsx",
+    "settings-0-1-icon.tsx",
+    "lock-password-icon.tsx",
+    "notebook-0-1-icon.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Avijit07x/animateicons",
+    "commit": "06faab6a218c9d730862528989834a9e2cb867b4",
+    "path": "icons/huge/user-circle-icon.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "A compact guest account menu where each action has a small animated icon.",
+  "changes": [
+    "Added the AnimateIcons and Hugeicons copyright and permission notices to the copied files.",
+    "Copied the sibling account, save, settings, sign-in and notes icon modules and re-exported them from component.tsx so the set resolves as one item.",
+    "Typed forwarded mouse events as required React mouse events instead of using upstream `any` casts.",
+    "Made the reduced-motion gate aware of the library preview so explicit Play can animate while standalone reduced-motion use stays still."
+  ]
+}

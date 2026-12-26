@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-142",
+  "n": 586,
+  "name": "Quote validity card",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "quote-validity-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "quote expiry date",
+      "document status states"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a catering or service quote total, its expiry date and the clearest next action.",
+  "changes": []
+}

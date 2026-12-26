@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-170",
+  "n": 614,
+  "name": "Put-it-right promise",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["wrapper", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "put-it-right-promise.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "service recovery steps",
+      "WAI-ARIA tabs pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Stating plainly who to tell and how quickly the house will act when a dish, wait or bill goes wrong.",
+  "changes": []
+}

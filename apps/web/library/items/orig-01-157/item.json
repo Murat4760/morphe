@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-157",
+  "n": 601,
+  "name": "Story length switch",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "story-length-switch.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "layered story length",
+      "reading time estimate"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant story section where guests can choose the depth they want without losing their place on the page.",
+  "changes": []
+}

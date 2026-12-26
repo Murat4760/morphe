@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-122",
+  "n": 566,
+  "name": "Service duration builder",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "service-duration-builder.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "duration-based scheduling",
+      "interval fitting"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing which appointment gaps truly fit once a guest combines services with different durations.",
+  "changes": []
+}

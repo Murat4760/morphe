@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-132",
+  "n": 576,
+  "name": "Scores by source table",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "scores-by-source-table.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["sortable table", "weighted average"]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact proof table that compares review scores across generic sources without naming a venue.",
+  "changes": []
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-074",
+  "n": 518,
+  "name": "Poster stack heading",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "poster-stack-heading.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "wood-type poster setting",
+      "fit text to container",
+      "ResizeObserver"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Setting a short restaurant announcement as a compact poster-style heading.",
+  "changes": []
+}

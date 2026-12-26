@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-144",
+  "n": 588,
+  "name": "Returning guest dots",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "returning-guest-dots.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "waffle chart",
+      "natural frequency wording"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a small guest-return sample as a clear count rather than a bare percentage.",
+  "changes": []
+}

@@ -1,0 +1,243 @@
+.kuc {
+  container-type: inline-size;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: hidden;
+  padding: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.kuc-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8cqw;
+  padding: 1.7cqw;
+}
+
+.kuc *,
+.kuc *::before,
+.kuc *::after {
+  box-sizing: inherit;
+}
+
+.kuc-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2cqw;
+  min-height: 4.4cqw;
+}
+
+.kuc-heading p {
+  margin: 0;
+}
+
+.kuc-title {
+  font-family: var(--font-display);
+  font-size: 4.4cqw;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.kuc-unit-note {
+  color: var(--color-steel);
+  font-size: 3.1cqw;
+  font-weight: 650;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.kuc-controls {
+  display: grid;
+  grid-template-columns: 0.82fr 0.78fr 1.08fr;
+  gap: 1cqw;
+}
+
+.kuc-field {
+  min-width: 0;
+}
+
+.kuc-field label {
+  display: block;
+  margin: 0 0 0.45cqw;
+  color: var(--color-steel);
+  font-size: 3.5cqw;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.kuc-field input,
+.kuc-field select {
+  width: 100%;
+  min-width: 0;
+  height: 14cqw;
+  min-height: 44px;
+  margin: 0;
+  border: 1px solid var(--color-rail);
+  border-radius: 2.5cqw;
+  padding: 0 2.4cqw;
+  background: var(--color-white);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 4cqw;
+  font-weight: 700;
+  line-height: 1;
+  outline: none;
+  appearance: none;
+}
+
+.kuc-field select {
+  padding-inline-end: 4.5cqw;
+  background-image: linear-gradient(45deg, transparent 50%, var(--color-steel) 50%), linear-gradient(135deg, var(--color-steel) 50%, transparent 50%);
+  background-position: calc(100% - 2.5cqw) 55%, calc(100% - 1.65cqw) 55%;
+  background-size: 0.85cqw 0.85cqw;
+  background-repeat: no-repeat;
+}
+
+.kuc-field input:focus-visible,
+.kuc-field select:focus-visible {
+  border-color: var(--color-ink);
+  box-shadow: 0 0 0 2px var(--color-plate);
+}
+
+.kuc-field input[aria-invalid="true"] {
+  border-color: var(--color-ink);
+  box-shadow: inset 0 0 0 1px var(--color-ink);
+}
+
+.kuc-error {
+  margin: -0.2cqw 0 0;
+  color: var(--color-ink);
+  font-size: 2.8cqw;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.kuc-result-row {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 22cqw 1fr;
+  align-items: center;
+  gap: 1.8cqw;
+  border: 1px solid var(--color-rail);
+  border-radius: 2.5cqw;
+  padding: 1cqw 1.5cqw;
+  background: var(--color-paper);
+}
+
+.kuc-balance {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  overflow: visible;
+}
+
+.kuc-stand,
+.kuc-base,
+.kuc-metal,
+.kuc-pan {
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.kuc-stand,
+.kuc-base {
+  stroke-width: 3;
+}
+
+.kuc-metal {
+  stroke-width: 2.8;
+}
+
+.kuc-pan {
+  stroke-width: 2.4;
+}
+
+.kuc-pivot {
+  fill: var(--color-plate);
+  stroke: var(--color-ink);
+  stroke-width: 1.4;
+}
+
+.kuc-beam {
+  transform-box: view-box;
+  transform-origin: 50% 34%;
+  animation-duration: 950ms;
+  animation-timing-function: cubic-bezier(0.25, 0.9, 0.3, 1);
+  animation-fill-mode: both;
+  animation-iteration-count: 1;
+  will-change: transform;
+}
+
+.kuc-balance[data-tilt="left"] .kuc-beam {
+  animation-name: kuc-settle-left;
+}
+
+.kuc-balance[data-tilt="right"] .kuc-beam {
+  animation-name: kuc-settle-right;
+}
+
+.kuc[data-motion="still"] .kuc-beam {
+  animation-name: none;
+  transform: rotate(0deg);
+}
+
+.kuc-results {
+  min-width: 0;
+}
+
+.kuc-results p {
+  margin: 0;
+}
+
+.kuc-equation {
+  font-size: 3.8cqw;
+  font-weight: 650;
+  line-height: 1.13;
+}
+
+.kuc-equation strong {
+  font-family: var(--font-display);
+  font-size: 4.8cqw;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.kuc-for {
+  margin-top: 0.35cqw !important;
+  color: var(--color-steel);
+  font-size: 3.2cqw;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.kuc-rounding {
+  margin-top: 0.6cqw !important;
+  color: var(--color-steel);
+  font-size: 2.8cqw;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+@keyframes kuc-settle-left {
+  0% { transform: rotate(-7deg); }
+  42% { transform: rotate(2deg); }
+  68% { transform: rotate(-0.55deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes kuc-settle-right {
+  0% { transform: rotate(7deg); }
+  42% { transform: rotate(-2deg); }
+  68% { transform: rotate(0.55deg); }
+  100% { transform: rotate(0deg); }
+}

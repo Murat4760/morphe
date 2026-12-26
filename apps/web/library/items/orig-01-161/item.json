@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-161",
+  "n": 605,
+  "name": "Review starter prompts",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "review-starter-prompts.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "writing prompts",
+      "Clipboard API"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Helping guests start an honest review without suggesting praise, a score or a destination.",
+  "changes": []
+}

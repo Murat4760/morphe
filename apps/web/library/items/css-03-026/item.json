@@ -1,0 +1,28 @@
+{
+  "id": "CSS-03-026",
+  "n": 615,
+  "name": "Flipping dish filter",
+  "kit": "CSS-03",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "tile-filter-flip.js", "tile-filter-flip.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/tile-filter-flip/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A small menu or gallery grid whose filtered dishes should visibly turn over from the chip that changed them.",
+  "changes": [
+    "Mounted the upstream tile markup in React and dynamically import the upstream browser engine only on the client, cancelling its animations when the component unmounts.",
+    "Exposed the upstream setup function as window.TileFilterFlip.setup and added an empty module export so React can initialise each mounted grid without rescanning the document.",
+    "Read the spring easing custom property from the grid instead of the document root so the item can carry the kit token locally.",
+    "Made the reduced-motion instant swap preview-aware, so a library preview started with explicit Play still performs the turn while standalone reduced motion stays instant.",
+    "Copied the pattern stylesheet, changed its reduced-motion animation reset to the animation-name longhand and redeclared the kit spring easing token, including its linear() enhancement.",
+    "The demo uses six invented dish cards with local photos, three filter chips and a status line; none of the upstream architecture studio content is carried over."
+  ]
+}

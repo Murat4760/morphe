@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-109",
+  "n": 553,
+  "name": "Rating trend line",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "rating-trend-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "annotated line chart",
+      "accessible chart with data table"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a year of sample review scores with an accessible month-by-month reading.",
+  "changes": []
+}

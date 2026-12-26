@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-092",
+  "n": 536,
+  "name": "Leave-out ingredients",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "leave-out-ingredients.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["inline toggle buttons", "order modifiers"]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu item where guests can remove ingredients and see the kitchen note update immediately.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-146",
+  "n": 590,
+  "name": "Pencilled menu correction",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "pencilled-menu-correction.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "proofreading marks",
+      "HTML del and ins elements"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a small menu change in a human, printed-menu way without hiding the correction.",
+  "changes": []
+}

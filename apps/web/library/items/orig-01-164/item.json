@@ -1,0 +1,26 @@
+{
+  "id": "ORIG-01-164",
+  "n": 608,
+  "name": "Bottle label turn",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["menu", "gallery"],
+  "trigger": "click",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "@types/three": "^0.187.0",
+    "three": "^0.187.0"
+  },
+  "files": ["component.tsx", "bottle-label-turn.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "lathe geometry",
+      "canvas texture label"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing both sides of a bottle label on a drinks menu while keeping the label copy available as text.",
+  "changes": []
+}

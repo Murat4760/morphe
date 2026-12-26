@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-088",
+  "n": 532,
+  "name": "Leaf shade",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "loop",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "leaf-shade.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "patterned stage lighting (gobo)",
+      "transform-only animation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Giving a plain restaurant hero or menu wall the calm feel of afternoon shade without a photo.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-103",
+  "n": 547,
+  "name": "Annotated sample bill",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["menu", "wrapper"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "annotated-sample-bill.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "annotated document",
+      "aria-describedby"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Explaining service, cover, tax and tip lines before a guest reaches the bill.",
+  "changes": []
+}

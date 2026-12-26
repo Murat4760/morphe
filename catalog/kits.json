@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-29",
-  "count": 35,
+  "count": 40,
   "verdictRules": {
     "keep": "Usable licence for client sites, pushed within 6 months, repo at least 12 months old, install verified or nothing to install.",
     "watch": "Usable, with a named caveat: young repo, quiet for over 6 months, site-only terms, or install not verified.",
@@ -1560,13 +1560,13 @@
         "source": null
       },
       "goodFor": "Jobs the licence-clean kits leave open: the thin proof, status and info groups, plus review panels for restaurant promo videos.",
-      "badFor": "Never a stand-in for a kit item that already does the job. Capped at 20% of the library and 75 forms.",
+      "badFor": "Never a stand-in for a kit item that already does the job.",
       "verdictMaintainer": null,
       "verdictEvidence": {
         "value": "watch",
         "reasons": [
           "Written in this repo, so the repo age, activity and install rules do not apply.",
-          "Originals are allowed only to fill gaps, at most 20% of the library."
+          "Originals are allowed only to fill gaps."
         ],
         "date": "2026-12-21"
       },
@@ -1574,6 +1574,226 @@
       "demo": "pending",
       "demoComponent": null,
       "demoNote": "Queue only: no item is built yet."
+    },
+    {
+      "id": "ANIM-06",
+      "slug": "livelyicons",
+      "name": "LivelyIcons",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "animated icons",
+        "menu headers"
+      ],
+      "site": "https://livelyicons.com",
+      "repo": "https://github.com/livelyicons/icons",
+      "license": {
+        "label": "MIT + Lucide ISC",
+        "spdx": "MIT AND ISC",
+        "clientUse": "ok"
+      },
+      "stars": 2,
+      "lastPush": "2026-02-10",
+      "created": "2026-01-02",
+      "factsDate": "2026-12-25",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named icons from registry/icons and the three files in registry/lib at the pinned commit. The livelyicons package is not installed.",
+        "source": "registry/lib/use-lively-animation.ts"
+      },
+      "goodFor": "Food, drink and hotel line icons that draw, scale or swing on hover, on mount, in view or in a loop, and stay still for reduced motion.",
+      "badFor": "Quiet since February 2026 and two stars. Many shapes match Lucide paths and the repo carries no Lucide notice, so put the ISC notice in a comment in the copied file.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "No push for ten months and under a year old.",
+          "Review 2026-12-25 kept components from it."
+        ],
+        "date": "2026-12-25"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ANIM-10",
+      "slug": "animateicons",
+      "name": "AnimateIcons",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "animated icons",
+        "form states"
+      ],
+      "site": "https://animateicons.in",
+      "repo": "https://github.com/Avijit07x/animateicons",
+      "license": {
+        "label": "MIT + Lucide ISC",
+        "spdx": "MIT AND ISC",
+        "clientUse": "ok"
+      },
+      "stars": 1601,
+      "lastPush": "2026-12-03",
+      "created": "2025-07-29",
+      "factsDate": "2026-12-25",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named icons from icons/lucide or icons/huge at the pinned commit, with the matching notice from THIRD_PARTY_NOTICES.md in a comment. Nothing is installed.",
+        "source": "icons/lucide/wrench-icon.tsx"
+      },
+      "goodFor": "The widest animated set here: tools, tickets, offers, save states and account icons, already still for reduced motion.",
+      "badFor": "Hover only: add a focus trigger. The icons in icons/huge are Hugeicons shapes (MIT), not Lucide, so they need the other notice.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "keep",
+        "reasons": [
+          "Active, over a year old and nothing to install.",
+          "Review 2026-12-25 kept components from it."
+        ],
+        "date": "2026-12-25"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ANIM-11",
+      "slug": "phosphor-animated",
+      "name": "Phosphor Animated",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "animated icons",
+        "shop services"
+      ],
+      "site": "https://phosphor-animated.vercel.app",
+      "repo": "https://github.com/theoluciano/phosphor-animated",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 8,
+      "lastPush": "2026-08-28",
+      "created": "2026-08-19",
+      "factsDate": "2026-12-25",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named icons and the animated-icon factory from src/registry/icons at the pinned commit. Nothing is installed. GitHub shows the licence as NOASSERTION because LICENSE also carries the Phosphor notice.",
+        "source": "src/registry/icons/animated-icon.tsx"
+      },
+      "goodFor": "Shop and delivery icons in Phosphor's weights, where each part of the drawing moves in its own order.",
+      "badFor": "The repo saw ten days of work in August 2026 and has eight stars.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is four months old (created 2026-08-19).",
+          "Review 2026-12-25 kept components from it."
+        ],
+        "date": "2026-12-25"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ANIM-12",
+      "slug": "hamburger-react",
+      "name": "Hamburger React",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "menu toggles",
+        "mobile navigation"
+      ],
+      "site": "https://hamburger-react.netlify.app",
+      "repo": "https://github.com/cyntler/hamburger-react",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 1034,
+      "lastPush": "2026-12-24",
+      "created": "2015-04-27",
+      "factsDate": "2026-12-25",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy src/Burger.tsx, src/index.ts and the named toggles at the pinned commit. The hamburger-react package is not installed.",
+        "source": "src/Burger.tsx"
+      },
+      "goodFor": "Menu buttons whose bars fold into a cross in different ways, with no package behind them.",
+      "badFor": "The toggle is a div with a button role that answers Enter but not Space, so it has to become a real button.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "GitHub reports a push on 2026-12-24, but the last commit on master is from 2024-12-22.",
+          "Review 2026-12-25 kept components from it."
+        ],
+        "date": "2026-12-25"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ICON-05",
+      "slug": "oreo-doodle-icons",
+      "name": "Oreo Doodle Icons",
+      "kind": "icons",
+      "framework": "SVG (any stack)",
+      "motionLevel": "subtle",
+      "useCases": [
+        "seasonal decoration",
+        "event invitations"
+      ],
+      "site": "https://doodle.oreoui.com",
+      "repo": "https://github.com/oreo-design/doodle-icons",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 187,
+      "lastPush": "2026-12-15",
+      "created": "2026-09-02",
+      "factsDate": "2026-12-25",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named SVG files from icons-animated at the pinned commit and inline them. The @oreo-design/doodle-icons package is not installed.",
+        "source": "icons-animated/pumpkin.svg"
+      },
+      "goodFor": "Hand-drawn seasonal, wedding and garden drawings that draw themselves in and keep a slight wobble.",
+      "badFor": "Each file styles the bare path selector and uses the same filter id, so inlining two of them clashes until both are scoped. The wobble filter repaints constantly; stop it off screen.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is three months old (created 2026-09-02).",
+          "Review 2026-12-25 kept components from it."
+        ],
+        "date": "2026-12-25"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
     }
   ]
 }

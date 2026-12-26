@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-165",
+  "n": 609,
+  "name": "Woven border band",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "woven-border-band.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "flat-weave textile borders",
+      "stitch grid to SVG"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Adding a quiet woven top or bottom edge to a section without animation or accessible noise.",
+  "changes": []
+}

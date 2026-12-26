@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-098",
+  "n": 542,
+  "name": "House milestones rail",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["text", "wrapper"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "house-milestones-rail.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "horizontal timeline",
+      "CSS scroll snap"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact restaurant story rail where guests can move through dated milestones with photos.",
+  "changes": []
+}

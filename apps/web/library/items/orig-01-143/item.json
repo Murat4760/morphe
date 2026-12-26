@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-143",
+  "n": 587,
+  "name": "Folding footer columns",
+  "kit": "ORIG-01",
+  "category": "nav",
+  "slots": ["footer", "nav"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "folding-footer-columns.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "responsive footer accordion",
+      "container queries"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant footer that keeps link groups open on wide pages and folds them neatly in narrow spaces.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-150",
+  "n": 594,
+  "name": "Promised and actual times",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "promised-actual-times.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "dumbbell chart",
+      "on-time performance"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing whether pickup orders were ready by the promised time.",
+  "changes": []
+}

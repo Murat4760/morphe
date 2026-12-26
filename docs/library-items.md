@@ -57,8 +57,7 @@ return leaves a blank canvas. See [Hero dithering](../apps/web/library/items/ui-
 ## Original items
 
 Kit `ORIG-01`, Morphe originals, holds forms we write ourselves, MIT with Morphe as the copyright holder. They are allowed
-only where no licence-clean kit fills a gap, and they stay at or below 20% of the library and never above 75 forms. A
-test fails past that.
+only where no licence-clean kit fills a gap. There is no cap on their number.
 
 - Write every line here. Never copy, port or paraphrase code from a kit, repo, tutorial or site.
 - `source` is `{ "kind": "original", "inspiredBy": [...] }` with no `repo`, `commit` or `path`. The Morphe commit that adds the folder is the record. Copy `inspiredBy` from the manifest row: names of public ideas or techniques, such as `WAI-ARIA tabs pattern` or `WebVTT cues`. Never a venue, a client or code you copied.

@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-173",
+  "n": 627,
+  "name": "Table wishes ranker",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "table-wishes-ranker.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "ranked choice list",
+      "FLIP layout animation",
+      "keyboard reordering"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests rank seating requests during booking without promising a particular table.",
+  "changes": []
+}

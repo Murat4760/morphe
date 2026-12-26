@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-117",
+  "n": 561,
+  "name": "Ordering paused panel",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu", "booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "ordering-paused-panel.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "service pause state",
+      "graceful degradation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Keeping a menu readable while online ordering is paused and giving guests a clear phone route.",
+  "changes": []
+}

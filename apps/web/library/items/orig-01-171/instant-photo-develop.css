@@ -1,0 +1,199 @@
+.instant-photo-develop,
+.instant-photo-develop * {
+  box-sizing: border-box;
+}
+
+.instant-photo-develop {
+  position: relative;
+  width: 100%;
+  padding-top: 0.42em;
+  color: var(--color-ink, #14181a);
+  font-size: 1em;
+  line-height: 1.2;
+}
+
+.instant-photo-develop__slot {
+  position: relative;
+  z-index: 4;
+  width: 106%;
+  height: 0.72em;
+  margin-inline: -3%;
+  overflow: hidden;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--color-ink, #14181a), var(--color-steel, #5c666b) 55%, var(--color-ink, #14181a));
+  box-shadow: 0 0.16em 0.35em rgb(20 24 26 / 0.24);
+}
+
+.instant-photo-develop__slot span {
+  position: absolute;
+  inset: 0.18em 0.55em auto;
+  height: 0.16em;
+  border-radius: inherit;
+  background: rgb(238 240 236 / 0.28);
+}
+
+.instant-photo-develop__print {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin: -0.16em 0 0;
+  padding: 0.45em 0.45em 0;
+  border: 1px solid rgb(20 24 26 / 0.16);
+  border-radius: 0.18em;
+  background: var(--color-white, #fff);
+  box-shadow: 0 0.5em 1em rgb(20 24 26 / 0.18), 0 0.08em 0.16em rgb(20 24 26 / 0.18);
+  transform-origin: 50% 0;
+}
+
+.instant-photo-develop[data-motion="full"][data-started] .instant-photo-develop__print {
+  animation-name: instant-photo-print-slide;
+  animation-duration: 1050ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.instant-photo-develop__print.is-shaking {
+  animation-name: instant-photo-shake;
+  animation-duration: 500ms;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.instant-photo-develop__photo-frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.08em;
+  background: var(--color-steel, #5c666b);
+  aspect-ratio: 4 / 3;
+}
+
+.instant-photo-develop__photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(1) saturate(0.32) contrast(0.78) brightness(0.9);
+}
+
+.instant-photo-develop[data-motion="full"][data-started] .instant-photo-develop__photo {
+  animation-name: instant-photo-develop-filter;
+  animation-duration: var(--develop-ms, 4000ms);
+  animation-delay: 430ms;
+  animation-timing-function: linear;
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.instant-photo-develop[data-developed] .instant-photo-develop__photo,
+.instant-photo-develop[data-motion="reduced"] .instant-photo-develop__photo {
+  filter: sepia(0) saturate(1) contrast(1) brightness(1);
+}
+
+.instant-photo-develop[data-motion="reduced"] .instant-photo-develop__print,
+.instant-photo-develop[data-motion="reduced"] .instant-photo-develop__photo {
+  animation-name: none;
+}
+
+.instant-photo-develop__caption {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  min-height: 44px;
+  gap: 0.35em;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.72em;
+  font-weight: 700;
+}
+
+.instant-photo-develop__caption span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.instant-photo-develop__caption button {
+  min-width: 44px;
+  min-height: 44px;
+  margin: 0 -0.45em 0 0;
+  padding: 0.2em 0.5em;
+  border: 0;
+  border-left: 1px solid var(--color-rail, #c9cec8);
+  background: transparent;
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  line-height: 1.1;
+  transition: background-color 140ms ease-out, color 140ms ease-out;
+}
+
+.instant-photo-develop__caption button:hover:not(:disabled) {
+  background: var(--color-paper, #eef0ec);
+}
+
+.instant-photo-develop__caption button:active:not(:disabled) {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.instant-photo-develop__caption button:disabled {
+  color: var(--color-steel, #5c666b);
+  cursor: default;
+}
+
+.instant-photo-develop__sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@keyframes instant-photo-print-slide {
+  0% {
+    clip-path: inset(0 0 96% 0);
+    transform: translateY(-14%);
+  }
+  72% {
+    clip-path: inset(0 0 10% 0);
+    transform: translateY(-2%);
+  }
+  100% {
+    clip-path: inset(0 0 0 0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes instant-photo-develop-filter {
+  0% {
+    filter: sepia(1) saturate(0.32) contrast(0.78) brightness(0.9);
+  }
+  58% {
+    filter: sepia(0.72) saturate(0.58) contrast(0.86) brightness(0.96);
+  }
+  100% {
+    filter: sepia(0) saturate(1) contrast(1) brightness(1);
+  }
+}
+
+@keyframes instant-photo-shake {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  22% {
+    transform: translateY(0.5%) rotate(-2.2deg);
+  }
+  48% {
+    transform: translateY(-0.5%) rotate(1.8deg);
+  }
+  74% {
+    transform: translateY(0.2%) rotate(-0.9deg);
+  }
+}

@@ -1,0 +1,112 @@
+@property --tdw-top {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #eef0ec;
+}
+
+@property --tdw-middle {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #eef0ec;
+}
+
+@property --tdw-bottom {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #eef0ec;
+}
+
+@property --tdw-glow {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #f0c986;
+}
+
+.tdw,
+.tdw * {
+  box-sizing: border-box;
+}
+
+.tdw {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 2%;
+  background: linear-gradient(180deg, var(--tdw-top) 0%, var(--tdw-middle) 54%, var(--tdw-bottom) 100%);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+  transition-property: --tdw-top, --tdw-middle, --tdw-bottom, --tdw-glow;
+  transition-duration: 680ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.tdw[data-motion="reduced"] {
+  transition-duration: 0ms;
+}
+
+.tdw[data-tone="light"] {
+  color: var(--color-paper, #eef0ec);
+}
+
+.tdw-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 76% 22%, var(--tdw-glow) 0%, transparent 30%);
+  opacity: 0.38;
+  pointer-events: none;
+}
+
+.tdw-copy {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  max-width: 74cqw;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 3cqw;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+  border-radius: 1.4cqw;
+  background: color-mix(in srgb, var(--color-paper, #eef0ec) 88%, transparent);
+  color: var(--color-ink, #14181a);
+}
+
+.tdw[data-tone="light"] .tdw-copy {
+  background: color-mix(in srgb, var(--color-ink, #14181a) 88%, transparent);
+  color: var(--color-paper, #eef0ec);
+}
+
+.tdw-copy p,
+.tdw-copy h2 {
+  margin: 0;
+}
+
+.tdw-kicker {
+  color: currentColor;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.75cqw;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  opacity: 0.76;
+  text-transform: uppercase;
+}
+
+.tdw-copy h2 {
+  margin-top: 0.8cqw;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 5.8cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+.tdw-detail {
+  margin-top: 1cqw !important;
+  font-size: 3.25cqw;
+  font-weight: 650;
+  line-height: 1.2;
+  opacity: 0.86;
+}

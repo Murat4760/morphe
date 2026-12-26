@@ -1,0 +1,124 @@
+.hip {
+  container-type: inline-size;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.hip *,
+.hip *::before,
+.hip *::after {
+  box-sizing: border-box;
+}
+
+.hip-headline {
+  max-width: 100%;
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: var(--hip-size, 8cqw);
+  font-weight: 820;
+  letter-spacing: -0.04em;
+  line-height: 1.04;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.hip-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(0.18em);
+  animation-name: hip-word-in;
+  animation-delay: var(--hip-delay, 0ms);
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.hip-photo {
+  display: inline-flex;
+  width: var(--hip-photo-width, 1.72em);
+  height: 0.72em;
+  align-items: stretch;
+  justify-content: stretch;
+  margin: 0 0.07em;
+  overflow: hidden;
+  border: 0.035em solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  background: var(--color-rail, #c9cec8);
+  opacity: 0;
+  transform: scaleX(0.12) scaleY(0.78);
+  transform-origin: center;
+  vertical-align: -0.07em;
+  animation-name: hip-photo-open;
+  animation-delay: var(--hip-delay, 120ms);
+  animation-duration: 540ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.hip-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+
+@container (max-width: 20rem) {
+  .hip-photo[data-drop-compact="true"] {
+    display: none;
+  }
+}
+
+@keyframes hip-word-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.18em);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hip-photo-open {
+  0% {
+    opacity: 0;
+    transform: scaleX(0.12) scaleY(0.78);
+  }
+  45% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1) scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hip-word,
+  .hip-photo {
+    opacity: 1;
+    transform: none;
+    animation-name: none;
+  }
+
+  [data-preview-item] .hip-word {
+    animation-name: hip-word-in !important;
+    animation-duration: 420ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+
+  [data-preview-item] .hip-photo {
+    animation-name: hip-photo-open !important;
+    animation-duration: 540ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-136",
+  "n": 580,
+  "name": "Changed basket notice",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu", "booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "changed-basket-notice.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "cart price change notice",
+      "before and after diff"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Warning returning guests when saved restaurant basket prices or dishes have changed.",
+  "changes": []
+}

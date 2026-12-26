@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-110",
+  "n": 554,
+  "name": "Season open strip",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "season-open-strip.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "year strip calendar",
+      "seasonal opening"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing a restaurant's seasonal opening pattern and where today falls in the year.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-126",
+  "n": 570,
+  "name": "Filled comment card",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "filled-comment-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "paper comment card",
+      "SVG stroke drawing"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A proof section that wants one clearly marked sample of guest feedback without inventing a reviewer.",
+  "changes": []
+}

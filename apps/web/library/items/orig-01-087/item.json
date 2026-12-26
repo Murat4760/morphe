@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-087",
+  "n": 531,
+  "name": "Contact reason router",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["footer", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "contact-reason-router.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "contact triage",
+      "progressive disclosure"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Routing guests to the right contact channel without showing every inbox and phone number at once.",
+  "changes": []
+}

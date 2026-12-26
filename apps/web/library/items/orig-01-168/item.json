@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-168",
+  "n": 612,
+  "name": "Dress code scale",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["booking", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dress-code-scale.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "labelled scale",
+      "radio group pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing guests where the house sits on dress, from relaxed lunch clothes to a sharper dinner look.",
+  "changes": []
+}

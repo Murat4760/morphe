@@ -1,0 +1,204 @@
+.pwp {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.pwp *,
+.pwp *::before,
+.pwp *::after {
+  box-sizing: border-box;
+}
+
+.pwp-card {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  grid-template-rows: auto minmax(0, 1fr);
+  padding: 1.25cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.pwp-head {
+  display: flex;
+  min-width: 0;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1cqw;
+  padding: 0 0.2cqw 0.8cqw;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+}
+
+.pwp-head h2 {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.35cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1;
+  text-wrap: balance;
+}
+
+.pwp-head p {
+  max-width: 42%;
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.85cqw;
+  font-weight: 650;
+  line-height: 1.05;
+  text-align: right;
+}
+
+.pwp-list {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  gap: 0.55cqw;
+  margin: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0.75cqw 0.1cqw 0;
+  list-style: none;
+  scrollbar-width: thin;
+}
+
+.pwp-rule {
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1cqw;
+  background: var(--color-paper, #eef0ec);
+}
+
+.pwp-rule[data-open="true"] {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-white, #ffffff);
+}
+
+.pwp-toggle {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  min-height: 24px;
+  height: 8.7cqw;
+  align-items: center;
+  gap: 0.7cqw;
+  padding: 0 0.8cqw;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  text-align: left;
+  touch-action: manipulation;
+  transition-property: background-color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+}
+
+.pwp-toggle:hover {
+  background: rgba(20, 24, 26, 0.045);
+}
+
+.pwp-amount {
+  flex: none;
+  padding: 0.4cqw 0.55cqw;
+  border-radius: 0.55cqw;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  font-size: 3.1cqw;
+  font-weight: 850;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.pwp-plain {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  font-size: 3.45cqw;
+  font-weight: 750;
+  line-height: 1.08;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pwp-cue {
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.9cqw;
+  font-weight: 800;
+  line-height: 1;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.pwp-toggle[aria-expanded="true"] .pwp-cue {
+  color: var(--color-ink, #14181a);
+}
+
+.pwp-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition-property: grid-template-rows, opacity;
+  transition-duration: 240ms, 180ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease-out;
+}
+
+.pwp-rule[data-open="true"] .pwp-panel {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.pwp-panel-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.pwp-panel-inner p {
+  margin: 0;
+  padding: 0.65cqw 0.9cqw 0.8cqw;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  color: var(--color-steel, #5c666b);
+  font-size: 3.2cqw;
+  font-weight: 600;
+  line-height: 1.18;
+}
+
+.pwp-rule[data-cost="true"] .pwp-panel-inner p::first-letter {
+  font-weight: 800;
+}
+
+.pwp-empty {
+  margin: 0.8cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.5cqw;
+}
+
+.pwp button:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pwp-panel {
+    transition-property: none;
+  }
+
+  [data-preview-item] .pwp-panel {
+    transition-property: grid-template-rows, opacity !important;
+    transition-duration: 240ms, 180ms !important;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease-out !important;
+  }
+}

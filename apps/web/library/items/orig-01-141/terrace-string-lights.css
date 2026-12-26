@@ -1,0 +1,102 @@
+.tsl {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  background:
+    radial-gradient(circle at 18% 0%, rgba(255, 255, 255, 0.09), transparent 34%),
+    radial-gradient(circle at 82% 8%, rgba(255, 255, 255, 0.05), transparent 32%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(0, 0, 0, 0.3)),
+    var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.tsl *,
+.tsl *::before,
+.tsl *::after {
+  box-sizing: border-box;
+}
+
+.tsl__svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.tsl__wire {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 0.2;
+  opacity: 0.48;
+}
+
+.tsl__stem {
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 0.14;
+  opacity: 0.62;
+}
+
+.tsl__cap {
+  fill: currentColor;
+  opacity: 0.7;
+}
+
+.tsl__bulb {
+  animation-name: tsl-bulb-on;
+  animation-duration: 460ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+  animation-delay: var(--tsl-delay);
+  opacity: 0;
+}
+
+.tsl__halo {
+  fill: #fff0bd;
+  opacity: 0.16;
+}
+
+.tsl__aura {
+  fill: var(--color-white, #ffffff);
+  opacity: 0.24;
+}
+
+.tsl__core {
+  fill: var(--color-white, #ffffff);
+  opacity: 0.96;
+}
+
+
+@keyframes tsl-bulb-on {
+  0% {
+    opacity: 0;
+  }
+  55% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tsl__bulb:not([data-preview-item] *) {
+    animation-name: none !important;
+    opacity: 1 !important;
+  }
+
+  [data-preview-item] .tsl__bulb {
+    animation-name: tsl-bulb-on !important;
+    animation-duration: 460ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+    animation-iteration-count: 1 !important;
+    animation-fill-mode: both !important;
+  }
+}

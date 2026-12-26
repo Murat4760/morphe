@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-071",
+  "n": 515,
+  "name": "Reviews by occasion",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "reviews-by-occasion.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "review segmentation",
+      "radio group pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests compare sample review quotes by the kind of visit they planned.",
+  "changes": []
+}

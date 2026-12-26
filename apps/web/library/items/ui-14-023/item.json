@@ -1,0 +1,31 @@
+{
+  "id": "UI-14-023",
+  "n": 620,
+  "name": "Closure notice card",
+  "kit": "UI-14",
+  "category": "status",
+  "slots": ["wrapper", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/codse/animata",
+    "commit": "660e134586ae006371098520065be7d44bcf3293",
+    "path": "animata/card/notice-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A short closure or service interruption notice that a visitor can acknowledge without leaving the page.",
+  "changes": [
+    "Make the inner switch the real button with aria-pressed instead of putting a large clickable button around the whole card.",
+    "Replace the fixed w-72 width with a container-filling width and add a className prop for host sizing.",
+    "Convert the padding, icon, typography and switch dimensions to container query units so the card scales inside library previews.",
+    "Expose a state-specific aria-label on the switch so the visually hidden inactive label is not included in the accessible name.",
+    "Add optional controlled accepted state, default state, acceptedText and change callback so demos and hosts can drive the acknowledgement without synthetic clicks.",
+    "Replace the hard-coded light and dark green utilities with local notice green tokens that stay legible in the library specimen theme.",
+    "Mark decorative icons aria-hidden and add an explicit focus-visible outline."
+  ]
+}

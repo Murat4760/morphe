@@ -1,0 +1,253 @@
+.lio {
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.lio * {
+  box-sizing: border-box;
+}
+
+.lio-card {
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(7px, 1.8cqw, 14px);
+}
+
+.lio-head {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.lio-kicker {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: clamp(8px, 2cqw, 12px);
+  font-weight: 650;
+  letter-spacing: 0.045em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.lio-title {
+  margin: 2px 0 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: clamp(16px, 5.2cqw, 33px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+}
+
+.lio-price {
+  flex: none;
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: clamp(10px, 2.6cqw, 15px);
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.lio-sentence {
+  flex: 1 1 auto;
+  min-height: 0;
+  align-content: center;
+  margin: 0;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: clamp(13px, 5.25cqw, 32px);
+  font-weight: 760;
+  letter-spacing: -0.018em;
+  line-height: 1.22;
+}
+
+.lio-word {
+  position: relative;
+  display: inline-block;
+  min-width: 34px;
+  min-height: 30px;
+  margin: 0 0.05em;
+  vertical-align: baseline;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-bottom-width: 3px;
+  border-radius: 0.28em;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  line-height: 1.05;
+  padding: 0.06em 0.18em 0.1em;
+  touch-action: manipulation;
+  transition: transform 130ms ease-out, background-color 130ms ease-out, color 130ms ease-out, border-color 130ms ease-out;
+}
+
+.lio-word:hover {
+  border-color: var(--color-steel, #5c666b);
+  transform: translateY(-1px);
+}
+
+.lio-word:active {
+  transform: scale(0.97);
+}
+
+.lio-word:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.lio-word-text {
+  position: relative;
+  white-space: nowrap;
+}
+
+.lio-word-text::after {
+  position: absolute;
+  top: 52%;
+  left: -3%;
+  width: 106%;
+  height: 0.09em;
+  min-height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lio-word[data-out="true"] {
+  border-color: var(--color-steel, #5c666b);
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-steel, #5c666b);
+}
+
+.lio-word[data-out="true"] .lio-word-text::after {
+  transform: scaleX(1);
+}
+
+.lio-note {
+  flex: none;
+  overflow: hidden;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-bottom-width: 4px;
+  border-radius: clamp(7px, 1.6cqw, 10px);
+  background: var(--color-white, #ffffff);
+  padding: clamp(7px, 1.8cqw, 13px);
+}
+
+.lio-note-title {
+  margin: 0 0 3px;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: clamp(8px, 2cqw, 12px);
+  font-weight: 700;
+  letter-spacing: 0.045em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.lio-note-main {
+  margin: 0;
+  font-size: clamp(10px, 2.85cqw, 17px);
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.lio-note-small {
+  margin: 4px 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: clamp(8px, 2.2cqw, 13px);
+  font-weight: 550;
+  line-height: 1.22;
+}
+
+
+@container (max-width: 360px) {
+  .lio-card {
+    gap: 5px;
+  }
+
+  .lio-kicker {
+    font-size: 7px;
+  }
+
+  .lio-title {
+    margin-top: 1px;
+    font-size: 15px;
+  }
+
+  .lio-price {
+    font-size: 10px;
+  }
+
+  .lio-sentence {
+    align-content: start;
+    overflow-y: auto;
+    font-size: 10.5px;
+    line-height: 1.65;
+  }
+
+  .lio-word {
+    min-width: 24px;
+    min-height: 17px;
+    border-width: 1px;
+    border-bottom-width: 2px;
+    border-radius: 4px;
+    padding: 0.03em 0.14em 0.06em;
+  }
+
+  .lio-note {
+    border-bottom-width: 3px;
+    border-radius: 6px;
+    padding: 4px 6px;
+  }
+
+  .lio-note-title {
+    display: none;
+  }
+
+  .lio-note-main {
+    font-size: 9px;
+    line-height: 1.15;
+  }
+
+  .lio-note-small {
+    margin-top: 2px;
+    font-size: 7px;
+    line-height: 1.15;
+  }
+}
+
+@container (min-width: 361px) and (max-width: 520px) {
+  .lio-sentence {
+    overflow-y: auto;
+    font-size: 3.6cqw;
+    line-height: 1.6;
+  }
+
+  .lio-word {
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lio-word,
+  .lio-word-text::after {
+    transition: none;
+  }
+
+  .lio-word:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,234 @@
+.team-tenure-bars,
+.team-tenure-bars * {
+  box-sizing: border-box;
+}
+
+.team-tenure-bars {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 0.75cqw;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.team-tenure-bars__shell {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.75cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.5cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.team-tenure-bars__head {
+  display: flex;
+  min-height: 11.5cqw;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+  padding: 0.8cqw 1.3cqw;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+  background: var(--color-paper, #eef0ec);
+}
+
+.team-tenure-bars__heading {
+  min-width: 0;
+}
+
+.team-tenure-bars__heading p {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.85cqw;
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.team-tenure-bars__heading h2 {
+  margin: 0.35cqw 0 0;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.2cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.team-tenure-bars__total {
+  display: flex;
+  flex: none;
+  align-items: baseline;
+  gap: 0.7cqw;
+  color: var(--color-ink, #14181a);
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.team-tenure-bars__total strong {
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 7cqw;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.team-tenure-bars__total span {
+  max-width: 9ch;
+  color: var(--color-steel, #5c666b);
+  font-size: 2.9cqw;
+  font-weight: 750;
+  line-height: 0.95;
+}
+
+.team-tenure-bars__list {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-tenure-bars__row {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.6cqw;
+  padding: 0.5cqw 1.3cqw;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+}
+
+.team-tenure-bars__row:last-child {
+  border-bottom: 0;
+}
+
+.team-tenure-bars__row-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.2cqw;
+  line-height: 1;
+}
+
+.team-tenure-bars__role {
+  overflow: hidden;
+  font-size: 3.55cqw;
+  font-weight: 800;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.team-tenure-bars__years {
+  flex: none;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.9cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+}
+
+.team-tenure-bars__track {
+  position: relative;
+  height: 5.3cqw;
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 999px;
+  background:
+    repeating-linear-gradient(90deg, transparent 0, transparent calc(25% - 1px), var(--color-rail, #c9cec8) calc(25% - 1px), var(--color-rail, #c9cec8) 25%),
+    var(--color-paper, #eef0ec);
+}
+
+.team-tenure-bars__bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  display: flex;
+  min-width: 16cqw;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8cqw;
+  padding: 0 1.1cqw;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  animation-name: team-tenure-draw;
+  animation-duration: 820ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.team-tenure-bars__start,
+.team-tenure-bars__now {
+  flex: none;
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.75cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.team-tenure-bars__now {
+  opacity: 0.78;
+}
+
+.team-tenure-bars__axis {
+  display: flex;
+  min-height: 5.4cqw;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.3cqw;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 2.8cqw;
+  font-variant-numeric: tabular-nums;
+  font-weight: 750;
+  line-height: 1;
+}
+
+.team-tenure-bars__empty {
+  align-items: center;
+  justify-content: center;
+  padding: 4cqw;
+  font-size: 3.8cqw;
+}
+
+@keyframes team-tenure-draw {
+  from {
+    clip-path: inset(0 100% 0 0 round 999px);
+  }
+  to {
+    clip-path: inset(0 0 0 0 round 999px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-tenure-bars__bar {
+    animation-name: none;
+  }
+
+  [data-preview-item] .team-tenure-bars__bar {
+    animation-name: team-tenure-draw !important;
+    animation-duration: 820ms !important;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1) !important;
+    animation-iteration-count: 1 !important;
+    animation-fill-mode: both !important;
+  }
+}

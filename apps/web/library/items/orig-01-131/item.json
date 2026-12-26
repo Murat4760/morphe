@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-131",
+  "n": 575,
+  "name": "Reheat at home card",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "reheat-at-home-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["recipe method tabs", "countdown timer"]
+  },
+  "licence": "MIT",
+  "goodFor": "A takeaway dish card that tells guests how to reheat it and starts a simple kitchen timer.",
+  "changes": []
+}

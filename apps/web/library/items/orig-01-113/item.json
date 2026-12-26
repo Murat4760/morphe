@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-113",
+  "n": 557,
+  "name": "Event budget estimate",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "event-budget-estimate.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "price range estimate",
+      "range slider with number input"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Giving event guests a clear sample price range while they change party size, menu and room.",
+  "changes": []
+}

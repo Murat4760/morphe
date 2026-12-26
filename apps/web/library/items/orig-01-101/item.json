@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-101",
+  "n": 545,
+  "name": "Headline with inline photos",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["hero", "text"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "headline-inline-photos.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "inline image in a headline",
+      "em-based sizing"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A short restaurant headline that uses small food photos as part of the sentence.",
+  "changes": []
+}

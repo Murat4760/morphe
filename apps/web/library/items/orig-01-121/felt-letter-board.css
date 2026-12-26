@@ -1,0 +1,110 @@
+@keyframes flb-letter-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.42em) rotate(var(--letter-tilt)) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(var(--letter-lift)) rotate(var(--letter-tilt)) scale(1);
+  }
+}
+
+.flb,
+.flb * {
+  box-sizing: border-box;
+}
+
+.flb {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.flb__board {
+  width: 100%;
+  overflow: hidden;
+  padding: 3.1cqw 3.4cqw 3.6cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom: 0.85cqw solid var(--color-rail, #c9cec8);
+  border-radius: 1.9cqw;
+  background-color: var(--color-ink, #14181a);
+  background-image:
+    linear-gradient(115deg, rgba(238, 240, 236, 0.06), transparent 38%, rgba(0, 0, 0, 0.2)),
+    repeating-linear-gradient(180deg, rgba(0, 0, 0, 0.6) 0 0.4cqw, rgba(238, 240, 236, 0.13) 0.4cqw 0.62cqw, rgba(238, 240, 236, 0.05) 0.62cqw 1.75cqw);
+  box-shadow:
+    inset 0 0 0 0.5cqw rgba(238, 240, 236, 0.08),
+    inset 0 0 3.4cqw rgba(0, 0, 0, 0.34);
+}
+
+.flb__lines {
+  position: relative;
+  display: grid;
+}
+
+.flb__line {
+  display: grid;
+  grid-template-columns: repeat(var(--line-length), minmax(0, 1fr));
+}
+
+.flb__cell {
+  position: relative;
+  display: flex;
+  height: 1.32em;
+  align-items: center;
+  justify-content: center;
+  font-size: min(calc(98cqw / var(--line-length)), 11cqw);
+}
+
+.flb__letter {
+  display: block;
+  color: var(--color-white, #ffffff);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  opacity: 1;
+  text-shadow:
+    0 0.08em 0 rgba(0, 0, 0, 0.34),
+    0 0 0.08em rgba(238, 240, 236, 0.18);
+  transform: translateY(var(--letter-lift)) rotate(var(--letter-tilt)) scale(1);
+  transform-origin: 50% 58%;
+  animation-name: flb-letter-in;
+  animation-duration: 260ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-delay: var(--letter-delay);
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+  user-select: none;
+}
+
+.flb__visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.flb--reduced .flb__letter {
+  animation-name: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flb__letter {
+    animation-name: none;
+    opacity: 1;
+    transform: translateY(var(--letter-lift)) rotate(var(--letter-tilt)) scale(1);
+  }
+
+  [data-preview-item] .flb:not(.flb--reduced) .flb__letter {
+    animation-name: flb-letter-in;
+  }
+}

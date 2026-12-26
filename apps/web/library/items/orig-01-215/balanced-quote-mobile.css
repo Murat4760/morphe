@@ -1,0 +1,103 @@
+.bqm-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  touch-action: manipulation;
+}
+
+.bqm-root * {
+  box-sizing: border-box;
+}
+
+.bqm-title {
+  position: absolute;
+  top: 2cqw;
+  left: 3cqw;
+  z-index: 3;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 4.8cqw;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.bqm-hint {
+  position: absolute;
+  top: 2.6cqw;
+  right: 3cqw;
+  z-index: 3;
+  margin: 0;
+  color: var(--color-steel);
+  font-size: 3.15cqw;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.bqm-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.bqm-string {
+  stroke: var(--color-steel);
+  stroke-width: 1.15px;
+  vector-effect: non-scaling-stroke;
+}
+
+.bqm-arm {
+  stroke: var(--color-ink);
+  stroke-linecap: round;
+  stroke-width: 1.8px;
+  vector-effect: non-scaling-stroke;
+}
+
+.bqm-quote {
+  position: absolute;
+  z-index: 2;
+  width: 20%;
+  margin: 0;
+  padding: 1.55cqw 1.7cqw 1.7cqw;
+  border: 1px solid var(--color-rail);
+  border-bottom: 0.75cqw solid var(--color-rail);
+  border-radius: 1.6cqw;
+  background: var(--color-white);
+  box-shadow: 0 0.8cqw 1.8cqw color-mix(in srgb, var(--color-ink) 10%, transparent);
+  transform: translate(-50%, 0);
+  will-change: transform;
+}
+
+.bqm-quote-lead {
+  width: 28%;
+}
+
+.bqm-quote blockquote {
+  margin: 0;
+  font-size: 3.62cqw;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
+  text-wrap: pretty;
+}
+
+.bqm-quote figcaption {
+  margin-top: 0.75cqw;
+  color: var(--color-steel);
+  font-size: 2.95cqw;
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bqm-quote {
+    will-change: auto;
+  }
+}

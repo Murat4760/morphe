@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-149",
+  "n": 593,
+  "name": "Room through the day",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "room-through-day.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "time-lapse scrubber",
+      "crossfaded photo layers"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing how one dining room changes from morning coffee to evening candles.",
+  "changes": []
+}

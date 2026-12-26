@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-145",
+  "n": 589,
+  "name": "Branch differences table",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "branch-differences-table.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "comparison table",
+      "show differences filter"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Comparing a small group of restaurant branches without making guests scan rows that already match.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-215",
+  "n": 704,
+  "name": "Balanced quote mobile",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "hero"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "balanced-quote-mobile.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "kinetic mobile sculpture",
+      "damped pendulum"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A small review feature that gives three short guest quotes a calm physical presence.",
+  "changes": []
+}

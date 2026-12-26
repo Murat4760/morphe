@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-152",
+  "n": 596,
+  "name": "Catering box lid",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "catering-box-lid.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "CSS 3D box",
+      "lunch box compartments"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing catering box sizes, servings and compartment contents in a compact booking or menu section.",
+  "changes": []
+}

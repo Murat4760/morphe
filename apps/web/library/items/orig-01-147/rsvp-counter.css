@@ -1,0 +1,302 @@
+.rsvp-counter,
+.rsvp-counter *,
+.rsvp-counter *::before,
+.rsvp-counter *::after {
+  box-sizing: border-box;
+}
+
+.rsvp-counter {
+  container-type: inline-size;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  gap: 0.32em;
+  padding: 2%;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+  font-size: 5cqw;
+  line-height: 1.2;
+}
+
+.rsvp-summary {
+  display: grid;
+  flex: none;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.35em 0.55em;
+  padding: 0.32em 0.42em;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 0.45em;
+  background: var(--color-white, #ffffff);
+}
+
+.rsvp-metrics {
+  display: flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 0.55em;
+}
+
+.rsvp-metric {
+  display: inline-flex;
+  min-width: 0;
+  align-items: baseline;
+  gap: 0.18em;
+  white-space: nowrap;
+}
+
+.rsvp-number {
+  display: inline-grid;
+  min-width: 1ch;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 1.05em;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.rsvp-number-value {
+  display: block;
+  animation-name: rsvp-number-in;
+  animation-duration: 230ms;
+  animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.rsvp-metric-label {
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.55em;
+  font-weight: 750;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rsvp-deadline {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.56em;
+  font-weight: 650;
+  line-height: 1.15;
+  text-align: right;
+}
+
+.rsvp-deadline strong {
+  color: var(--color-ink, #14181a);
+  font-variant-numeric: tabular-nums;
+}
+
+.rsvp-list {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.24em;
+  padding: 0.04em 0.08em 0.04em 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--color-steel, #5c666b) transparent;
+}
+
+.rsvp-row {
+  display: grid;
+  min-width: 0;
+  margin: 0;
+  align-items: center;
+  gap: 0.22em;
+  padding: 0.24em;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.38em;
+  background: var(--color-white, #ffffff);
+}
+
+.rsvp-row[data-status="coming"] {
+  border-color: var(--color-ink, #14181a);
+}
+
+.rsvp-row-head {
+  display: flex;
+  min-width: 0;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.32em;
+}
+
+.rsvp-guest {
+  overflow: hidden;
+  font-size: 0.68em;
+  font-weight: 800;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.rsvp-plus,
+.rsvp-choice {
+  position: relative;
+  display: block;
+  margin: 0;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.rsvp-plus input,
+.rsvp-choice input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.rsvp-plus > span {
+  position: relative;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.12em 0.34em;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.3em;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-steel, #5c666b);
+  font-size: 0.54em;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out;
+}
+
+.rsvp-plus input:checked + span {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.rsvp-plus input:focus-visible + span,
+.rsvp-choice input:focus-visible + span {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.rsvp-choices {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.16em;
+}
+
+.rsvp-choice > span {
+  position: relative;
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.08em 0.16em;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.32em;
+  background: var(--color-white, #ffffff);
+  color: var(--color-steel, #5c666b);
+  font-size: 0.58em;
+  font-weight: 800;
+  line-height: 1.05;
+  text-align: center;
+  transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out;
+}
+
+.rsvp-choice[data-active="true"] > span {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.rsvp-plus:active > span,
+.rsvp-choice:active > span {
+  transform: scale(0.97);
+}
+
+.rsvp-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+@container (min-width: 430px) {
+  .rsvp-row {
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 0.38em;
+  }
+
+  .rsvp-row-head {
+    min-height: 44px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .rsvp-plus:hover > span,
+  .rsvp-choice:hover > span {
+    border-color: var(--color-ink, #14181a);
+    color: var(--color-ink, #14181a);
+  }
+
+  .rsvp-plus input:checked:hover + span,
+  .rsvp-choice[data-active="true"]:hover > span {
+    background: var(--color-ink, #14181a);
+    color: var(--color-paper, #eef0ec);
+  }
+}
+
+@keyframes rsvp-number-in {
+  from {
+    opacity: 0;
+    transform: translateY(72%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rsvp-number-value:not([data-preview-item] *) {
+    animation-name: none !important;
+  }
+
+  .rsvp-plus > span:not([data-preview-item] *),
+  .rsvp-choice > span:not([data-preview-item] *) {
+    transition: none !important;
+  }
+
+  [data-preview-item] .rsvp-number-value {
+    animation-name: rsvp-number-in !important;
+    animation-duration: 230ms !important;
+    animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1) !important;
+    animation-iteration-count: 1 !important;
+    animation-fill-mode: both !important;
+  }
+
+  [data-preview-item] .rsvp-plus > span,
+  [data-preview-item] .rsvp-choice > span {
+    transition: background-color 150ms ease-out, border-color 150ms ease-out, color 150ms ease-out, transform 100ms ease-out !important;
+  }
+}

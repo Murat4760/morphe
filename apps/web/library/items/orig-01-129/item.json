@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-129",
+  "n": 573,
+  "name": "Deposit balance card",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "deposit-balance-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "payment schedule",
+      "stacked progress bar"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing the paid deposit, remaining balance and due date for a private restaurant booking without taking payment.",
+  "changes": []
+}

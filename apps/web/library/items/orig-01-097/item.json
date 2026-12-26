@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-097",
+  "n": 541,
+  "name": "Parking cost compare",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "parking-cost-compare.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "parking tariff calculator",
+      "comparison cards"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Helping guests compare sample parking choices by price, walking time and closing time before they arrive.",
+  "changes": []
+}

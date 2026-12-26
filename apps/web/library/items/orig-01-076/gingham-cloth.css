@@ -1,0 +1,51 @@
+.gingham-cloth {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--gc-cloth, #f3eee4);
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--gc-check, #a33f2f) 28%, transparent) 0 calc(var(--gc-size, 28px) / 2),
+      transparent calc(var(--gc-size, 28px) / 2) var(--gc-size, 28px)
+    ),
+    repeating-linear-gradient(
+      0deg,
+      color-mix(in srgb, var(--gc-check, #a33f2f) 28%, transparent) 0 calc(var(--gc-size, 28px) / 2),
+      transparent calc(var(--gc-size, 28px) / 2) var(--gc-size, 28px)
+    ),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.055) 0 1px,
+      transparent 1px 4px
+    );
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.gingham-cloth::before {
+  content: "";
+  position: absolute;
+  top: -4%;
+  bottom: -4%;
+  left: var(--gc-fold, 68%);
+  width: 10%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.36) 38%,
+    rgba(20, 24, 26, 0.11) 58%,
+    transparent
+  );
+  transform: translateX(-50%) rotate(1.5deg);
+}
+
+.gingham-cloth__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}

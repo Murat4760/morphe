@@ -1,0 +1,179 @@
+.dmm {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  padding: 1% 2% 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.dmm *,
+.dmm *::before,
+.dmm *::after {
+  box-sizing: border-box;
+}
+
+.dmm-sheet {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3.5cqw 4cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.7cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.dmm-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.35cqw;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.dmm-kicker span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dmm-rule {
+  flex: none;
+  border-color: var(--color-ink, #14181a);
+  border-style: solid;
+  border-width: 0;
+}
+
+.dmm-rule-double {
+  height: 1.55cqw;
+  margin-top: 1.45cqw;
+  border-top-width: 0.35cqw;
+  border-bottom-width: 0.12cqw;
+}
+
+.dmm-rule-thick {
+  height: 0.45cqw;
+  margin-top: 1.5cqw;
+  background: var(--color-ink, #14181a);
+}
+
+.dmm-rule-thin {
+  height: 0.14cqw;
+  margin-top: 0.45cqw;
+  background: var(--color-ink, #14181a);
+}
+
+.dmm-masthead {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5cqw;
+  padding: 1.8cqw 0 1.4cqw;
+}
+
+.dmm-weekday {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0;
+  order: 2;
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 8.2cqw;
+  font-stretch: 118%;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.dmm-detail {
+  display: grid;
+  flex: none;
+  min-width: 0;
+  margin: 0;
+  gap: 0.45cqw;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.dmm-date {
+  order: 1;
+  text-align: left;
+}
+
+.dmm-issue {
+  order: 3;
+  justify-items: end;
+  text-align: right;
+}
+
+.dmm-detail span {
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: clamp(0.48rem, 2.45cqw, 1rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.dmm-detail time,
+.dmm-detail strong {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  color: var(--color-ink, #14181a);
+  font-size: clamp(0.5rem, 2.3cqw, 1rem);
+  font-weight: 750;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@container (max-width: 430px) {
+  .dmm-sheet {
+    padding: 3.6cqw 3.8cqw;
+  }
+
+  .dmm-masthead {
+    flex-wrap: wrap;
+    row-gap: 1.5cqw;
+    padding: 1.7cqw 0 1.3cqw;
+  }
+
+  .dmm-weekday {
+    flex: 0 0 100%;
+    order: 1;
+    font-size: 10.8cqw;
+  }
+
+  .dmm-detail {
+    width: auto;
+    margin-top: 0.3cqw;
+  }
+
+  .dmm-date {
+    order: 2;
+    justify-items: start;
+  }
+
+  .dmm-issue {
+    order: 3;
+  }
+}

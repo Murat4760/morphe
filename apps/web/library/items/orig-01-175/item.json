@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-175",
+  "n": 629,
+  "name": "Page minimap",
+  "kit": "ORIG-01",
+  "category": "nav",
+  "slots": ["nav", "wrapper"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "page-minimap.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "code editor minimap",
+      "scroll-linked position"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Giving long restaurant pages a compact section map that stays in step with scrolling.",
+  "changes": []
+}

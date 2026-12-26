@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-082",
+  "n": 526,
+  "name": "Walk-time rings",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "walk-time-rings.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "isochrone rings",
+      "polar layout"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing how close useful landmarks are to the restaurant door without loading map tiles.",
+  "changes": []
+}

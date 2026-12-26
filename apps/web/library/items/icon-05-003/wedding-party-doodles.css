@@ -1,0 +1,49 @@
+@keyframes wpd-draw {
+  /* hidden only in the from-frame: fill-mode backwards makes that cover the
+     delay, so a staggered row never sits showing the dot a round line-cap
+     paints at dashoffset 1 */
+  from {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    visibility: hidden;
+  }
+  1% {
+    visibility: visible;
+  }
+  to {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 0;
+  }
+}
+
+.wpd-icon {
+  display: block;
+  height: auto;
+  overflow: visible;
+}
+
+.wpd-icon path {
+  fill: none;
+  stroke: #2b2a33;
+  stroke-width: 3.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wpd-icon-motion path {
+  animation-name: wpd-draw;
+  animation-timing-function: cubic-bezier(0.65, 0.05, 0.36, 1);
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+}
+
+.wpd-set {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.wpd-set .wpd-icon {
+  width: 1em;
+  flex: none;
+}

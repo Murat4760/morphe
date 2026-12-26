@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-081",
+  "n": 525,
+  "name": "Payment retry panel",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "payment-retry-panel.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "payment error recovery",
+      "focus management after errors"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Recovering from a declined payment without losing the guest's order or table time.",
+  "changes": []
+}

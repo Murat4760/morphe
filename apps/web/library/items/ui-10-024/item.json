@@ -1,0 +1,28 @@
+{
+  "id": "UI-10-024",
+  "n": 621,
+  "name": "Reeded glass photo",
+  "kit": "UI-10",
+  "category": "background",
+  "slots": ["background", "hero"],
+  "trigger": "load",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "@paper-design/shaders-react": "^0.0.84"
+  },
+  "files": ["component.tsx"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/fluted-glass.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant photograph or hero panel that should appear behind ribbed glass without losing the shape of the room.",
+  "changes": [
+    "Replace the remote default image with the local library dining-room sample.",
+    "Replace the fixed 1280 by 720 default element size with a container-filling width and height.",
+    "Watch the real shader mount for WebGL context, shader compile or link failure and throw during render so the preview boundary can offer the recorded loop.",
+    "Catch Paper Shaders' asynchronous initialization rejection, prevent it escaping as an unhandled rejection, and report missing WebGL 2 separately from shader compile or link failure."
+  ]
+}

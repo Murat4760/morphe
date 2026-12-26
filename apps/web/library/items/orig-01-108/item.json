@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-108",
+  "n": 552,
+  "name": "Table tent card",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "table-tent-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "table tent",
+      "CSS 3D prism",
+      "HTML inert attribute"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing table-side specials, drinks and Wi-Fi details in a compact tactile card.",
+  "changes": []
+}

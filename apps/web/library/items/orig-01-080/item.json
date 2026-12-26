@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-080",
+  "n": 524,
+  "name": "You said, we did board",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["reviews", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "you-said-we-did.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "you said, we did feedback board",
+      "change log"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing guests that their remarks led to visible changes, while keeping unfinished work honest.",
+  "changes": []
+}

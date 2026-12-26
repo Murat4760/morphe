@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-210",
+  "n": 695,
+  "name": "Doneness guide",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "doneness-guide.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "steak doneness scale",
+      "range input with value text"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting a guest compare steak doneness by colour and feel before ordering.",
+  "changes": []
+}

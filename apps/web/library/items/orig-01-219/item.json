@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-219",
+  "n": 709,
+  "name": "Limited menu notice",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu", "location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "limited-menu-notice.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "service degradation notice",
+      "disclosure pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant status notice that keeps guests oriented when part of the menu is temporarily unavailable.",
+  "changes": []
+}

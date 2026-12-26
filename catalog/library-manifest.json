@@ -1,6 +1,6 @@
 {
   "note": "Append only. n and id are permanent.",
-  "count": 409,
+  "count": 548,
   "items": [
     {
       "n": 12,
@@ -3984,6 +3984,1857 @@
         "equal-prominence consent choices"
       ],
       "note": "Bottom sheet with Accept all and Reject all at equal weight and Choose for per-purpose switches; choice stored. Reduced: no slide."
+    },
+    {
+      "n": 515,
+      "id": "ORIG-01-071",
+      "name": "Reviews by occasion",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "review segmentation",
+        "radio group pattern"
+      ],
+      "note": "Chips filter sample reviews by why guests came (family, date, work, alone) with own average, count and two quotes. Reduced: no fade."
+    },
+    {
+      "n": 516,
+      "id": "ORIG-01-072",
+      "name": "Last orders line",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "time-based status line",
+        "aria-live polite"
+      ],
+      "note": "One line with separate kitchen and bar clocks: last food orders in 40 min, kitchen closed but drinks on, then next opening. Reduced: no fade."
+    },
+    {
+      "n": 517,
+      "id": "ORIG-01-073",
+      "name": "Grouped service hours",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "opening hours grouping",
+        "HTML time element"
+      ],
+      "note": "Groups raw daily hours into lines such as Mon to Thu for kitchen, bar and takeaway, today in bold. Nothing animates."
+    },
+    {
+      "n": 518,
+      "id": "ORIG-01-074",
+      "name": "Poster stack heading",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "wood-type poster setting",
+        "fit text to container",
+        "ResizeObserver"
+      ],
+      "note": "Two to four lines, each sized so all reach both margins like a wood-type poster; measured after fonts load. Reduced: no scale-in."
+    },
+    {
+      "n": 519,
+      "id": "ORIG-01-075",
+      "name": "Sentence booking form",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "natural language form",
+        "native select element"
+      ],
+      "note": "Booking as one sentence whose underlined parts are native fields; the button repeats the sentence. Reduced: no width easing."
+    },
+    {
+      "n": 520,
+      "id": "ORIG-01-076",
+      "name": "Gingham cloth",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "gingham weave",
+        "layered CSS gradients"
+      ],
+      "note": "Woven check from two crossed CSS stripe layers, with colour and check size as props. Nothing animates."
+    },
+    {
+      "n": 521,
+      "id": "ORIG-01-077",
+      "name": "Thumbnail rail viewer",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "product image gallery",
+        "roving tabindex"
+      ],
+      "note": "Main photo with a thumbnail rail and captions; arrow keys move along it and the chosen one stays in view. Reduced: instant swap."
+    },
+    {
+      "n": 522,
+      "id": "ORIG-01-078",
+      "name": "Basket summary bar",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "sticky cart bar",
+        "WAI-ARIA disclosure pattern"
+      ],
+      "note": "Slim bar with item count and total that opens upward into lines with plus and minus, hidden when empty. Reduced: no bump or slide."
+    },
+    {
+      "n": 523,
+      "id": "ORIG-01-079",
+      "name": "Exploded dish layers",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "exploded-view drawing",
+        "CSS 3D transforms"
+      ],
+      "note": "Sandwich or cake as CSS 3D slabs that lift apart on a slider, each layer named; no model file. Reduced: closed or open, no travel."
+    },
+    {
+      "n": 524,
+      "id": "ORIG-01-080",
+      "name": "You said, we did board",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "you said, we did feedback board",
+        "change log"
+      ],
+      "note": "Pairs a guest remark with the change it led to and its month; Still open lists the rest. Reduced: connecting line already drawn."
+    },
+    {
+      "n": 525,
+      "id": "ORIG-01-081",
+      "name": "Payment retry panel",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "payment error recovery",
+        "focus management after errors"
+      ],
+      "note": "Declined-card panel: what happened, what was kept, and Try again, Use another way or Pay at the counter; no card fields. Reduced: no fade."
+    },
+    {
+      "n": 526,
+      "id": "ORIG-01-082",
+      "name": "Walk-time rings",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "isochrone rings",
+        "polar layout"
+      ],
+      "note": "Door at the centre of 5, 10 and 15 minute rings with generic landmarks; pick one for minutes and way. Reduced: path drawn at once."
+    },
+    {
+      "n": 527,
+      "id": "ORIG-01-083",
+      "name": "Bilingual dish line",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "bilingual menu typesetting",
+        "HTML bdi element"
+      ],
+      "note": "Dish name in its own language with the translation beside or under it; right-to-left names keep the price in place. Nothing animates."
+    },
+    {
+      "n": 528,
+      "id": "ORIG-01-084",
+      "name": "Group pre-order grid",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "data grid entry",
+        "pivot summary"
+      ],
+      "note": "Guests by courses grid: pick a dish per cell, see missing choices and a kitchen tally. Reduced: no roll."
+    },
+    {
+      "n": 529,
+      "id": "ORIG-01-085",
+      "name": "Most ordered chart",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "ranking chart",
+        "FLIP animation"
+      ],
+      "note": "Top five dishes this week with the move since last week in words; rows slide once into the new order. Reduced: final order at once."
+    },
+    {
+      "n": 530,
+      "id": "ORIG-01-086",
+      "name": "Minimum order bar",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "cart threshold progress",
+        "WAI-ARIA progressbar"
+      ],
+      "note": "Bar shows the amount missing for delivery, suggests one small dish that closes the gap, then says it is met. Reduced: bar jumps to its value."
+    },
+    {
+      "n": 531,
+      "id": "ORIG-01-087",
+      "name": "Contact reason router",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "contact triage",
+        "progressive disclosure"
+      ],
+      "note": "Pick a reason and see only the right contact with channel, hours and what to have ready. Reduced: no slide."
+    },
+    {
+      "n": 532,
+      "id": "ORIG-01-088",
+      "name": "Leaf shade",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "patterned stage lighting (gobo)",
+        "transform-only animation"
+      ],
+      "note": "Soft leaf and window-frame shadows sway slightly across a plain wall; angle and strength are props. Reduced: still shadow."
+    },
+    {
+      "n": 533,
+      "id": "ORIG-01-089",
+      "name": "Menu scrollspy chips",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "scrollspy",
+        "IntersectionObserver"
+      ],
+      "note": "Sticky section chips mark the menu section being read and scroll to it on tap without flicker. Reduced: jumps, no smooth scroll."
+    },
+    {
+      "n": 534,
+      "id": "ORIG-01-090",
+      "name": "Praise and critique pair",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "balanced review summary",
+        "equal visual weight"
+      ],
+      "note": "One good and one critical sample review side by side at equal size, each with the house reply. Reduced: no slide."
+    },
+    {
+      "n": 535,
+      "id": "ORIG-01-091",
+      "name": "Cover mosaic with count",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "listing photo mosaic",
+        "focus return after dialog"
+      ],
+      "note": "One large and four small photos, the last marked +7 more, opening the full set inside the card. Reduced: no zoom."
+    },
+    {
+      "n": 536,
+      "id": "ORIG-01-092",
+      "name": "Leave-out ingredients",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "inline toggle buttons",
+        "order modifiers"
+      ],
+      "note": "Tap words in the ingredient sentence to strike them out; fixed parts stay plain and a kitchen note follows. Reduced: no draw."
+    },
+    {
+      "n": 537,
+      "id": "ORIG-01-093",
+      "name": "Table ready reply",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "quick reply buttons",
+        "two-step confirmation"
+      ],
+      "note": "Table-ready card with On my way, 5 more minutes and Give up the table; confirms the reply and the hold time. Reduced: no pulse."
+    },
+    {
+      "n": 538,
+      "id": "ORIG-01-094",
+      "name": "Little shopfront",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "low-poly diorama",
+        "time-based state"
+      ],
+      "note": "Code-built three.js shopfront whose windows light up in opening hours; the state is also in text. Reduced: still view, right lights."
+    },
+    {
+      "n": 539,
+      "id": "ORIG-01-095",
+      "name": "Daily menu masthead",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "newspaper masthead",
+        "Intl.DateTimeFormat"
+      ],
+      "note": "Newspaper-style menu head: large weekday, locale date and an issue number counted from a start date. Nothing animates."
+    },
+    {
+      "n": 540,
+      "id": "ORIG-01-096",
+      "name": "Running late reply",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "quick reply chips",
+        "grace period rule"
+      ],
+      "note": "Tap 10, 15 or 20 minutes late and see if the table is still kept, or the next free time. Reduced: no slide."
+    },
+    {
+      "n": 541,
+      "id": "ORIG-01-097",
+      "name": "Parking cost compare",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "parking tariff calculator",
+        "comparison cards"
+      ],
+      "note": "Arrival and stay length give cost, walk and closing time for sample parking choices; cheapest and nearest named. Reduced: no roll."
+    },
+    {
+      "n": 542,
+      "id": "ORIG-01-098",
+      "name": "House milestones rail",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "horizontal timeline",
+        "CSS scroll snap"
+      ],
+      "note": "Horizontal years with a photo and two lines each; the inner scroll moves a marker and the large year. Reduced: snap only, no glide."
+    },
+    {
+      "n": 543,
+      "id": "ORIG-01-099",
+      "name": "Order cut-off line",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "order-by cut-off message",
+        "business-day calculation"
+      ],
+      "note": "Order within 2 h 15 min for tomorrow; after the cut-off it rolls to the next open collection day by name. Reduced: no roll."
+    },
+    {
+      "n": 544,
+      "id": "ORIG-01-100",
+      "name": "Glazed tile wall",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "handmade ceramic tile",
+        "seeded random pattern"
+      ],
+      "note": "Handmade square tiles with small seeded changes in shade and tilt, uneven grout and faint shine. Reduced: shine still."
+    },
+    {
+      "n": 545,
+      "id": "ORIG-01-101",
+      "name": "Headline with inline photos",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "inline image in a headline",
+        "em-based sizing"
+      ],
+      "note": "Large sentence with two or three small photos set between the words at letter height, wrapping with the text. Reduced: no opening."
+    },
+    {
+      "n": 546,
+      "id": "ORIG-01-102",
+      "name": "Bill splitter",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "bill splitting",
+        "integer cent arithmetic"
+      ],
+      "note": "Split a sample bill evenly or by dish with a tip share; leftover cents are placed so it adds up. Reduced: no roll."
+    },
+    {
+      "n": 547,
+      "id": "ORIG-01-103",
+      "name": "Annotated sample bill",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "annotated document",
+        "aria-describedby"
+      ],
+      "note": "Sample bill with numbered marks that explain cover, service, tax and tip lines, repeated as a list. Reduced: no fade."
+    },
+    {
+      "n": 548,
+      "id": "ORIG-01-104",
+      "name": "Team picks row",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "staff picks shelf",
+        "linked highlighting"
+      ],
+      "note": "Each team role points to one dish with a one-line reason; hover or focus lifts its photo and underlines the dish. Reduced: no lift."
+    },
+    {
+      "n": 549,
+      "id": "ORIG-01-105",
+      "name": "Attachment tray",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "file upload list",
+        "File API",
+        "WAI-ARIA progressbar"
+      ],
+      "note": "File rows with size, progress and Remove; too large or wrong type says why; progress is simulated, nothing uploads. Reduced: 25% steps."
+    },
+    {
+      "n": 550,
+      "id": "ORIG-01-106",
+      "name": "Plan with photo viewpoints",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "floor plan photo viewpoints",
+        "SVG view cone"
+      ],
+      "note": "Room plan with camera marks; pick one to see its photo and the direction it was taken from. Reduced: cone jumps."
+    },
+    {
+      "n": 551,
+      "id": "ORIG-01-107",
+      "name": "Meal deal builder",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "bundle builder",
+        "slot filling"
+      ],
+      "note": "Main, side and drink slots fill a tray; all three bring the deal price with the saving in words. Reduced: no flight."
+    },
+    {
+      "n": 552,
+      "id": "ORIG-01-108",
+      "name": "Table tent card",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "table tent",
+        "CSS 3D prism",
+        "HTML inert attribute"
+      ],
+      "note": "Three-sided CSS 3D table card turns to Specials, Drinks or Wi-Fi by drag, arrows or buttons. Reduced: side faces front, no turn."
+    },
+    {
+      "n": 553,
+      "id": "ORIG-01-109",
+      "name": "Rating trend line",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "annotated line chart",
+        "accessible chart with data table"
+      ],
+      "note": "Average sample score per month as a line that draws once; months are readable by pointer or arrows. Reduced: line already drawn."
+    },
+    {
+      "n": 554,
+      "id": "ORIG-01-110",
+      "name": "Season open strip",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "year strip calendar",
+        "seasonal opening"
+      ],
+      "note": "Twelve-month bar of open, short-hours and closed months with a today marker and one sentence. Reduced: marker placed, no travel."
+    },
+    {
+      "n": 555,
+      "id": "ORIG-01-111",
+      "name": "What happens next list",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "post-booking next steps",
+        "relative date calculation"
+      ],
+      "note": "Steps after a booking with dates worked out from its time: confirmation, reminder, arrival, hold limit; past steps say Done. Reduced: no stagger."
+    },
+    {
+      "n": 556,
+      "id": "ORIG-01-112",
+      "name": "Recipe amounts scaler",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "recipe scaling",
+        "Unicode vulgar fractions"
+      ],
+      "note": "Amounts inside a recipe sentence follow the servings, with typographic fractions and rounding per unit. Reduced: no roll."
+    },
+    {
+      "n": 557,
+      "id": "ORIG-01-113",
+      "name": "Event budget estimate",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "price range estimate",
+        "range slider with number input"
+      ],
+      "note": "Guests, menu level and room give an estimated price range set against the guest's budget. Reduced: no easing."
+    },
+    {
+      "n": 558,
+      "id": "ORIG-01-114",
+      "name": "Time-of-day wash",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "time-based theming",
+        "WCAG contrast ratio"
+      ],
+      "note": "Gradient follows the local hour from pale morning to deep dusk and switches text colour for contrast. Reduced: set once, no easing."
+    },
+    {
+      "n": 559,
+      "id": "ORIG-01-115",
+      "name": "What a price covers",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "stacked bar",
+        "cost transparency"
+      ],
+      "note": "One dish price split into sample shares (ingredients, kitchen, service, rent, tax) that add up; tap a part for a sentence. Reduced: no grow."
+    },
+    {
+      "n": 560,
+      "id": "ORIG-01-116",
+      "name": "Regular nights grid",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "weekly timetable",
+        "container queries"
+      ],
+      "note": "Repeating weekly events in a day by time grid; pick one for price and booking; list below 360px. Reduced: no slide."
+    },
+    {
+      "n": 561,
+      "id": "ORIG-01-117",
+      "name": "Ordering paused panel",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "service pause state",
+        "graceful degradation"
+      ],
+      "note": "Replaces the order button while ordering is off: reason, return time, phone link; the button comes back by itself. Reduced: no crossfade."
+    },
+    {
+      "n": 562,
+      "id": "ORIG-01-118",
+      "name": "Justified photo rows",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "justified image layout",
+        "aspect-ratio arithmetic"
+      ],
+      "note": "Uncropped photos of mixed shapes fill each row edge to edge at equal height, again on resize. Reduced: no fade."
+    },
+    {
+      "n": 563,
+      "id": "ORIG-01-119",
+      "name": "Pizza size rings",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "to-scale size comparison",
+        "concentric circles"
+      ],
+      "note": "Pizza sizes to true scale as nested circles against a dinner plate, with slices, servings and price a head. Reduced: no growth."
+    },
+    {
+      "n": 564,
+      "id": "ORIG-01-120",
+      "name": "Guest question board",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "community question and answer",
+        "vote-sorted list"
+      ],
+      "note": "Guest questions with house and guest answers; Same question counts up and lifts the most asked. Reduced: re-order without slide."
+    },
+    {
+      "n": 565,
+      "id": "ORIG-01-121",
+      "name": "Felt letter board",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "felt letter board",
+        "seeded random offset"
+      ],
+      "note": "White push-in letters on grooved felt, wrapped by word to a set line length and slightly uneven. Reduced: no push-in."
+    },
+    {
+      "n": 566,
+      "id": "ORIG-01-122",
+      "name": "Service duration builder",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "duration-based scheduling",
+        "interval fitting"
+      ],
+      "note": "Add services to get total time and price; a day strip shows only gaps long enough to hold them. Reduced: no fade."
+    },
+    {
+      "n": 567,
+      "id": "ORIG-01-123",
+      "name": "Cake tier builder",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "product configurator",
+        "procedural geometry"
+      ],
+      "note": "Tiers, sizes, icing colour and topper rebuild a code-made three.js cake and its servings. Reduced: no turntable, instant changes."
+    },
+    {
+      "n": 568,
+      "id": "ORIG-01-124",
+      "name": "Menu freshness line",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "last-updated timestamp",
+        "stale content notice",
+        "Intl.RelativeTimeFormat"
+      ],
+      "note": "Prices checked today at 09:40 beside the menu heading; past a set age it says so and asks guests to check. Nothing animates."
+    },
+    {
+      "n": 569,
+      "id": "ORIG-01-125",
+      "name": "Step-free route line",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "transit line diagram",
+        "access statement"
+      ],
+      "note": "Street-to-table stops with door widths and slopes; a switch swaps stops with steps for the side route. Reduced: no travel."
+    },
+    {
+      "n": 570,
+      "id": "ORIG-01-126",
+      "name": "Filled comment card",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "paper comment card",
+        "SVG stroke drawing"
+      ],
+      "note": "Printed comment card with pen ticks for food, service and room and one handwritten line that draws once. Reduced: marks already there."
+    },
+    {
+      "n": 571,
+      "id": "ORIG-01-127",
+      "name": "Terrazzo floor",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "terrazzo flooring",
+        "seamless tile pattern"
+      ],
+      "note": "Seeded stone chips in the site palette as a seamless SVG tile, thinner where text sits. Nothing animates."
+    },
+    {
+      "n": 572,
+      "id": "ORIG-01-128",
+      "name": "Clean-break ingredient line",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "inline list separators",
+        "overflow clipping"
+      ],
+      "note": "Ingredients with middle dots that vanish at line breaks, so no row starts or ends with a stray dot. Nothing animates."
+    },
+    {
+      "n": 573,
+      "id": "ORIG-01-129",
+      "name": "Deposit balance card",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "payment schedule",
+        "stacked progress bar"
+      ],
+      "note": "Paid and due amounts for an event booking as a two-part bar with dates and days left; no payment step. Reduced: final split at once."
+    },
+    {
+      "n": 574,
+      "id": "ORIG-01-130",
+      "name": "No-match dish helper",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "did-you-mean suggestion",
+        "Levenshtein distance"
+      ],
+      "note": "Empty dish search suggests close spellings and names the filter that hides a match, each one tap to fix. Reduced: no fade."
+    },
+    {
+      "n": 575,
+      "id": "ORIG-01-131",
+      "name": "Reheat at home card",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "recipe method tabs",
+        "countdown timer"
+      ],
+      "note": "Oven, pan or microwave and portions give time, heat and a tip, plus a timer; no food safety claim. Reduced: digits only."
+    },
+    {
+      "n": 576,
+      "id": "ORIG-01-132",
+      "name": "Scores by source table",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "sortable table",
+        "weighted average"
+      ],
+      "note": "Sample score, count and newest date per generic review source, sortable, with one average weighted by count. Reduced: no slide."
+    },
+    {
+      "n": 577,
+      "id": "ORIG-01-133",
+      "name": "Gallery subject filter",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "filterable gallery",
+        "FLIP animation"
+      ],
+      "note": "Chips with counts filter photos by food, drinks or room; the rest close the gaps. Reduced: no movement."
+    },
+    {
+      "n": 578,
+      "id": "ORIG-01-134",
+      "name": "Pairing lines",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "two-column link diagram",
+        "SVG path drawing"
+      ],
+      "note": "Dishes and drinks in two columns; pointing at one draws lines to its matches with a short reason. Reduced: lines at once."
+    },
+    {
+      "n": 579,
+      "id": "ORIG-01-135",
+      "name": "Isometric table plan",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "isometric projection",
+        "CSS preserve-3d"
+      ],
+      "note": "Tilted CSS 3D room with blocks for tables; picking one raises it and gives seats, view and window. Reduced: outline only, no rise."
+    },
+    {
+      "n": 580,
+      "id": "ORIG-01-136",
+      "name": "Changed basket notice",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "cart price change notice",
+        "before and after diff"
+      ],
+      "note": "On return to a saved basket, lists price changes and dishes no longer available, with Accept or Edit. Reduced: no slide."
+    },
+    {
+      "n": 581,
+      "id": "ORIG-01-137",
+      "name": "Pay-it-forward board",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "suspended coffee custom",
+        "bread on the hook custom"
+      ],
+      "note": "Prepaid coffees or breads as tickets on hooks; Leave one, Take one, count in words, no payment. Reduced: no swing."
+    },
+    {
+      "n": 582,
+      "id": "ORIG-01-138",
+      "name": "Plain words policy",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "layered policy notice",
+        "WAI-ARIA disclosure pattern"
+      ],
+      "note": "Each booking rule as a plain sentence with its full wording one tap below; rules with a cost come first. Reduced: instant open."
+    },
+    {
+      "n": 583,
+      "id": "ORIG-01-139",
+      "name": "Text around a plate",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "CSS shape-outside",
+        "text wrap in print layout"
+      ],
+      "note": "Paragraph that follows the curve of a round dish photo through shape-outside; plate left or right. Nothing animates."
+    },
+    {
+      "n": 584,
+      "id": "ORIG-01-140",
+      "name": "Lead time planner",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "backward scheduling",
+        "timeline markers"
+      ],
+      "note": "Pick an event date and see the last order day for each item on a line back from it; too late is said. Reduced: markers jump."
+    },
+    {
+      "n": 585,
+      "id": "ORIG-01-141",
+      "name": "Terrace string lights",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "catenary curve",
+        "staggered switch-on"
+      ],
+      "note": "Strings of warm white bulbs on catenary curves over a dark ground come on one by one. Reduced: all on, no flicker."
+    },
+    {
+      "n": 586,
+      "id": "ORIG-01-142",
+      "name": "Quote validity card",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "quote expiry date",
+        "document status states"
+      ],
+      "note": "Quote total, valid-until date and days-left bar; Last 3 days near the end, then Ask for a new quote. Reduced: bar at final length."
+    },
+    {
+      "n": 587,
+      "id": "ORIG-01-143",
+      "name": "Folding footer columns",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "responsive footer accordion",
+        "container queries"
+      ],
+      "note": "Footer link groups are open columns when wide and fold into rows when narrow, by container query. Reduced: instant open."
+    },
+    {
+      "n": 588,
+      "id": "ORIG-01-144",
+      "name": "Returning guest dots",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "waffle chart",
+        "natural frequency wording"
+      ],
+      "note": "Grid of 100 dots shows the sample share of guests who came back, with the sentence in words. Reduced: filled at once."
+    },
+    {
+      "n": 589,
+      "id": "ORIG-01-145",
+      "name": "Branch differences table",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "comparison table",
+        "show differences filter"
+      ],
+      "note": "Branches side by side by seats, terrace, parking and hours, with a switch to show only differences. Reduced: no collapse."
+    },
+    {
+      "n": 590,
+      "id": "ORIG-01-146",
+      "name": "Pencilled menu correction",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "proofreading marks",
+        "HTML del and ins elements"
+      ],
+      "note": "Printed dish line with one word struck out in pencil and the new one written above. Reduced: marks already there."
+    },
+    {
+      "n": 591,
+      "id": "ORIG-01-147",
+      "name": "RSVP counter",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "RSVP list",
+        "segmented radio group"
+      ],
+      "note": "Guests marked coming, not coming or no answer, with plus ones; headcount and free chairs update. Reduced: no roll."
+    },
+    {
+      "n": 592,
+      "id": "ORIG-01-148",
+      "name": "Table request buttons",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "service call button",
+        "optimistic UI with undo"
+      ],
+      "note": "Water, Bill and Call someone go from Ask to Asked at 20:14 to On the way, with take-back until answered. Reduced: no morph."
+    },
+    {
+      "n": 593,
+      "id": "ORIG-01-149",
+      "name": "Room through the day",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "time-lapse scrubber",
+        "crossfaded photo layers"
+      ],
+      "note": "Time slider from 09:00 to 23:00 changes the light of one room photo and its short line. Reduced: steps, no crossfade."
+    },
+    {
+      "n": 594,
+      "id": "ORIG-01-150",
+      "name": "Promised and actual times",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "dumbbell chart",
+        "on-time performance"
+      ],
+      "note": "Ten sample pickups as lines from promised to ready time, summed up in one sentence. Reduced: lines already drawn."
+    },
+    {
+      "n": 595,
+      "id": "ORIG-01-151",
+      "name": "Coffee drink layers",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "espresso drink diagram",
+        "stacked layers chart"
+      ],
+      "note": "Cutaway cup with espresso, milk, foam and water to scale in ml; switching drinks moves the layers. Reduced: no pour."
+    },
+    {
+      "n": 596,
+      "id": "ORIG-01-152",
+      "name": "Catering box lid",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "CSS 3D box",
+        "lunch box compartments"
+      ],
+      "note": "CSS 3D cardboard box opens its lid on labelled compartments; box size changes the grid and servings. Reduced: open from the start."
+    },
+    {
+      "n": 597,
+      "id": "ORIG-01-153",
+      "name": "Wood table top",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "SVG feTurbulence texture",
+        "wood grain"
+      ],
+      "note": "Wood boards from above through a stretched SVG noise filter; board width, tone and wear as props. Nothing animates."
+    },
+    {
+      "n": 598,
+      "id": "ORIG-01-154",
+      "name": "Save contact card",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "vCard (RFC 6350)",
+        "Blob download"
+      ],
+      "note": "Business card whose button builds a .vcf contact file in the browser, or copies the details as text. Reduced: no draw."
+    },
+    {
+      "n": 599,
+      "id": "ORIG-01-155",
+      "name": "Substitution prompt",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "out-of-stock substitution flow",
+        "radio group pattern"
+      ],
+      "note": "An ordered dish has run out: swap with price difference, remove, or ask for a call; the total follows. Reduced: no roll."
+    },
+    {
+      "n": 600,
+      "id": "ORIG-01-156",
+      "name": "Team tenure bars",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "range bars on a year axis",
+        "staff tenure"
+      ],
+      "note": "One bar per team role from the year they joined to today, with the total years above; roles, never names. Reduced: full length at once."
+    },
+    {
+      "n": 601,
+      "id": "ORIG-01-157",
+      "name": "Story length switch",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "layered story length",
+        "reading time estimate"
+      ],
+      "note": "The house story in three written lengths with reading times; switching keeps the heading still. Reduced: no fade."
+    },
+    {
+      "n": 602,
+      "id": "ORIG-01-158",
+      "name": "Before-the-show planner",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "pre-theatre dining",
+        "duration blocks"
+      ],
+      "note": "Show time and walk give when to sit down for one, two or three courses, and which no longer fit. Reduced: no travel."
+    },
+    {
+      "n": 603,
+      "id": "ORIG-01-159",
+      "name": "Languages spoken row",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "endonym language list",
+        "HTML lang attribute"
+      ],
+      "note": "Languages the team speaks, each in its own name with the days it is available, today's first; no flags. Nothing animates."
+    },
+    {
+      "n": 604,
+      "id": "ORIG-01-160",
+      "name": "Reply-by estimate",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "business-hours calculation",
+        "Intl.DateTimeFormat"
+      ],
+      "note": "Works out from office days and usual reply time when an enquiry gets its answer, showing skipped closed days. Reduced: no fade."
+    },
+    {
+      "n": 605,
+      "id": "ORIG-01-161",
+      "name": "Review starter prompts",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "writing prompts",
+        "Clipboard API"
+      ],
+      "note": "Neutral prompt chips add open sentences to a review draft the guest finishes and copies; nothing is sent. Reduced: no flight."
+    },
+    {
+      "n": 606,
+      "id": "ORIG-01-162",
+      "name": "Three-stage job photos",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "before, during and after sequence",
+        "stepped slider"
+      ],
+      "note": "Before, during and after as three stops under one frame, with days taken and what was done. Reduced: instant swap."
+    },
+    {
+      "n": 607,
+      "id": "ORIG-01-163",
+      "name": "Flavour profile web",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "radar chart",
+        "tasting notes"
+      ],
+      "note": "Radar chart of five tastes for a dish or drink, with a second one laid over it and the difference in words. Reduced: no growth."
+    },
+    {
+      "n": 608,
+      "id": "ORIG-01-164",
+      "name": "Bottle label turn",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "lathe geometry",
+        "canvas texture label"
+      ],
+      "note": "Code-made three.js bottle turns between front and back label drawn from props, with both in HTML too. Reduced: jumps, no turn."
+    },
+    {
+      "n": 609,
+      "id": "ORIG-01-165",
+      "name": "Woven border band",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "flat-weave textile borders",
+        "stitch grid to SVG"
+      ],
+      "note": "Geometric woven band for a section edge, built from a stitch grid so every width ends on a whole motif. Nothing animates."
+    },
+    {
+      "n": 610,
+      "id": "ORIG-01-166",
+      "name": "Enamel address plate",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "enamel house number plate",
+        "layered CSS shadows"
+      ],
+      "note": "Street number and name as a glazed enamel plate with rim, screws and one reflection, in real text. Reduced: reflection still."
+    },
+    {
+      "n": 611,
+      "id": "ORIG-01-167",
+      "name": "Lost item report",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "guided form",
+        "radio group on a floor plan"
+      ],
+      "note": "Guided form for a lost item: what, when and where on a simple room plan, read back as one message. Reduced: no slide."
+    },
+    {
+      "n": 612,
+      "id": "ORIG-01-168",
+      "name": "Dress code scale",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "labelled scale",
+        "radio group pattern"
+      ],
+      "note": "Scale from Come as you are to Dressed up with the house marked; each point says what it means in clothes. Reduced: marker jumps."
+    },
+    {
+      "n": 613,
+      "id": "ORIG-01-169",
+      "name": "Permission primer",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "permission priming",
+        "Permissions API states"
+      ],
+      "note": "Explains why location or notifications help before the browser asks; Allow, Not now and blocked states, all simulated. Reduced: no slide."
+    },
+    {
+      "n": 614,
+      "id": "ORIG-01-170",
+      "name": "Put-it-right promise",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "service recovery steps",
+        "WAI-ARIA tabs pattern"
+      ],
+      "note": "Three cases (dish, wait, bill) each show who to tell, what happens and how fast; sample house policy. Reduced: no fade."
+    },
+    {
+      "n": 615,
+      "id": "CSS-03-026",
+      "name": "Flipping dish filter",
+      "kit": "CSS-03",
+      "category": "gallery",
+      "upstream": "patterns/tile-filter-flip/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 616,
+      "id": "UI-21-016",
+      "name": "Signature drink stage",
+      "kit": "UI-21",
+      "category": "menu",
+      "upstream": "library/heroes/HeroProductStage.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 617,
+      "id": "CSS-03-027",
+      "name": "Geared city clocks",
+      "kit": "CSS-03",
+      "category": "info",
+      "upstream": "patterns/gear-world-clock/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 618,
+      "id": "UI-21-017",
+      "name": "Booking pill navbar",
+      "kit": "UI-21",
+      "category": "nav",
+      "upstream": "library/navbars/BookingNav.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 619,
+      "id": "CSS-03-028",
+      "name": "Escapement countdown",
+      "kit": "CSS-03",
+      "category": "booking",
+      "upstream": "patterns/gear-sale-countdown/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 620,
+      "id": "UI-14-023",
+      "name": "Closure notice card",
+      "kit": "UI-14",
+      "category": "status",
+      "upstream": "animata/card/notice-card.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 621,
+      "id": "UI-10-024",
+      "name": "Reeded glass photo",
+      "kit": "UI-10",
+      "category": "background",
+      "upstream": "apps/www/registry/default/ui/fluted-glass.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 623,
+      "id": "ORIG-01-171",
+      "name": "Instant photo develop",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "instant film",
+        "CSS filter transitions"
+      ],
+      "note": "White-framed print slides from a slot and develops from brown to full colour; Shake it hurries. Reduced: already developed."
+    },
+    {
+      "n": 624,
+      "id": "ORIG-01-172",
+      "name": "Can I bring it?",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "autocomplete combobox",
+        "house rules list"
+      ],
+      "note": "Search a local list (dog, cake, own wine) for Yes, No or Ask first with a reason; unknown words offer the phone. Reduced: no stamp."
+    },
+    {
+      "n": 625,
+      "id": "CSS-03-029",
+      "name": "Foil member card",
+      "kit": "CSS-03",
+      "category": "proof",
+      "upstream": "patterns/holo-card/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 627,
+      "id": "ORIG-01-173",
+      "name": "Table wishes ranker",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "ranked choice list",
+        "FLIP layout animation",
+        "keyboard reordering"
+      ],
+      "note": "Rank window, terrace, quiet or near the kitchen by drag or Move buttons; the top wish is stated as a request. Reduced: rows swap without sliding."
+    },
+    {
+      "n": 628,
+      "id": "ORIG-01-174",
+      "name": "Half-and-half pizza",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "half-and-half order",
+        "seeded scatter"
+      ],
+      "note": "Two selects set the halves of a drawn pizza; toppings scatter, the dearer half sets the price. Reduced: no falling."
+    },
+    {
+      "n": 629,
+      "id": "ORIG-01-175",
+      "name": "Page minimap",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "code editor minimap",
+        "scroll-linked position"
+      ],
+      "note": "Narrow map of the page's sections in proportion; a window box follows the scroll and can be dragged. Reduced: no glide."
+    },
+    {
+      "n": 631,
+      "id": "ORIG-01-176",
+      "name": "Chairs-up closed page",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "maintenance page",
+        "SVG scene animation"
+      ],
+      "note": "Closed page where drawn chairs go up on the tables and the light dims, with a reopening date. Reduced: chairs already up."
+    },
+    {
+      "n": 633,
+      "id": "UI-19-017",
+      "name": "Country-code phone field",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-46.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 634,
+      "id": "UI-11-044",
+      "name": "Labelled photo cursor",
+      "kit": "UI-11",
+      "category": "gallery",
+      "upstream": "apps/www/registry/magicui/pointer.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 691,
+      "id": "ORIG-01-208",
+      "name": "Citrus slice drift",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "parallax layers",
+        "SVG symbol reuse"
+      ],
+      "note": "Drawn citrus slices turn and drift at different depths around a clear middle; seeded, transforms only. Reduced: slices at rest."
+    },
+    {
+      "n": 692,
+      "id": "ORIG-01-209",
+      "name": "Kitchen unit converter",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "ingredient density table",
+        "balance scale"
+      ],
+      "note": "Converts grams, cups and spoons for a chosen ingredient from a density table while a balance settles. Reduced: scale drawn level."
+    },
+    {
+      "n": 693,
+      "id": "UI-19-019",
+      "name": "Typed time field",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-37.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 694,
+      "id": "ICON-05-002",
+      "name": "Autumn harvest doodles",
+      "kit": "ICON-05",
+      "category": "gallery",
+      "upstream": "icons-animated/pumpkin.svg",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 695,
+      "id": "ORIG-01-210",
+      "name": "Doneness guide",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "steak doneness scale",
+        "range input with value text"
+      ],
+      "note": "Rare to well-done slider crossfades a drawn cut and describes colour and feel in words; no temperatures. Reduced: drawing swaps."
+    },
+    {
+      "n": 696,
+      "id": "ANIM-10-004",
+      "name": "Account menu icons",
+      "kit": "ANIM-10",
+      "category": "nav",
+      "upstream": "icons/huge/user-circle-icon.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 698,
+      "id": "ANIM-10-005",
+      "name": "Form and save state icons",
+      "kit": "ANIM-10",
+      "category": "status",
+      "upstream": "icons/lucide/loader-circle-icon.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 699,
+      "id": "ORIG-01-211",
+      "name": "Colour-in placemat",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "paint by region",
+        "SVG to canvas export"
+      ],
+      "note": "Children's line drawing: pick a crayon, tap areas to fill, Undo, Clear and Save picture as a local file. Reduced: instant fills."
+    },
+    {
+      "n": 700,
+      "id": "ORIG-01-212",
+      "name": "Occasion table preview",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "add-on checklist",
+        "layered SVG illustration"
+      ],
+      "note": "Switches add candle, flowers, card or high chair to a drawn table; a line lists requests and paid extras. Reduced: no drop-in."
+    },
+    {
+      "n": 701,
+      "id": "ANIM-06-002",
+      "name": "Menu section icons",
+      "kit": "ANIM-06",
+      "category": "menu",
+      "upstream": "registry/icons/pizza.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 702,
+      "id": "ORIG-01-213",
+      "name": "Shortcut list sheet",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "keyboard shortcut help",
+        "kbd element"
+      ],
+      "note": "Question mark opens the page's key list; pressing a key lights its row; ignored while typing. Reduced: no slide."
+    },
+    {
+      "n": 703,
+      "id": "ORIG-01-214",
+      "name": "Paper lantern row",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "paper lantern",
+        "CSS preserve-3d"
+      ],
+      "note": "Lit CSS 3D paper lanterns with a word on each face; hover or tap turns one and it sways to rest. Reduced: faces swap."
+    },
+    {
+      "n": 704,
+      "id": "ORIG-01-215",
+      "name": "Balanced quote mobile",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "kinetic mobile sculpture",
+        "damped pendulum"
+      ],
+      "note": "Guest quotes hang from a balanced mobile that drifts; the pointer pushes an arm and it settles level. Reduced: still and level."
+    },
+    {
+      "n": 705,
+      "id": "ORIG-01-216",
+      "name": "Recipe index box",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "index card file",
+        "WAI-ARIA tabs pattern"
+      ],
+      "note": "Tin of tabbed index cards; choosing a tab riffles back and raises that recipe with yield, time and four lines. Reduced: no riffle."
+    },
+    {
+      "n": 706,
+      "id": "ICON-05-003",
+      "name": "Wedding party doodles",
+      "kit": "ICON-05",
+      "category": "gallery",
+      "upstream": "icons-animated/love-letter.svg",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 707,
+      "id": "ORIG-01-217",
+      "name": "Ribbon banner title",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "heraldic ribbon banner",
+        "SVG path morphing"
+      ],
+      "note": "Title on a drawn ribbon that unrolls from the middle, folds back at both ends and fits the words. Reduced: unrolled already."
+    },
+    {
+      "n": 708,
+      "id": "ORIG-01-218",
+      "name": "Printed tray liner",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "printed greaseproof paper",
+        "SVG pattern element"
+      ],
+      "note": "Dish names as a repeating printed pattern, quarter-turned and slightly off register, printed in one sweep. Reduced: already printed."
+    },
+    {
+      "n": 709,
+      "id": "ORIG-01-219",
+      "name": "Limited menu notice",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "service degradation notice",
+        "disclosure pattern"
+      ],
+      "note": "When the oven or bar is down: the reason, what is still served, the rest folded away and when it returns. Reduced: instant fold."
+    },
+    {
+      "n": 710,
+      "id": "UI-19-020",
+      "name": "Reference photo drop",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-545.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 711,
+      "id": "ORIG-01-220",
+      "name": "Flavour wheel",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "tasting wheel",
+        "sunburst diagram"
+      ],
+      "note": "Two-ring tasting wheel; choosing a family turns it up, opens finer notes and lists drinks. Reduced: highlight, no turn."
+    },
+    {
+      "n": 712,
+      "id": "ANIM-12-001",
+      "name": "Burger toggle set",
+      "kit": "ANIM-12",
+      "category": "nav",
+      "upstream": "src/Spin.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 713,
+      "id": "ANIM-11-001",
+      "name": "Shopfront icons",
+      "kit": "ANIM-11",
+      "category": "info",
+      "upstream": "src/registry/icons/storefront.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 714,
+      "id": "ICON-05-004",
+      "name": "Garden terrace doodles",
+      "kit": "ICON-05",
+      "category": "gallery",
+      "upstream": "icons-animated/flower.svg",
+      "added": "2026-12-25"
     }
   ]
 }

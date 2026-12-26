@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-076",
+  "n": 520,
+  "name": "Gingham cloth",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "gingham-cloth.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "gingham weave",
+      "layered CSS gradients"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A static picnic or casual menu background that needs a woven cloth feel without hiding the copy.",
+  "changes": []
+}

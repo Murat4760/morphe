@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-099",
+  "n": 543,
+  "name": "Order cut-off line",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["booking", "menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "order-cutoff-line.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "order-by cut-off message",
+      "business-day calculation"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A collection menu that needs to say exactly which day an order can be ready for.",
+  "changes": []
+}

@@ -1,0 +1,43 @@
+{
+  "id": "UI-19-020",
+  "n": 710,
+  "name": "Reference photo drop",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": [
+    "booking"
+  ],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": [
+    "component.tsx",
+    "use-file-upload.ts",
+    "button.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-545.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Collecting one cake, table or event reference photo during a private dining or celebration booking.",
+  "changes": [
+    "Rewired registry imports to local files and copied use-file-upload and the Origin button beside the component.",
+    "Rewired the button's shared class-name helper import from the registry path to @/lib/utils.",
+    "Renamed the default export to ReferencePhotoDrop.",
+    "Changed the copy to a cake, table or event reference-photo flow and removed the upstream documentation link and promotional caption.",
+    "Removed SVG from the accepted image types.",
+    "Added the privacy sentence that the photo stays on the device and nothing is uploaded.",
+    "Added object-URL cleanup on hook unmount in addition to the upstream replacement, removal and clear cleanup.",
+    "Converted the drop-area layout, spacing, text and icon sizing to container-relative units so the 280px card remains readable.",
+    "Gave the choose-photo button a 44px minimum target height.",
+    "Enlarged the remove-photo button from 32px to a 44px square target.",
+    "Replaced the upstream lint-tool-specific any-ref escape hatches with a typed React input ref."
+  ]
+}

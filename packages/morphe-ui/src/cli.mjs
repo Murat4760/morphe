@@ -6,7 +6,7 @@ import { decode } from "./master-code.mjs";
 // Items are read from this commit of the public repository, so a published
 // version of the CLI keeps working even when the repository moves on.
 // Override with --ref or MORPHE_REF (a tag, branch or commit).
-export const DEFAULT_REF = "d489bb18ab092a8c5ec2f06e2f9f8a34c54c5c81";
+export const DEFAULT_REF = "9b1e5f1d22c58f4f95bcb1dcc064feb52f759a0f";
 export const REPO = "Murat4760/morphe";
 const RAW_BASE = "https://raw.githubusercontent.com";
 const ID_PATTERN = /^[A-Z]{2,5}-\d{2}-\d{3}$/;

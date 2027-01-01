@@ -1,6 +1,6 @@
 {
   "name": "morphe-ui",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Pick Morphe UI components and copy them into your project. A small CLI that pulls items from the public Morphe repository.",
   "type": "module",
   "license": "MIT",

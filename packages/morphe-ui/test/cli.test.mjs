@@ -61,7 +61,8 @@ function setup(files = fakeRepo()) {
     const repoPath = rest.slice(rest.indexOf("/") + 1);
     if (files[repoPath] === undefined) return { ok: false, status: 404, text: async () => "404: Not Found" };
     if (files[repoPath] instanceof Error) throw files[repoPath];
-    return { ok: true, status: 200, text: async () => files[repoPath] };
+    const body = Buffer.from(files[repoPath]);
+    return { ok: true, status: 200, text: async () => body.toString("utf8"), arrayBuffer: async () => Uint8Array.from(body).buffer };
   };
   const call = (argv, extra = {}) => run(argv, { fetch, cwd: dir, out: (t) => out.push(t), err: (t) => err.push(t), ...extra });
   return { dir, out, err, call, requests, cleanup: () => fs.rmSync(dir, { recursive: true, force: true }) };
@@ -156,6 +157,18 @@ test("add copies files, utils, metadata and the third-party note, and reports pa
   assert.match(notice, /### UI-01\n\nMIT License\n\nCopyright \(c\) Prims/);
   assert.match(t.out.join("\n"), /npm install motion@"\^14.14.0" clsx@"\^2.1.1" tailwind-merge@"\^3.7.1"/);
   assert.deepEqual(fs.readdirSync(out).sort(), ["THIRD-PARTY.md", "UI-01-001", "UI-11-018", "lib", "morphe.json"]);
+  t.cleanup();
+});
+
+test("add copies binary files byte for byte", async () => {
+  const bytes = Buffer.from([0x1a, 0x45, 0xdf, 0xa3, 0x00, 0xff, 0xfe, 0x80]);
+  const base = "apps/web/library/items/orig-01-001";
+  const t = setup(fakeRepo({
+    [`${base}/item.json`]: JSON.stringify({ ...orig, files: ["component.tsx", "clip.webm"] }),
+    [`${base}/clip.webm`]: bytes,
+  }));
+  assert.equal(await t.call(["add", "ORIG-01-001"]), 0);
+  assert.deepEqual(fs.readFileSync(path.join(t.dir, "morphe", "ORIG-01-001", "clip.webm")), bytes);
   t.cleanup();
 });
 

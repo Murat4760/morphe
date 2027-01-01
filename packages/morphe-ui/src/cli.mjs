@@ -94,7 +94,7 @@ function safeFileName(file) {
 
 function makeSource(fetchImpl, ref) {
   const url = (repoPath) => `${RAW_BASE}/${REPO}/${ref}/${repoPath}`;
-  async function get(repoPath) {
+  async function request(repoPath) {
     let response;
     try {
       response = await fetchImpl(url(repoPath), { signal: AbortSignal.timeout(30000) });
@@ -103,8 +103,11 @@ function makeSource(fetchImpl, ref) {
     }
     if (response.status === 404) throw new UserError(`Not found in ${REPO} at ${ref}: ${repoPath}`);
     if (!response.ok) throw new UserError(`GitHub answered ${response.status} for ${repoPath}. Try again in a minute.`);
-    return response.text();
+    return response;
   }
+  const get = async (repoPath) => (await request(repoPath)).text();
+  // Component files can be video, PDF or images, so they are kept as bytes.
+  const getBytes = async (repoPath) => Buffer.from(await (await request(repoPath)).arrayBuffer());
   async function getJson(repoPath) {
     const text = await get(repoPath);
     try {
@@ -113,7 +116,7 @@ function makeSource(fetchImpl, ref) {
       throw new UserError(`${repoPath} at ${ref} is not valid JSON.`);
     }
   }
-  return { get, getJson };
+  return { get, getBytes, getJson };
 }
 
 const itemDir = (id) => `apps/web/library/items/${id.toLowerCase()}`;
@@ -303,10 +306,10 @@ async function cmdAdd(args, flags, source, io, cwd) {
   const downloaded = new Map();
   for (const item of items) {
     const files = new Map();
-    for (const file of item.files) files.set(file, await source.get(`${itemDir(item.id)}/${file}`));
+    for (const file of item.files) files.set(file, await source.getBytes(`${itemDir(item.id)}/${file}`));
     downloaded.set(item.id, files);
   }
-  const usesUtils = items.filter((item) => [...downloaded.get(item.id).values()].some((text) => text.includes("@/lib/utils")));
+  const usesUtils = items.filter((item) => [...downloaded.get(item.id).values()].some((bytes) => bytes.includes("@/lib/utils")));
 
   let existing = [];
   const metadataPath = path.join(target, "morphe.json");
@@ -347,10 +350,10 @@ async function cmdAdd(args, flags, source, io, cwd) {
     const staging = path.join(target, `.staging-${item.id}-${process.pid}`);
     await fs.rm(staging, { recursive: true, force: true });
     try {
-      for (const [file, text] of downloaded.get(item.id)) {
+      for (const [file, bytes] of downloaded.get(item.id)) {
         const out = path.join(staging, file);
         await fs.mkdir(path.dirname(out), { recursive: true });
-        await fs.writeFile(out, text);
+        await fs.writeFile(out, bytes);
       }
       if (flags.force) await fs.rm(dir, { recursive: true, force: true });
       await fs.rename(staging, dir);

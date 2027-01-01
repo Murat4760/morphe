@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-196",
+  "n": 666,
+  "name": "Stencil crate heading",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "stencil-crate-heading.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "stencil lettering",
+      "SVG mask and turbulence filter"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A short menu or hero heading with a hand-painted crate sign feeling.",
+  "changes": []
+}

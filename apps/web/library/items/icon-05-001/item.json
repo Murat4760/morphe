@@ -1,0 +1,30 @@
+{
+  "id": "ICON-05-001",
+  "n": 689,
+  "name": "Winter holiday doodles",
+  "kit": "ICON-05",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["LICENSE-oreo.md", "assets.ts", "artwork.ts", "component.tsx", "winter-holiday-doodles.css"],
+  "source": {
+    "repo": "https://github.com/oreo-design/doodle-icons",
+    "commit": "deb03773adde7207c17f4dc58c901e230dd98018",
+    "path": "icons-animated/christmas-ornament.svg"
+  },
+  "licence": "MIT",
+  "goodFor": "A seasonal menu or gallery card that needs hand-drawn winter holiday illustrations with a gentle drawn-in movement.",
+  "changes": [
+    "Copied the exact path geometry, drawing durations, delays and boil-filter settings from icons-animated/christmas-ornament.svg, santa-hat.svg, snowman.svg, gingerbread-man.svg, candy-cane.svg, gift-bag.svg, snowflake.svg, confetti.svg, party-hat.svg and birthday-candle.svg into local artwork data.",
+    "Packaged the exact upstream MIT licence as LICENSE-oreo.md.",
+    "Inlined the SVG drawings as React JSX instead of separate SVG files and kept the transparent 48 by 48 rect element from each upstream SVG.",
+    "Moved the shared SVG presentation rules and draw keyframes into scoped CSS so the copied icons do not style every bare path on the page; boil-filter ids are unique for repeated inline sets.",
+    "Added animation-iteration-count: 1 to make explicit the upstream default single draw iteration.",
+    "The boiling displacement filter is applied only while an icon is on screen; the seed animation and filter are removed when it leaves the viewport or motion is reduced, stopping the constant repaint cost. Off-screen re-entry can restart the draw.",
+    "Standalone reduced motion renders the finished artwork without drawing or boiling. In the library preview reduced motion is explicitly overridden so the recorded item still demonstrates the copied animation.",
+    "Wrapped the SVGs in a small React API. Icons are decorative by default; an optional title prop makes an icon an accessible image."
+  ]
+}

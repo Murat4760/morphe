@@ -1,0 +1,23 @@
+.candle-glow-vignette {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #14181a;
+  color: #eef0ec;
+}
+
+.candle-glow-canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.candle-glow-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  width: 100%;
+}

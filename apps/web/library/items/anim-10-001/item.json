@@ -1,0 +1,39 @@
+{
+  "id": "ANIM-10-001",
+  "n": 676,
+  "name": "Ticket and event icons",
+  "kit": "ANIM-10",
+  "category": "booking",
+  "slots": ["booking", "button"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "use-preview-reduced-motion.ts",
+    "ticket-check-icon.tsx",
+    "ticket-percent-icon.tsx",
+    "ticket-plus-icon.tsx",
+    "calendar-days-icon.tsx",
+    "megaphone-icon.tsx",
+    "mic-vocal-icon.tsx",
+    "music-icon.tsx",
+    "qr-code-icon.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Avijit07x/animateicons",
+    "commit": "06faab6a218c9d730862528989834a9e2cb867b4",
+    "path": "icons/lucide/ticket-icon.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "A small event booking list where each night gets its own animated ticket or stage icon.",
+  "changes": [
+    "Added the AnimateIcons and Lucide copyright and permission notices to the copied files, plus the Feather notice required by the music shape.",
+    "Copied the sibling ticket, calendar, stage and door-pass icon modules and re-exported them from component.tsx so the set resolves as one item.",
+    "Typed forwarded mouse events as required React mouse events instead of using upstream `any` casts.",
+    "Made the reduced-motion gate aware of the library preview so explicit Play can animate while standalone reduced-motion use stays still."
+  ]
+}

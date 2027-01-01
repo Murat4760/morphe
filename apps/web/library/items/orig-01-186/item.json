@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-186",
+  "n": 649,
+  "name": "Terrace sun times",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["location"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "solar.ts", "terrace-sun-times.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "solar position equations",
+      "sun path diagram"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing guests when a terrace is in direct sun on a chosen date without calling a weather service.",
+  "changes": []
+}

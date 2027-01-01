@@ -1,0 +1,296 @@
+.hms {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.hms *,
+.hms *::before,
+.hms *::after {
+  box-sizing: border-box;
+}
+
+.hms-scene {
+  position: relative;
+  width: 94cqw;
+  height: 53cqw;
+  margin: 1.5cqw auto 0;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+  overflow: hidden;
+}
+
+.hms-heading {
+  position: absolute;
+  top: 2.1cqw;
+  left: 4cqw;
+  right: 4cqw;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.15cqw;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.hms-heading span:first-child {
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.15cqw;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  text-transform: none;
+}
+
+.hms-rail {
+  position: absolute;
+  top: 8.1cqw;
+  left: 4cqw;
+  right: 4cqw;
+  height: 0.75cqw;
+  border-radius: 999px;
+  background: var(--color-ink, #14181a);
+}
+
+.hms-rail::before,
+.hms-rail::after {
+  content: "";
+  position: absolute;
+  top: -0.55cqw;
+  width: 1.85cqw;
+  height: 1.85cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 50%;
+  background: var(--color-paper, #eef0ec);
+}
+
+.hms-rail::before {
+  left: -0.8cqw;
+}
+
+.hms-rail::after {
+  right: -0.8cqw;
+}
+
+.hms-list {
+  position: absolute;
+  top: 8.4cqw;
+  left: 4cqw;
+  right: 4cqw;
+  display: grid;
+  grid-template-columns: repeat(var(--hms-count), minmax(0, 1fr));
+  gap: 2.2cqw;
+  height: 42cqw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hms-item {
+  display: flex;
+  min-width: 0;
+  justify-content: center;
+}
+
+.hms-strip {
+  position: relative;
+  display: flex;
+  width: 17cqw;
+  min-width: 0;
+  height: 100%;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.hms-cord {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 3.4cqw;
+  background: var(--color-steel, #5c666b);
+}
+
+.hms-cord::before {
+  content: "";
+  position: absolute;
+  top: -0.15cqw;
+  left: 50%;
+  width: 1.25cqw;
+  height: 1.25cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 50%;
+  background: var(--color-paper, #eef0ec);
+  transform: translateX(-50%);
+}
+
+.hms-swing {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 34cqw;
+  margin-top: 3.1cqw;
+  transform-origin: 50% 0;
+  animation-name: hms-sway;
+  animation-duration: 4.2s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+.hms-item:nth-child(2n) .hms-swing {
+  animation-duration: 4.9s;
+  animation-delay: -1.4s;
+}
+
+.hms-item:nth-child(3n) .hms-swing {
+  animation-duration: 3.8s;
+  animation-delay: -2.2s;
+}
+
+.hms-turn {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform-style: preserve-3d;
+  transition-property: transform;
+  transition-duration: 520ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hms-strip[data-active="true"] .hms-turn {
+  transform: rotateY(180deg);
+}
+
+.hms-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.55cqw;
+  border-radius: 1.1cqw;
+  background: var(--color-paper, #eef0ec);
+  box-shadow: 0 0.35cqw 0 rgba(20, 24, 26, 0.05);
+  backface-visibility: hidden;
+}
+
+.hms-face::before {
+  content: "";
+  position: absolute;
+  top: 1cqw;
+  left: 50%;
+  width: 1.1cqw;
+  height: 1.1cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 50%;
+  background: var(--color-white, #ffffff);
+  transform: translateX(-50%);
+}
+
+.hms-face--front {
+  padding: 3.1cqw 1cqw 1.4cqw;
+}
+
+.hms-face--back {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+  transform: rotateY(180deg);
+}
+
+.hms-name {
+  display: block;
+  max-height: 100%;
+  overflow: hidden;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 4.15cqw;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 0.95;
+  text-transform: lowercase;
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+}
+
+.hms-price {
+  display: block;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 7.2cqw;
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  transform: translateY(0.5cqw);
+}
+
+.hms-under {
+  position: absolute;
+  top: 38.3cqw;
+  left: 50%;
+  display: none;
+  min-width: 8cqw;
+  padding: 0.4cqw 0.6cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.7cqw;
+  background: var(--color-white, #ffffff);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.25cqw;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  transform: translateX(-50%);
+  font-variant-numeric: tabular-nums;
+}
+
+.hms-strip:hover .hms-face--front,
+.hms-strip:focus-visible .hms-face--front {
+  border-color: var(--color-ink, #14181a);
+}
+
+.hms-strip:focus-visible {
+  outline-offset: 1cqw;
+}
+
+.hms[data-reduced="true"] .hms-swing {
+  animation-name: none;
+}
+
+.hms[data-reduced="true"] .hms-turn {
+  transition-duration: 1ms;
+  transform: none;
+}
+
+.hms[data-reduced="true"] .hms-strip[data-active="true"] .hms-turn {
+  transform: none;
+}
+
+.hms[data-reduced="true"] .hms-under {
+  display: block;
+}
+
+@keyframes hms-sway {
+  from {
+    transform: rotate(-1.7deg);
+  }
+  to {
+    transform: rotate(1.5deg);
+  }
+}

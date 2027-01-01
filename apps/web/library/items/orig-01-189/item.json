@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-189",
+  "n": 656,
+  "name": "Candle glow vignette",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "booking"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "candle-glow-vignette.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["candle flicker", "layered sine noise"]
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet evening booking message that needs a warm pool of light without a hero-sized effect.",
+  "changes": []
+}

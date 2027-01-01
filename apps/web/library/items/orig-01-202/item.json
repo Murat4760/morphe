@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-202",
+  "n": 681,
+  "name": "Dish memory pairs",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dish-memory-pairs.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["memory card game", "3D card flip"]
+  },
+  "licence": "MIT",
+  "goodFor": "A small interactive gallery or newsletter block that turns four dish photographs into a compact memory game.",
+  "changes": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-190",
+  "n": 657,
+  "name": "Sliding photo puzzle",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "sliding-photo-puzzle.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["fifteen puzzle", "permutation parity"]
+  },
+  "licence": "MIT",
+  "goodFor": "A playful gallery feature for a restaurant dish photo that visitors can solve with taps or arrow keys.",
+  "changes": []
+}

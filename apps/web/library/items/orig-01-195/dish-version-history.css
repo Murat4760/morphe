@@ -1,0 +1,235 @@
+.dvh {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 1.4%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.dvh *,
+.dvh *::before,
+.dvh *::after {
+  box-sizing: border-box;
+}
+
+.dvh__card {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  grid-template-columns: minmax(0, 41fr) minmax(0, 59fr);
+  overflow: hidden;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 4px;
+  border-radius: clamp(7px, 1.6cqw, 11px);
+  background: var(--color-white, #ffffff);
+}
+
+.dvh__visual {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-right: 1px solid var(--color-rail, #c9cec8);
+  background:
+    radial-gradient(circle at 50% 54%, rgba(20, 24, 26, 0.055) 0 31%, transparent 32%),
+    var(--color-paper, #eef0ec);
+}
+
+.dvh__plate {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.dvh__items {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation-name: dvh-plate-in;
+  animation-duration: 320ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: both;
+}
+
+.dvh[data-motion="still"] .dvh__items {
+  animation-name: none;
+}
+
+.dvh__panel {
+  display: flex;
+  min-width: 0;
+  min-height: 0;
+  flex-direction: column;
+  padding: clamp(6px, 2.1cqw, 14px);
+}
+
+.dvh__details {
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+}
+
+.dvh__eyebrow {
+  margin: 0 0 0.2em;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: clamp(0.5rem, 2.25cqw, 0.72rem);
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.dvh__details h2 {
+  margin: 0 0 0.35em;
+  overflow-wrap: anywhere;
+  font-family: var(--font-display, ui-sans-serif, system-ui, sans-serif);
+  font-size: clamp(0.82rem, 4.5cqw, 1.3rem);
+  font-weight: 850;
+  letter-spacing: -0.02em;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+
+.dvh__change,
+.dvh__baseline,
+.dvh__reason {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: clamp(0.56rem, 2.75cqw, 0.86rem);
+  line-height: 1.18;
+}
+
+.dvh__change {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0 0.45em;
+  margin-top: 0.32em;
+}
+
+.dvh__change span {
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 0.82em;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.dvh__change ins,
+.dvh__change del,
+.dvh__change strong {
+  min-width: 0;
+  font-weight: 730;
+}
+
+.dvh__change ins {
+  text-decoration-color: var(--color-ink, #14181a);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
+.dvh__change del {
+  color: var(--color-steel, #5c666b);
+  text-decoration-thickness: 2px;
+}
+
+.dvh__baseline {
+  margin-top: 0.35em;
+  color: var(--color-steel, #5c666b);
+  font-weight: 700;
+}
+
+.dvh__reason {
+  margin-top: 0.45em;
+  color: var(--color-steel, #5c666b);
+  font-weight: 650;
+}
+
+.dvh__steps {
+  display: flex;
+  flex: none;
+  gap: clamp(3px, 0.7cqw, 7px);
+  padding-top: clamp(5px, 1.4cqw, 10px);
+}
+
+.dvh__step {
+  position: relative;
+  display: grid;
+  min-width: 0;
+  min-height: 44px;
+  flex: 1 1 0;
+  place-items: center;
+  overflow: hidden;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-radius: 7px;
+  background: var(--color-white, #ffffff);
+  cursor: pointer;
+}
+
+.dvh__step[data-active] {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.dvh__step:focus-within {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+.dvh__step input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+  opacity: 0;
+}
+
+.dvh__step span {
+  max-width: 100%;
+  overflow: hidden;
+  padding: 0 0.25em;
+  font-size: clamp(0.55rem, 2.7cqw, 0.83rem);
+  font-weight: 800;
+  line-height: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dvh__empty {
+  margin: auto;
+  padding: 1em;
+  font-size: 1rem;
+}
+
+@keyframes dvh-plate-in {
+  from {
+    opacity: 0.25;
+    transform: scale(0.94) rotate(-2deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@container (max-width: 310px) {
+  .dvh__panel {
+    padding: 6px;
+  }
+
+  .dvh__details h2 {
+    margin-bottom: 0.2em;
+  }
+
+  .dvh__change {
+    gap: 0 0.3em;
+  }
+}

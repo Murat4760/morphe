@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-177",
+  "n": 635,
+  "name": "Tasting flight board",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "tasting-flight-board.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "tasting flight",
+      "roving tabindex"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A short drinks or coffee flight where guests choose each pour in tasting order.",
+  "changes": []
+}

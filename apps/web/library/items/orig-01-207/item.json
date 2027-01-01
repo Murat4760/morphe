@@ -1,0 +1,22 @@
+{
+  "id": "ORIG-01-207",
+  "n": 690,
+  "name": "Offline menu copy",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "offline-menu-copy.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["offline-first pattern", "Cache API states"]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu footer or settings line that explains whether a local copy of the menu is kept on the guest's phone.",
+  "changes": [
+    "Shows the states only and stores nothing itself: save, refresh and remove the real copy in onKeep, onUpdate and onRemove."
+  ]
+}

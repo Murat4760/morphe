@@ -1,0 +1,39 @@
+{
+  "id": "ANIM-07-001",
+  "n": 651,
+  "name": "Checkout and payment icons",
+  "kit": "ANIM-07",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "credit-card.tsx",
+    "banknotes.tsx",
+    "receipt-percent.tsx",
+    "receipt-refund.tsx",
+    "shopping-bag.tsx",
+    "shopping-cart.tsx",
+    "lock-closed.tsx",
+    "shield-check.tsx",
+    "check-badge.tsx",
+    "qr-code.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Aniket-508/heroicons-animated",
+    "commit": "01faa651f1f74533a410a080849826669872c540",
+    "path": "packages/react/src/icons/credit-card.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Restaurant checkout actions whose small payment icons confirm hover, focus or a step change.",
+  "changes": [
+    "Copied the nine sibling payment and checkout icon modules and re-exported all ten icons from component.tsx.",
+    "Added the Heroicons MIT notice as a comment in the barrel and in each copied icon file.",
+    "The icons animate on hover or through their ref only; demo.tsx shows how to add focus and reduced-motion handling."
+  ]
+}

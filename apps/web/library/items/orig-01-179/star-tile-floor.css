@@ -1,0 +1,105 @@
+@keyframes stf-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes stf-tint-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: var(--stf-final-opacity);
+  }
+}
+
+.stf {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+}
+
+.stf-ground {
+  fill: var(--color-paper, #eef0ec);
+}
+
+.stf-line {
+  fill: none;
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation-name: stf-draw;
+  animation-duration: 560ms;
+  animation-timing-function: cubic-bezier(0.35, 0, 0.2, 1);
+  animation-iteration-count: 1;
+  animation-delay: var(--stf-delay, 0ms);
+  animation-fill-mode: forwards;
+}
+
+.stf-connector {
+  stroke: var(--color-steel, #5c666b);
+  stroke-width: 3.2;
+  opacity: 0.72;
+}
+
+.stf-cross-line {
+  stroke-width: 3.8;
+}
+
+.stf-tint {
+  opacity: 0;
+  animation-name: stf-tint-in;
+  animation-duration: 390ms;
+  animation-timing-function: ease-out;
+  animation-iteration-count: 1;
+  animation-delay: calc(var(--stf-delay, 0ms) + 390ms);
+  animation-fill-mode: both;
+}
+
+.stf-star-tint {
+  --stf-final-opacity: 0.075;
+  fill: var(--color-ink, #14181a);
+}
+
+.stf-cross-tint {
+  --stf-final-opacity: 0.16;
+  fill: var(--color-steel, #5c666b);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stf-line,
+  .stf-tint {
+    animation-name: none;
+  }
+
+  .stf-line {
+    stroke-dashoffset: 0;
+  }
+
+  .stf-tint {
+    opacity: var(--stf-final-opacity);
+  }
+
+  [data-preview-item] .stf-line {
+    animation-name: stf-draw;
+    animation-duration: 560ms;
+    animation-timing-function: cubic-bezier(0.35, 0, 0.2, 1);
+    animation-iteration-count: 1;
+    animation-delay: var(--stf-delay, 0ms);
+    animation-fill-mode: forwards;
+  }
+
+  [data-preview-item] .stf-tint {
+    animation-name: stf-tint-in;
+    animation-duration: 390ms;
+    animation-timing-function: ease-out;
+    animation-iteration-count: 1;
+    animation-delay: calc(var(--stf-delay, 0ms) + 390ms);
+    animation-fill-mode: both;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "UI-11-045",
+  "n": 670,
+  "name": "Day and evening switch",
+  "kit": "UI-11",
+  "category": "nav",
+  "slots": ["nav", "menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx", "day-evening-switch.css"],
+  "source": {
+    "repo": "https://github.com/magicuidesign/magicui",
+    "commit": "6874efdc42dec5d5d52005743abc69bf0e8c9fe7",
+    "path": "apps/www/registry/magicui/animated-theme-toggler.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant navigation control that switches a scoped menu or section between day and evening presentation without changing the whole page theme.",
+  "changes": [
+    "Preserved the upstream button concept, Sun and Moon iconography, 400ms default duration and all seven clip-path shape calculations.",
+    "Replaced whole-document html.dark mutation, localStorage persistence and the page-wide view transition with a scoped day/evening state on the component container.",
+    "Clip-path coordinates are measured inside the scoped container and reveal a second themed layer with the Web Animations API instead of ::view-transition-new(root).",
+    "The outgoing themed content remains underneath while the incoming themed layer is clipped open from the button, so text and menu content participate in the same reveal.",
+    "Added controlled and uncontrolled day/evening state, dynamic accessible button text, aria-pressed, a 44px default target, container cleanup and reduced-motion immediate switching outside the library preview.",
+    "Added scoped day/evening tokens in day-evening-switch.css using the library palette; no upstream page CSS applies."
+  ]
+}

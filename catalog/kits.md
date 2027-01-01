@@ -1,6 +1,6 @@
 # Kit catalog
 
-40 rows. Repo facts are from the GitHub API on 2026-11-29 (the last five rows: 2026-12-25); the date column is the last push. Kits with a non-open licence (Commons Clause, custom or unclear terms) are not listed.
+42 rows. Repo facts are from the GitHub API on 2026-11-29 (the ANIM-06 to ANIM-12 and ICON-05 rows: 2026-12-25); the date column is the last push. Kits with a non-open licence (Commons Clause, custom or unclear terms) are not listed.
 
 Verdicts: "Maintainer" is the 24 November decision. "Evidence" follows the rules in kits.json. Where they differ, both stand.
 
@@ -42,6 +42,8 @@ Verdicts: "Maintainer" is the 24 November decision. "Evidence" follows the rules
 | ICON-04 | Matita icons | MIT | 54 | 2026-12-20 | none | - | watch | pending |
 | ORIG-01 | Morphe originals | MIT | - | - | none | - | watch | pending |
 | ANIM-06 | LivelyIcons | MIT + Lucide ISC | 2 | 2026-02-10 | none | - | watch | pending |
+| ANIM-07 | Heroicons Animated | MIT | 219 | 2026-12-24 | none | - | watch | pending |
+| ANIM-08 | Hugeicons Animated | MIT | 115 | 2026-12-21 | none | - | watch | pending |
 | ANIM-10 | AnimateIcons | MIT + Lucide ISC | 1601 | 2026-12-03 | none | - | keep | pending |
 | ANIM-11 | Phosphor Animated | MIT | 8 | 2026-08-28 | none | - | watch | pending |
 | ANIM-12 | Hamburger React | MIT | 1034 | 2026-12-24 | none | - | watch | pending |
@@ -85,6 +87,8 @@ Verdicts: "Maintainer" is the 24 November decision. "Evidence" follows the rules
 - ICON-04 Matita icons: watch. The repo is 2 months old (created 2026-10-02). Icon shortlist 2026-12-20 kept items from it; the maintainer approved building them.
 - ORIG-01 Morphe originals: watch. Written in this repo, so the repo age, activity and install rules do not apply. Originals are allowed only to fill gaps.
 - ANIM-06 LivelyIcons: watch. No push for ten months and under a year old. Review 2026-12-25 kept components from it.
+- ANIM-07 Heroicons Animated: watch. The repo is under a year old (created 2026-01-03). Review 2026-12-25 kept components from it.
+- ANIM-08 Hugeicons Animated: watch. The repo is five months old (created 2026-07-15). Review 2026-12-25 kept components from it.
 - ANIM-10 AnimateIcons: keep. Active, over a year old and nothing to install. Review 2026-12-25 kept components from it.
 - ANIM-11 Phosphor Animated: watch. The repo is four months old (created 2026-08-19). Review 2026-12-25 kept components from it.
 - ANIM-12 Hamburger React: watch. GitHub reports a push on 2026-12-24, but the last commit on master is from 2024-12-22. Review 2026-12-25 kept components from it.

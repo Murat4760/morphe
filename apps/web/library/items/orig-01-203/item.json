@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-203",
+  "n": 682,
+  "name": "Loaf slicer",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["menu", "booking"],
+  "trigger": "click",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "@types/three": "^0.187.0",
+    "three": "^0.187.0"
+  },
+  "files": ["component.tsx", "loaf-slicer.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["extruded profile geometry", "render on demand"]
+  },
+  "licence": "MIT",
+  "goodFor": "A bakery menu or bread booking block where guests choose how thickly a small loaf is sliced.",
+  "changes": []
+}

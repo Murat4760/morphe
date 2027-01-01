@@ -10,7 +10,7 @@ npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz info UI-11-018
 npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz add UI-11-018
 ```
 
-`list` searches the 548 components, `info` shows what one needs and where it came from, and `add` copies it into `./morphe`. In the rest of this page, `morphe-ui` stands for `npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz`.
+`list` searches the 598 components, `info` shows what one needs and where it came from, and `add` copies it into `./morphe`. In the rest of this page, `morphe-ui` stands for `npx https://murat4760.github.io/morphe/downloads/morphe-ui.tgz`.
 
 > It is not on the npm registry. An npm release (`npx morphe-ui`) may come later; until then use the URL above. A pinned copy of each version is at `https://murat4760.github.io/morphe/downloads/morphe-ui-0.2.0.tgz`.
 

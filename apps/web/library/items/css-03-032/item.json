@@ -1,0 +1,28 @@
+{
+  "id": "CSS-03-032",
+  "n": 644,
+  "name": "Dinner idea reels",
+  "kit": "CSS-03",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "drum-slot-voucher.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/drum-slot-voucher/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A menu feature that playfully suggests a starter, main and dessert combination.",
+  "changes": [
+    "Port the upstream reel geometry, spin planning, stopper spring, lever drag and click behaviour from drum-slot-voucher.js into a typed React effect with per-instance cleanup.",
+    "Keep the upstream reel and lever element structure and CSS shading, scoped under .dir so library items do not collide.",
+    "Copy the shared --ease-spring and --ease-in tokens onto the component root and read them there instead of document.documentElement.",
+    "Replace voucher, code, prize, venue and price content with starter, main and dessert ideas; outcomes are structured props rather than space-separated data-results text.",
+    "Size the demo layout with container-relative units, use animation longhands in the reduced-motion branch, and keep the lever visible because React only renders the scripted component.",
+    "Put the spinning state and resulting course names in the ticket's polite live region because the reels themselves are hidden from screen readers."
+  ]
+}

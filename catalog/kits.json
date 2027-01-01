@@ -1,6 +1,6 @@
 {
   "generated": "2026-11-29",
-  "count": 40,
+  "count": 42,
   "verdictRules": {
     "keep": "Usable licence for client sites, pushed within 6 months, repo at least 12 months old, install verified or nothing to install.",
     "watch": "Usable, with a named caveat: young repo, quiet for over 6 months, site-only terms, or install not verified.",
@@ -1610,6 +1610,94 @@
         "value": "watch",
         "reasons": [
           "No push for ten months and under a year old.",
+          "Review 2026-12-25 kept components from it."
+        ],
+        "date": "2026-12-25"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ANIM-07",
+      "slug": "heroicons-animated",
+      "name": "Heroicons Animated",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "animated icons",
+        "checkout"
+      ],
+      "site": "https://heroicons-animated.com",
+      "repo": "https://github.com/Aniket-508/heroicons-animated",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 219,
+      "lastPush": "2026-12-24",
+      "created": "2026-01-03",
+      "factsDate": "2026-12-25",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named icons from packages/react/src/icons at the pinned commit. The @heroicons-animated/react package is not installed.",
+        "source": "packages/react/src/icons/credit-card.tsx"
+      },
+      "goodFor": "Checkout, payment and arrow icons with one short motion each and a ref to start it from the parent.",
+      "badFor": "Hover only: no keyboard trigger and no reduced-motion check, so the item has to add both. The shapes are Heroicons (MIT, Tailwind Labs) and the repo carries no Heroicons notice, so add it in a comment.",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is under a year old (created 2026-01-03).",
+          "Review 2026-12-25 kept components from it."
+        ],
+        "date": "2026-12-25"
+      },
+      "verdictsDiffer": false,
+      "demo": "pending",
+      "demoComponent": null,
+      "demoNote": "Research only."
+    },
+    {
+      "id": "ANIM-08",
+      "slug": "hugeicons-animated",
+      "name": "Hugeicons Animated",
+      "kind": "animation",
+      "framework": "React",
+      "motionLevel": "subtle",
+      "useCases": [
+        "animated icons",
+        "order steps"
+      ],
+      "site": "https://hugeicons-animated.com",
+      "repo": "https://github.com/enesgules/hugeicons-animated",
+      "license": {
+        "label": "MIT",
+        "spdx": "MIT",
+        "clientUse": "ok"
+      },
+      "stars": 115,
+      "lastPush": "2026-12-21",
+      "created": "2026-07-15",
+      "factsDate": "2026-12-25",
+      "install": {
+        "command": null,
+        "status": "none",
+        "note": "Copy the named icons from icons/ and lib/use-icon-animation.ts at the pinned commit. It has no package to install.",
+        "source": "lib/use-icon-animation.ts"
+      },
+      "goodFor": "Icons with a small story in the motion, such as a cart that rattles along, for order steps and media controls.",
+      "badFor": "Several icons loop for as long as they are active, so stop them off screen. The shapes come from the free Hugeicons set (MIT).",
+      "verdictMaintainer": null,
+      "verdictEvidence": {
+        "value": "watch",
+        "reasons": [
+          "The repo is five months old (created 2026-07-15).",
           "Review 2026-12-25 kept components from it."
         ],
         "date": "2026-12-25"

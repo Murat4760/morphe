@@ -1,0 +1,29 @@
+{
+  "id": "ORIG-01-184",
+  "n": 646,
+  "name": "Host's signed note",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": [
+    "wrapper",
+    "text"
+  ],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": [
+    "component.tsx",
+    "hosts-signed-note.css"
+  ],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "SVG path drawing",
+      "letter layout"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A warm end-of-page note where a host signs the letter before a small postscript unfolds.",
+  "changes": []
+}

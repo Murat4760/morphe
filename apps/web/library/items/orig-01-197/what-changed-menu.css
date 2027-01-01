@@ -1,0 +1,244 @@
+@keyframes wcm-row-in {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes wcm-strike-draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.wcm {
+  color: var(--color-foreground, #14181a);
+  font-family: inherit;
+}
+
+.wcm-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.wcm-kicker {
+  margin: 0 0 0.125rem;
+  color: var(--color-muted-foreground, #5c666b);
+  font-size: 0.68em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.wcm-title {
+  margin: 0;
+  font-size: 1.16em;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1;
+}
+
+.wcm-toggle {
+  min-width: 44px;
+  min-height: 44px;
+  margin: -0.55rem -0.55rem 0 0;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.68em;
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.wcm-toggle:hover {
+  background: color-mix(in srgb, currentColor 6%, transparent);
+}
+
+.wcm-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.wcm-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.25rem;
+  margin-top: 0.55rem;
+}
+
+.wcm-group {
+  min-width: 0;
+  padding: 0.3rem 0.35rem;
+  border: 1px solid color-mix(in srgb, currentColor 12%, transparent);
+  border-radius: 0.5rem;
+  line-height: 1.1;
+}
+
+.wcm-count {
+  font-size: 0.86em;
+  font-weight: 850;
+}
+
+.wcm-status {
+  margin-left: 0.2rem;
+  font-size: 0.64em;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.wcm-names {
+  display: block;
+  overflow: hidden;
+  margin-top: 0.18rem;
+  color: var(--color-muted-foreground, #5c666b);
+  font-size: 0.58em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wcm-group-new {
+  border-color: color-mix(in srgb, #2f7d5b 42%, transparent);
+}
+
+.wcm-group-back {
+  border-color: color-mix(in srgb, #386e8f 42%, transparent);
+}
+
+.wcm-group-gone {
+  border-color: color-mix(in srgb, #8f4e46 42%, transparent);
+}
+
+.wcm-list {
+  display: grid;
+  gap: 0;
+  margin: 0.55rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.wcm-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 0.42rem;
+  min-height: 1.3rem;
+  padding: 0.17rem 0;
+  border-top: 1px solid color-mix(in srgb, currentColor 9%, transparent);
+  animation-name: wcm-row-in;
+  animation-duration: 360ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.wcm-row:nth-child(2) { animation-delay: 50ms; }
+.wcm-row:nth-child(3) { animation-delay: 100ms; }
+.wcm-row:nth-child(4) { animation-delay: 150ms; }
+.wcm-row:nth-child(5) { animation-delay: 200ms; }
+.wcm-row:nth-child(6) { animation-delay: 250ms; }
+.wcm-row:nth-child(7) { animation-delay: 300ms; }
+
+.wcm-badge {
+  width: 2.45rem;
+  color: var(--color-muted-foreground, #5c666b);
+  font-size: 0.54em;
+  font-weight: 850;
+  letter-spacing: 0.035em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.wcm-badge-new { color: #2f7d5b; }
+.wcm-badge-back { color: #386e8f; }
+.wcm-badge-gone { color: #8f4e46; }
+
+.wcm-dish {
+  min-width: 0;
+}
+
+.wcm-name {
+  font-size: 0.78em;
+  font-weight: 760;
+  line-height: 1.15;
+}
+
+.wcm-detail {
+  display: block;
+  overflow: hidden;
+  color: var(--color-muted-foreground, #5c666b);
+  font-size: 0.61em;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.wcm-price {
+  font-size: 0.7em;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.wcm ins,
+.wcm del {
+  position: relative;
+  display: inline-block;
+  text-decoration: none;
+}
+
+.wcm ins::after,
+.wcm del::after {
+  position: absolute;
+  right: -0.08em;
+  left: -0.08em;
+  height: 0.09em;
+  border-radius: 999px;
+  content: "";
+  animation-name: wcm-strike-draw;
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+
+.wcm ins::after {
+  bottom: -0.08em;
+  background: #2f7d5b;
+  opacity: 0.6;
+}
+
+.wcm del::after {
+  top: 52%;
+  background: #8f4e46;
+  opacity: 0.9;
+}
+
+.wcm-row-gone .wcm-name,
+.wcm-row-gone .wcm-detail,
+.wcm-row-gone .wcm-price {
+  opacity: 0.58;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wcm-row,
+  .wcm ins::after,
+  .wcm del::after {
+    animation-name: none;
+  }
+
+  .wcm ins::after,
+  .wcm del::after {
+    transform: scaleX(1);
+  }
+}

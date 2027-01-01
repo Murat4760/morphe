@@ -1,6 +1,6 @@
 {
   "note": "Append only. n and id are permanent.",
-  "count": 548,
+  "count": 598,
   "items": [
     {
       "n": 12,
@@ -5563,6 +5563,613 @@
       "category": "gallery",
       "upstream": "apps/www/registry/magicui/pointer.tsx",
       "added": "2026-12-25"
+    },
+    {
+      "n": 635,
+      "id": "ORIG-01-177",
+      "name": "Tasting flight board",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "tasting flight",
+        "roving tabindex"
+      ],
+      "note": "Wooden paddle with four glasses, light to dark; choosing one raises it with note, strength and price. Reduced: outline, no rise."
+    },
+    {
+      "n": 636,
+      "id": "CSS-03-030",
+      "name": "Slim-on-scroll header",
+      "kit": "CSS-03",
+      "category": "nav",
+      "upstream": "patterns/sticky-header/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 637,
+      "id": "ORIG-01-178",
+      "name": "Place setting guide",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "formal place setting",
+        "SVG hit areas",
+        "roving tabindex"
+      ],
+      "note": "Place setting from above; hover or focus names a piece, course buttons light the pieces used. Reduced: tone change, no lift."
+    },
+    {
+      "n": 638,
+      "id": "ORIG-01-179",
+      "name": "Star tile floor",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "star and cross tiling",
+        "SVG pattern element"
+      ],
+      "note": "Eight-point star and cross tiles drawn from geometry; lines run out once, then tint. Reduced: drawn at once."
+    },
+    {
+      "n": 639,
+      "id": "ANIM-08-001",
+      "name": "Order tracking icons",
+      "kit": "ANIM-08",
+      "category": "status",
+      "upstream": "icons/shopping-cart-01.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 640,
+      "id": "ORIG-01-180",
+      "name": "Slide reel viewer",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "stereo slide reel",
+        "stepped rotation"
+      ],
+      "note": "Round reel with seven windows clicks one place per press; the viewer photo changes behind a shutter blink. Reduced: no turn or blink."
+    },
+    {
+      "n": 641,
+      "id": "ORIG-01-181",
+      "name": "Lazy Susan table",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "lazy Susan",
+        "CSS perspective",
+        "momentum and snap"
+      ],
+      "note": "Round tray of six dishes at an angle; drag or arrows spin it with momentum and it settles on a named dish. Reduced: steps."
+    },
+    {
+      "n": 642,
+      "id": "CSS-03-031",
+      "name": "Terrace weather by the hour",
+      "kit": "CSS-03",
+      "category": "info",
+      "upstream": "patterns/morph-weather-icon/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 643,
+      "id": "ORIG-01-182",
+      "name": "Repeat booking dates",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "recurrence rule",
+        "Intl.DateTimeFormat"
+      ],
+      "note": "Selects build a repeat rule such as every second Thursday; the next six dates show as chips that can be skipped. Reduced: no stagger."
+    },
+    {
+      "n": 644,
+      "id": "CSS-03-032",
+      "name": "Dinner idea reels",
+      "kit": "CSS-03",
+      "category": "menu",
+      "upstream": "patterns/drum-slot-voucher/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 645,
+      "id": "ORIG-01-183",
+      "name": "Dumbwaiter to top",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "back to top link",
+        "dumbwaiter"
+      ],
+      "note": "Small lift on a side rail tracks reading; its bell sends lift and page to the top and the doors open. Reduced: page jumps."
+    },
+    {
+      "n": 646,
+      "id": "ORIG-01-184",
+      "name": "Host's signed note",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "SVG path drawing",
+        "letter layout"
+      ],
+      "note": "Short host letter whose signature draws after the last line, then a P.S. unfolds. Invented mark. Reduced: all present at once."
+    },
+    {
+      "n": 647,
+      "id": "ORIG-01-185",
+      "name": "Hanging menu strips",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "vertical writing mode",
+        "hanging paper menus"
+      ],
+      "note": "Dishes on hanging paper strips with vertical lettering that sway; hover or focus turns one to its price. Reduced: still, prices below."
+    },
+    {
+      "n": 649,
+      "id": "ORIG-01-186",
+      "name": "Terrace sun times",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "solar position equations",
+        "sun path diagram"
+      ],
+      "note": "Sun arc from latitude, longitude and date by the solar equations, with the hours the terrace gets sun marked. No network. Reduced: no travel."
+    },
+    {
+      "n": 650,
+      "id": "ORIG-01-187",
+      "name": "Moka pot progress",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "moka pot",
+        "progress element"
+      ],
+      "note": "Stovetop pot as progress: water warms, coffee climbs and fills the top; percentage or a waiting loop, in text. Reduced: quarter steps."
+    },
+    {
+      "n": 651,
+      "id": "ANIM-07-001",
+      "name": "Checkout and payment icons",
+      "kit": "ANIM-07",
+      "category": "booking",
+      "upstream": "packages/react/src/icons/credit-card.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 652,
+      "id": "ORIG-01-188",
+      "name": "Drink compass",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "perceptual map",
+        "nearest neighbour search"
+      ],
+      "note": "Drinks on a mild-strong and short-long map; moving a marker names the three nearest with lines. Reduced: lines appear at once."
+    },
+    {
+      "n": 654,
+      "id": "UI-10-025",
+      "name": "Hover-play video tile",
+      "kit": "UI-10",
+      "category": "gallery",
+      "upstream": "apps/www/registry/default/ui/hover-video-player.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 655,
+      "id": "ANIM-06-001",
+      "name": "Hotel stay icons",
+      "kit": "ANIM-06",
+      "category": "info",
+      "upstream": "registry/icons/hotel.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 656,
+      "id": "ORIG-01-189",
+      "name": "Candle glow vignette",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "candle flicker",
+        "layered sine noise"
+      ],
+      "note": "Warm pool of light with a slow noise flicker and dark edges behind a short message; under three changes a second. Reduced: steady."
+    },
+    {
+      "n": 657,
+      "id": "ORIG-01-190",
+      "name": "Sliding photo puzzle",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "fifteen puzzle",
+        "permutation parity"
+      ],
+      "note": "Dish photo as nine sliding tiles with a gap; solvable Shuffle, Show picture, move count. Reduced: tiles jump."
+    },
+    {
+      "n": 659,
+      "id": "ORIG-01-191",
+      "name": "Flexible evening grid",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "availability matrix",
+        "WAI-ARIA grid pattern"
+      ],
+      "note": "Seven days by three sittings, each cell free, few left or full in words and pattern; arrow keys move; sample data. Reduced: no slide."
+    },
+    {
+      "n": 661,
+      "id": "ORIG-01-192",
+      "name": "Find on this menu",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "find in page",
+        "CSS Custom Highlight API"
+      ],
+      "note": "Search marks every match in the menu text and steps through them, 2 of 7, hiding nothing. Reduced: jumps to the match."
+    },
+    {
+      "n": 662,
+      "id": "ORIG-01-193",
+      "name": "House playlist turntable",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "turntable tonearm",
+        "record sleeve list"
+      ],
+      "note": "Turning record with sleeves; choosing one lifts the arm, swaps the disc and lowers it. Invented titles, no audio. Reduced: still record, instant swap."
+    },
+    {
+      "n": 663,
+      "id": "ORIG-01-194",
+      "name": "Spice jar shelf",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "lathe geometry",
+        "render on demand"
+      ],
+      "note": "three.js jars on a shelf; choosing a spice slides its jar forward and names its dishes. Shapes only. Reduced: lit, not moved."
+    },
+    {
+      "n": 665,
+      "id": "ORIG-01-195",
+      "name": "Dish version history",
+      "kit": "ORIG-01",
+      "category": "proof",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "version history",
+        "ins and del elements"
+      ],
+      "note": "One dish through its versions: steps change a drawn plate and mark what was added, removed or changed, and why. Reduced: versions swap."
+    },
+    {
+      "n": 666,
+      "id": "ORIG-01-196",
+      "name": "Stencil crate heading",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "stencil lettering",
+        "SVG mask and turbulence filter"
+      ],
+      "note": "Heading cut as a stencil with letter bridges and a sprayed edge; one pass of paint fills it. Reduced: painted from the start."
+    },
+    {
+      "n": 667,
+      "id": "CSS-03-033",
+      "name": "Hinged answer flaps",
+      "kit": "CSS-03",
+      "category": "info",
+      "upstream": "patterns/panel-faq-hinge/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 668,
+      "id": "UI-19-018",
+      "name": "Typed date picker",
+      "kit": "UI-19",
+      "category": "booking",
+      "upstream": "apps/origin/registry/default/components/comp-41.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 669,
+      "id": "ORIG-01-197",
+      "name": "What changed on the menu",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "changelog",
+        "ins and del elements"
+      ],
+      "note": "New, Back and Gone dishes since a date; Show the old menu puts gone dishes back, struck through. Reduced: no drawing."
+    },
+    {
+      "n": 670,
+      "id": "UI-11-045",
+      "name": "Day and evening switch",
+      "kit": "UI-11",
+      "category": "nav",
+      "upstream": "apps/www/registry/magicui/animated-theme-toggler.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 671,
+      "id": "ORIG-01-198",
+      "name": "Baking tray count",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "pictogram chart",
+        "isotype"
+      ],
+      "note": "Tray of twelve drawn buns empties with the count prop; the text says how many are left and when it was set. Reduced: no hop."
+    },
+    {
+      "n": 672,
+      "id": "UI-15-009",
+      "name": "Four-photo regroup",
+      "kit": "UI-15",
+      "category": "gallery",
+      "upstream": "packages/ui/src/components/scroll-choreography.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 673,
+      "id": "ORIG-01-199",
+      "name": "Flour dust surface",
+      "kit": "ORIG-01",
+      "category": "background",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "destination-out compositing",
+        "particle settling"
+      ],
+      "note": "Floured dark counter; the pointer wipes a trail to the message and flour settles back. Text readable without it. Reduced: cleared patch."
+    },
+    {
+      "n": 675,
+      "id": "ANIM-08-002",
+      "name": "Media control icons",
+      "kit": "ANIM-08",
+      "category": "gallery",
+      "upstream": "icons/play.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 676,
+      "id": "ANIM-10-001",
+      "name": "Ticket and event icons",
+      "kit": "ANIM-10",
+      "category": "booking",
+      "upstream": "icons/lucide/ticket-icon.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 677,
+      "id": "ORIG-01-200",
+      "name": "Heat tolerance filter",
+      "kit": "ORIG-01",
+      "category": "menu",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "thermometer scale",
+        "WAI-ARIA slider pattern"
+      ],
+      "note": "Thermometer slider sets heat tolerance; hotter dishes dim and state their level in words; count announced. Reduced: no fade."
+    },
+    {
+      "n": 678,
+      "id": "ANIM-07-002",
+      "name": "Arrow and scroll cue icons",
+      "kit": "ANIM-07",
+      "category": "nav",
+      "upstream": "packages/react/src/icons/arrow-right.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 679,
+      "id": "ANIM-10-002",
+      "name": "Refit and repair icons",
+      "kit": "ANIM-10",
+      "category": "status",
+      "upstream": "icons/lucide/wrench-icon.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 680,
+      "id": "ORIG-01-201",
+      "name": "Lost and found shelf",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "lost property log",
+        "shelf display"
+      ],
+      "note": "Found items as line drawings on a shelf; choosing one lifts it with where it was left and how to collect it. Reduced: no lift."
+    },
+    {
+      "n": 681,
+      "id": "ORIG-01-202",
+      "name": "Dish memory pairs",
+      "kit": "ORIG-01",
+      "category": "gallery",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "memory card game",
+        "3D card flip"
+      ],
+      "note": "Eight face-down cards hide four dish pairs; two turn at a time, tries counted, names shown. Reduced: faces swap without turning."
+    },
+    {
+      "n": 682,
+      "id": "ORIG-01-203",
+      "name": "Loaf slicer",
+      "kit": "ORIG-01",
+      "category": "3d",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "extruded profile geometry",
+        "render on demand"
+      ],
+      "note": "three.js loaf; a thickness slider moves the cut marks and fans the slices, with count and size in words. Reduced: still, slices apart."
+    },
+    {
+      "n": 683,
+      "id": "ANIM-10-003",
+      "name": "Offer and loyalty icons",
+      "kit": "ANIM-10",
+      "category": "proof",
+      "upstream": "icons/lucide/badge-percent-icon.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 684,
+      "id": "ORIG-01-204",
+      "name": "Stitched linen heading",
+      "kit": "ORIG-01",
+      "category": "text",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "running stitch",
+        "stroke-dasharray"
+      ],
+      "note": "Letters stitched into linen, one stitch at a time behind a needle, on a woven ground. Reduced: finished stitching."
+    },
+    {
+      "n": 685,
+      "id": "ORIG-01-205",
+      "name": "Order again card",
+      "kit": "ORIG-01",
+      "category": "booking",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "reorder pattern",
+        "localStorage"
+      ],
+      "note": "Last order kept on this device; change quantities, drop a line, Put in basket bumps the count. Reduced: count updates without travel."
+    },
+    {
+      "n": 686,
+      "id": "UI-10-026",
+      "name": "Rise-up dish card",
+      "kit": "UI-10",
+      "category": "menu",
+      "upstream": "apps/www/registry/default/ui/shift-card.tsx",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 687,
+      "id": "ORIG-01-206",
+      "name": "Recently viewed dishes",
+      "kit": "ORIG-01",
+      "category": "nav",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "recently viewed items",
+        "localStorage"
+      ],
+      "note": "Last five opened dishes, newest first, kept on this device; opening one moves it forward; Clear. Reduced: no slide."
+    },
+    {
+      "n": 688,
+      "id": "CSS-03-034",
+      "name": "Voice note player",
+      "kit": "CSS-03",
+      "category": "info",
+      "upstream": "patterns/wave-voice-note/style.css",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 689,
+      "id": "ICON-05-001",
+      "name": "Winter holiday doodles",
+      "kit": "ICON-05",
+      "category": "gallery",
+      "upstream": "icons-animated/christmas-ornament.svg",
+      "added": "2026-12-25"
+    },
+    {
+      "n": 690,
+      "id": "ORIG-01-207",
+      "name": "Offline menu copy",
+      "kit": "ORIG-01",
+      "category": "status",
+      "upstream": "",
+      "added": "2026-12-25",
+      "inspiredBy": [
+        "offline-first pattern",
+        "Cache API states"
+      ],
+      "note": "Says if the menu is kept on this phone, its size and last update, with Keep, Update and Remove; demo simulated. Reduced: no sweep."
     },
     {
       "n": 691,

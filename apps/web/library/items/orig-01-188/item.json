@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-188",
+  "n": 652,
+  "name": "Drink compass",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "drink-compass.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["perceptual map", "nearest neighbour search"]
+  },
+  "licence": "MIT",
+  "goodFor": "Helping a guest choose a drink by strength and serve length without reading a long menu.",
+  "changes": []
+}

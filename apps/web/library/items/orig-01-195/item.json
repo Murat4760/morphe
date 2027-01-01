@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-195",
+  "n": 665,
+  "name": "Dish version history",
+  "kit": "ORIG-01",
+  "category": "proof",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dish-version-history.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "version history",
+      "ins and del elements"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Showing how a signature dish changed before explaining the version served now.",
+  "changes": []
+}

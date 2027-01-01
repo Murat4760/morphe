@@ -1,0 +1,24 @@
+{
+  "id": "ORIG-01-178",
+  "n": 637,
+  "name": "Place setting guide",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["menu", "wrapper"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "place-setting-guide.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "formal place setting",
+      "SVG hit areas",
+      "roving tabindex"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Explaining a formal restaurant place setting and which pieces each course uses.",
+  "changes": []
+}

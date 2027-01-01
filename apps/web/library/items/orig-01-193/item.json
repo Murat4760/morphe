@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-193",
+  "n": 662,
+  "name": "House playlist turntable",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["wrapper", "footer"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "house-playlist-turntable.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "turntable tonearm",
+      "record sleeve list"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A footer or atmosphere panel that shows a restaurant's invented playlist artwork without playing audio.",
+  "changes": []
+}

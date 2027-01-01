@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-192",
+  "n": 661,
+  "name": "Find on this menu",
+  "kit": "ORIG-01",
+  "category": "nav",
+  "slots": ["nav", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "find-on-this-menu.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "find in page",
+      "CSS Custom Highlight API"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Helping guests locate an ingredient or dish on a long menu without hiding the rest of the menu.",
+  "changes": []
+}

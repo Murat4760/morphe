@@ -1,0 +1,40 @@
+{
+  "id": "ANIM-10-003",
+  "n": 683,
+  "name": "Offer and loyalty icons",
+  "kit": "ANIM-10",
+  "category": "proof",
+  "slots": ["reviews", "menu"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "use-preview-reduced-motion.ts",
+    "ticket-percent-icon.tsx",
+    "gift-icon.tsx",
+    "trophy-icon.tsx",
+    "star-check-icon.tsx",
+    "heart-handshake-icon.tsx",
+    "coins-icon.tsx",
+    "diamond-percent-icon.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Avijit07x/animateicons",
+    "commit": "06faab6a218c9d730862528989834a9e2cb867b4",
+    "path": "icons/lucide/badge-percent-icon.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "A small loyalty or offer list where each factual benefit has a quiet animated icon.",
+  "changes": [
+    "Added the AnimateIcons copyright notice and Lucide ISC notice to the copied files.",
+    "Copied the sibling ticket-percent-icon.tsx, gift-icon.tsx, trophy-icon.tsx, star-check-icon.tsx, heart-handshake-icon.tsx, coins-icon.tsx and diamond-percent-icon.tsx modules and re-exported them from component.tsx so the set resolves as one item.",
+    "Typed forwarded mouse events as required React mouse events instead of using upstream `any` casts.",
+    "Made mouse callbacks run for callers as well as the icon animation.",
+    "Added focus and blur animation triggers alongside hover.",
+    "Made the reduced-motion gate aware of the library preview so explicit Play can animate while standalone reduced-motion use stays still."
+  ]
+}

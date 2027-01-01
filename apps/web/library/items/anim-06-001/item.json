@@ -1,0 +1,42 @@
+{
+  "id": "ANIM-06-001",
+  "n": 655,
+  "name": "Hotel stay icons",
+  "kit": "ANIM-06",
+  "category": "info",
+  "slots": ["wrapper", "location"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "icons/bathtub.tsx",
+    "icons/concierge.tsx",
+    "icons/hotel-bed.tsx",
+    "icons/hotel-key.tsx",
+    "icons/luggage.tsx",
+    "icons/parking.tsx",
+    "icons/pool.tsx",
+    "icons/room-service.tsx",
+    "icons/spa.tsx",
+    "lib/lively-provider.tsx",
+    "lib/types.ts",
+    "lib/use-lively-animation.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/livelyicons/icons",
+    "commit": "0e31bca9a4722582f43217637bf6031cf021f63d",
+    "path": "registry/icons/hotel.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "A compact service list for rooms above a restaurant or a small hotel dining room.",
+  "changes": [
+    "Copy the Hotel implementation as component.tsx and the nine sibling icon components plus three registry helper files, with the item-level re-exports after the Hotel implementation.",
+    "Point kit-internal aliases at the copied local helper files; the shared cn import still uses @/lib/utils.",
+    "Add the Lucide ISC licence notice as a comment in each copied icon file.",
+    "Type LivelyIconProps as SVG attributes excluding motion-reserved keys because motion/svg has incompatible prop types under React 19."
+  ]
+}

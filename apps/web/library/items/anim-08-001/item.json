@@ -1,0 +1,37 @@
+{
+  "id": "ANIM-08-001",
+  "n": 639,
+  "name": "Order tracking icons",
+  "kit": "ANIM-08",
+  "category": "status",
+  "slots": ["booking", "wrapper"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "credit-card.tsx",
+    "checkmark-circle-02.tsx",
+    "clock-01.tsx",
+    "notification-03.tsx",
+    "home-01.tsx",
+    "star.tsx",
+    "use-icon-animation.ts"
+  ],
+  "source": {
+    "repo": "https://github.com/enesgules/hugeicons-animated",
+    "commit": "97395edd0fcef1db3032f3a54fe90de414436578",
+    "path": "icons/shopping-cart-01.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Order or collection status steps whose icons confirm the active stage with small motion.",
+  "changes": [
+    "Added the Hugeicons Animated and Hugeicons copyright and permission notices to the copied files.",
+    "Changed the copied icons' use-icon-animation imports from the kit alias to the local helper file.",
+    "Re-exported the copied credit-card, checkmark-circle-02, clock-01, notification-03, home-01 and star icons from component.tsx so the order-status family resolves as one item.",
+    "Added a root ref inside use-icon-animation and each copied icon so reduced motion can be preview-aware: standalone reduced-motion use stays still while an explicit library preview Play can animate."
+  ]
+}

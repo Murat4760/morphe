@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-198",
+  "n": 671,
+  "name": "Baking tray count",
+  "kit": "ORIG-01",
+  "category": "status",
+  "slots": ["menu", "wrapper"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "baking-tray-count.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["pictogram chart", "isotype"]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu or kitchen status card that shows how many baked portions are still available from one tray.",
+  "changes": []
+}

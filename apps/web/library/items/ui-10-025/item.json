@@ -1,0 +1,35 @@
+{
+  "id": "UI-10-025",
+  "n": 654,
+  "name": "Hover-play video tile",
+  "kit": "UI-10",
+  "category": "gallery",
+  "slots": ["gallery", "menu"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.84.0",
+    "motion": "^14.14.0",
+    "radix-ui": "~1.6.7"
+  },
+  "files": ["component.tsx", "button.tsx", "slider.tsx", "webm.ts", "kitchen-oven.webm"],
+  "source": {
+    "repo": "https://github.com/nolly-studio/cult-ui",
+    "commit": "d71b1428b811c2779d46ea41b7ef8c9f9c9991c2",
+    "path": "apps/www/registry/default/ui/hover-video-player.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "Show a short kitchen or dining-room clip when a guest points at or focuses a menu tile.",
+  "changes": [
+    "Delete Vimeo URL detection, the remote Vimeo SDK loader and the embedded Vimeo player branch so the component makes no network requests beyond its own video source.",
+    "Replace the next/image thumbnail with a plain responsive img and add thumbnailAlt and ariaLabel props.",
+    "Copy the kit Button and Slider locally, import them through relative paths and point Slider at the radix-ui package instead of @radix-ui/react-slider.",
+    "Remove upstream debug console.log calls and use ReturnType<typeof setTimeout> instead of NodeJS.Timeout.",
+    "Track keyboard focus as well as hover so focusing the tile starts playback and moving focus away pauses it; include focus in overlay and controls visibility and add a visible focus ring.",
+    "Use touch-like pointer media queries instead of viewport width for mobile behaviour and give hover or focus playback priority so keyboard focus starts playback at any width.",
+    "Use modern black/50 overlay utilities instead of the removed bg-opacity helper classes.",
+    "Package the venue-neutral demo clip inside the item folder with the webm module declaration and type-only asset reference pattern used by UI-11-011."
+  ]
+}

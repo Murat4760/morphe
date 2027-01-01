@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-179",
+  "n": 638,
+  "name": "Star tile floor",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "footer"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "star-tile-floor.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "star and cross tiling",
+      "SVG pattern element"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A quiet geometric restaurant background behind a short hero or footer message.",
+  "changes": []
+}

@@ -1,0 +1,224 @@
+.dwt {
+  container-type: inline-size;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.dwt *,
+.dwt *::before,
+.dwt *::after {
+  box-sizing: border-box;
+}
+
+.dwt-scroll {
+  width: calc(100% - 17cqw);
+  height: 55cqw;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 1.8cqw 2cqw 8cqw 1.8cqw;
+  scrollbar-width: thin;
+}
+
+.dwt-scroll:focus-visible {
+  outline-offset: -2px;
+}
+
+.dwt-rail {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  width: 17cqw;
+  height: 55cqw;
+  min-width: 47px;
+  flex-direction: column;
+  border-left: 1px solid var(--color-rail, #c9cec8);
+  background: var(--color-white, #ffffff);
+}
+
+.dwt-shaft {
+  position: relative;
+  flex: 1;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-rail, #c9cec8);
+  background: repeating-linear-gradient(0deg, transparent 0 4cqw, rgb(92 102 107 / .18) 4cqw calc(4cqw + 1px)), var(--color-white, #ffffff);
+}
+
+.dwt-cable {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: var(--color-steel, #5c666b);
+  opacity: 0.5;
+}
+
+.dwt-lift {
+  position: absolute;
+  left: 16%;
+  width: 68%;
+  height: 36%;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 0.9cqw;
+  background: var(--color-white, #ffffff);
+  box-shadow: 0 0.8cqw 1.6cqw rgb(20 24 26 / 0.16);
+  transition-property: top;
+  transition-duration: 120ms;
+  transition-timing-function: linear;
+}
+
+.dwt-door {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  background: var(--color-paper, #eef0ec);
+  transition-property: transform;
+  transition-duration: 360ms;
+  transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.dwt-door-left {
+  left: 0;
+  border-right: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0.8cqw 0 0 0.8cqw;
+}
+
+.dwt-door-right {
+  right: 0;
+  border-left: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 0 0.8cqw 0.8cqw 0;
+}
+
+.dwt-lift[data-open="true"] .dwt-door-left {
+  transform: translateX(-82%);
+}
+
+.dwt-lift[data-open="true"] .dwt-door-right {
+  transform: translateX(82%);
+}
+
+.dwt-tray {
+  position: absolute;
+  left: 24%;
+  right: 24%;
+  bottom: 16%;
+  height: 18%;
+  border-radius: 999px 999px 0 0;
+  border: 1px solid var(--color-steel, #5c666b);
+  border-bottom-width: 0.45cqw;
+  opacity: 0;
+  transition-property: opacity;
+  transition-duration: 240ms;
+  transition-timing-function: ease-out;
+}
+
+.dwt-lift[data-open="true"] .dwt-tray {
+  opacity: 0.55;
+}
+
+.dwt-bell {
+  display: grid;
+  width: 100%;
+  min-height: max(15.8cqw, 44px);
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition-property: background-color, transform;
+  transition-duration: 140ms;
+  transition-timing-function: ease-out;
+}
+
+.dwt-bell:hover {
+  background: var(--color-paper, #eef0ec);
+}
+
+.dwt-bell:active {
+  transform: scale(0.97);
+}
+
+.dwt-bell svg {
+  width: 5cqw;
+  min-width: 18px;
+  height: 5cqw;
+  min-height: 18px;
+}
+
+.dwt-page {
+  display: grid;
+  gap: 2cqw;
+}
+
+.dwt-page h2 {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 6.2cqw;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+.dwt-page > p {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.4cqw;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.dwt-course {
+  padding: 2cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-radius: 1.6cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.dwt-course h3 {
+  margin: 0 0 1cqw;
+  font-size: 3.8cqw;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.dwt-course ul {
+  display: grid;
+  gap: 1.2cqw;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dwt-course li {
+  display: flex;
+  justify-content: space-between;
+  gap: 2cqw;
+  font-size: 3.2cqw;
+  font-weight: 650;
+  line-height: 1.15;
+}
+
+.dwt-course li span:last-child {
+  color: var(--color-steel, #5c666b);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.dwt[data-motion="reduced"] .dwt-lift,
+.dwt[data-motion="reduced"] .dwt-door,
+.dwt[data-motion="reduced"] .dwt-bell {
+  transition-duration: 1ms;
+}
+
+.dwt[data-motion="reduced"] .dwt-bell:active {
+  transform: none;
+}

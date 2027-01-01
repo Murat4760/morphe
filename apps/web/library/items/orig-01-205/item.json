@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-205",
+  "n": 685,
+  "name": "Order again card",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking", "menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "order-again-card.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["reorder pattern", "localStorage"]
+  },
+  "licence": "MIT",
+  "goodFor": "A returning-guest ordering panel that brings back the last order stored on the same device.",
+  "changes": []
+}

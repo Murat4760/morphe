@@ -1,0 +1,37 @@
+{
+  "id": "ANIM-07-002",
+  "n": 678,
+  "name": "Arrow and scroll cue icons",
+  "kit": "ANIM-07",
+  "category": "nav",
+  "slots": ["nav", "button"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "use-preview-reduced-motion.ts",
+    "arrow-down.tsx",
+    "arrow-long-right.tsx",
+    "arrow-up-right.tsx",
+    "arrow-top-right-on-square.tsx",
+    "arrow-path.tsx",
+    "chevron-down.tsx",
+    "chevron-double-down.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Aniket-508/heroicons-animated",
+    "commit": "01faa651f1f74533a410a080849826669872c540",
+    "path": "packages/react/src/icons/arrow-right.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A compact link list or scroll cue where each arrow gives a small motion on hover and focus.",
+  "changes": [
+    "Added the Heroicons Animated and Heroicons copyright and permission notices to the copied files; the upstream repo carries no Heroicons notice.",
+    "Copied the sibling down, up-right, external, refresh and chevron icon modules and re-exported them from component.tsx so the set resolves as one item.",
+    "Added a reduced-motion gate that skips the hover and ref-triggered animation, made preview-aware so explicit Play still animates."
+  ]
+}

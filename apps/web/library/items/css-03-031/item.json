@@ -1,0 +1,26 @@
+{
+  "id": "CSS-03-031",
+  "n": 642,
+  "name": "Terrace weather by the hour",
+  "kit": "CSS-03",
+  "category": "info",
+  "slots": ["location", "booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "weather-icon.js", "weather-icon.css", "tokens.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/morph-weather-icon/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A small terrace or outdoor seating forecast where guests can compare the next few hours.",
+  "changes": [
+    "Copied style.css as weather-icon.css, added the preview-aware reduced-motion transition restoration and the wx-on-paper colour adaptation used on the white card, and wrote only the --ease-out and --ease-inout token values it uses from the kit tokens.css.",
+    "Copied weather-icon.js, removed its document-wide auto-start, exposed its setup function plus a new destroy cleanup, and guarded its top-level window access so the client module can be server-rendered; the component calls setup from a React effect.",
+    "Made the copied reduced-motion check preview-aware so explicit library preview Play can morph while standalone reduced-motion use jumps straight to the new shape.",
+    "Replaced the upstream Kuala Terengganu page content with a four-hour restaurant terrace sample driven by props; no network requests or upstream venue copy."
+  ]
+}

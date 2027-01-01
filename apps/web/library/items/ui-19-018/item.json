@@ -1,0 +1,34 @@
+{
+  "id": "UI-19-018",
+  "n": 668,
+  "name": "Typed date picker",
+  "kit": "UI-19",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {
+    "react-aria-components": "^1.23.0",
+    "@internationalized/date": "^3.12.4",
+    "lucide-react": "^1.84.0"
+  },
+  "files": ["component.tsx", "calendar-rac.tsx", "datefield-rac.tsx", "typed-date-picker.css"],
+  "source": {
+    "repo": "https://github.com/cosscom/ui",
+    "commit": "30e2d2bc4fdfa71087dd9d14cb309323023e7fd2",
+    "path": "apps/origin/registry/default/components/comp-41.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant booking form where guests can type a date precisely or open a compact calendar, with past days blocked.",
+  "changes": [
+    "Copied the real comp-41 composition together with the real calendar-rac and datefield-rac helpers it depends on.",
+    "Repointed the helpers' shared class-name utility import from the upstream registry alias to @/lib/utils.",
+    "Raised the date input and calendar trigger button to a 44px minimum target height or width.",
+    "Removed the upstream Built with credit and link line.",
+    "Made the picker controllable through value, open-state, minimum-date, label, description and name props; the minimum defaults to today in the local timezone.",
+    "Added an adjacent plain-language message that changes to an error when the typed date is before the minimum.",
+    "Portalled the popover into the picker's input wrapper and added scoped positioning and a small entrance animation so it can be constrained inside the demonstration frame rather than escaping to the document body.",
+    "Added the input wrapper, message and popover positioning styles in typed-date-picker.css; upstream Tailwind markup otherwise remains intact."
+  ]
+}

@@ -1,0 +1,76 @@
+.slh {
+  container-type: inline-size;
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-rail);
+  border-bottom: 4px solid var(--color-rail);
+  border-radius: 10px;
+  padding: 4cqw;
+  background-color: var(--color-white);
+  background-image:
+    repeating-linear-gradient(0deg, color-mix(in srgb, var(--color-rail) 38%, transparent) 0 1px, transparent 1px 7px),
+    repeating-linear-gradient(90deg, color-mix(in srgb, var(--color-rail) 34%, transparent) 0 1px, transparent 1px 8px),
+    linear-gradient(135deg, color-mix(in srgb, var(--color-paper) 72%, transparent), transparent);
+  color: var(--color-ink);
+}
+
+.slh-reader {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.slh-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.slh-guide,
+.slh-shadow,
+.slh-thread {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.slh-guide {
+  stroke: var(--color-steel);
+  stroke-width: 0.45;
+  stroke-dasharray: 0.3 3.8;
+  opacity: 0.34;
+}
+
+.slh-shadow {
+  stroke: var(--color-steel);
+  stroke-width: 1.45;
+  stroke-dasharray: 3.1 2.2;
+  opacity: 0.32;
+}
+
+.slh-thread {
+  stroke: var(--color-ink);
+  stroke-width: 1.08;
+  stroke-dasharray: 3.1 2.2;
+}
+
+.slh-needle {
+  fill: none;
+  stroke: var(--color-steel);
+  stroke-width: 0.55;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.slh-needle ellipse {
+  fill: var(--color-white);
+}

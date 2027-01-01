@@ -1,0 +1,26 @@
+{
+  "id": "ORIG-01-194",
+  "n": 663,
+  "name": "Spice jar shelf",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["menu", "wrapper"],
+  "trigger": "click",
+  "weight": "webgl",
+  "heroEffect": false,
+  "deps": {
+    "three": "^0.187.0",
+    "@types/three": "^0.187.0"
+  },
+  "files": ["component.tsx", "spice-jar-shelf.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "lathe geometry",
+      "render on demand"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu feature that connects whole spices with the dishes they season.",
+  "changes": []
+}

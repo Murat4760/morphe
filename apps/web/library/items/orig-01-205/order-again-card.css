@@ -1,0 +1,363 @@
+.oac {
+  container-type: inline-size;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--color-rail);
+  border-bottom: 4px solid var(--color-rail);
+  border-radius: 10px;
+  padding: 2cqw;
+  background: var(--color-white);
+  color: var(--color-ink);
+}
+
+.oac *,
+.oac *::before,
+.oac *::after {
+  box-sizing: inherit;
+}
+
+.oac-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.oac-titlewrap {
+  min-width: 0;
+}
+
+.oac-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 5.2cqw;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.oac-note {
+  margin: 0.9cqw 0 0;
+  color: var(--color-steel);
+  font-size: 2.8cqw;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.oac-undo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  margin: -4px 0;
+  border: 0;
+  padding: 0 0 1px;
+  background: transparent;
+  color: var(--color-ink);
+  font: inherit;
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.oac-basket {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 10.5cqw;
+  min-width: 30px;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-rail);
+  border-radius: 999px;
+  background: var(--color-paper);
+}
+
+.oac-basket svg {
+  width: 52%;
+  height: 52%;
+  fill: none;
+  stroke: var(--color-ink);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.oac-basket-count {
+  position: absolute;
+  right: -1cqw;
+  bottom: -1cqw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.6cqw;
+  height: 4.6cqw;
+  min-width: 18px;
+  height: 18px;
+  border: 1px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-size: 2.7cqw;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  animation-name: oac-bump;
+  animation-duration: 430ms;
+  animation-timing-function: cubic-bezier(0.2, 0.9, 0.24, 1);
+  animation-iteration-count: 1;
+}
+
+.oac[data-motion="still"] .oac-basket-count {
+  animation-name: none;
+}
+
+.oac-lines {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin: 0.6cqw 0 0;
+  padding: 0 1px 0 0;
+  overflow: auto;
+  list-style: none;
+  scrollbar-width: thin;
+}
+
+.oac-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5cqw;
+  min-height: 8cqw;
+  border-top: 1px solid var(--color-rail);
+  padding: 0.5cqw 0;
+}
+
+.oac-line:first-child {
+  border-top: 0;
+}
+
+.oac-dish {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.oac-dish strong,
+.oac-dish span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.oac-dish strong {
+  font-size: 3.25cqw;
+  line-height: 1.12;
+}
+
+.oac-dish span {
+  margin-top: 0.3cqw;
+  color: var(--color-steel);
+  font-size: 2.65cqw;
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.oac-controls {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 0.55cqw;
+}
+
+.oac-controls button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(1.25rem, 6.9cqw, 2.75rem);
+  height: clamp(1.25rem, 6.9cqw, 2.75rem);
+  border: 1px solid var(--color-rail);
+  border-radius: 999px;
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-size: 4.2cqw;
+  font-weight: 750;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 140ms, border-color 140ms, transform 90ms;
+}
+
+.oac-controls button:hover {
+  border-color: var(--color-ink);
+  background: var(--color-paper);
+}
+
+.oac-controls button:active {
+  transform: scale(0.95);
+}
+
+.oac-controls output {
+  min-width: 4cqw;
+  color: var(--color-ink);
+  font-size: 3.2cqw;
+  font-weight: 800;
+  line-height: 1;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.oac-drop {
+  color: var(--color-steel);
+}
+
+.oac-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2cqw;
+  border-top: 1px solid var(--color-rail);
+  padding-top: 1cqw;
+  margin-top: 0.6cqw;
+}
+
+.oac-total {
+  min-width: 0;
+  line-height: 1.05;
+}
+
+.oac-total span,
+.oac-total strong {
+  display: block;
+  white-space: nowrap;
+}
+
+.oac-total span {
+  color: var(--color-steel);
+  font-size: 2.7cqw;
+  font-weight: 700;
+}
+
+.oac-total strong {
+  margin-top: 0.3cqw;
+  font-size: 3.7cqw;
+  font-variant-numeric: tabular-nums;
+}
+
+.oac-put {
+  min-height: clamp(1.75rem, 8cqw, 2.75rem);
+  border: 2px solid var(--color-ink);
+  border-radius: 6px;
+  padding: 0 3.4cqw;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-size: 3.1cqw;
+  font-weight: 800;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 140ms, color 140ms, transform 90ms;
+}
+
+.oac-put:hover {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+.oac-put:active {
+  transform: scale(0.98);
+}
+
+.oac-put:disabled {
+  cursor: not-allowed;
+  opacity: 0.48;
+}
+
+.oac-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+  border-top: 1px solid var(--color-rail);
+  margin-top: 2cqw;
+  padding: 2cqw 1cqw 0;
+}
+
+.oac-empty-title {
+  margin: 0;
+  font-size: 3.8cqw;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.oac-empty-copy {
+  margin: 1.2cqw 0 0;
+  color: var(--color-steel);
+  font-size: 3.1cqw;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.oac-reader {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.oac-flight {
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  margin-left: -12px;
+  margin-top: -12px;
+  border: 1px solid var(--color-ink);
+  border-radius: 999px;
+  background: var(--color-ink);
+  color: var(--color-paper);
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1;
+  pointer-events: none;
+  animation-name: oac-fly;
+  animation-duration: 700ms;
+  animation-timing-function: cubic-bezier(0.2, 0.75, 0.25, 1);
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+}
+
+@keyframes oac-fly {
+  0% {
+    transform: translate(0, 0) scale(0.65);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  55% {
+    transform: translate(var(--oac-mid-x), var(--oac-mid-y)) scale(1.04);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--oac-end-x), var(--oac-end-y)) scale(0.42);
+    opacity: 0;
+  }
+}
+
+@keyframes oac-bump {
+  0% { transform: scale(0.72); }
+  45% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}

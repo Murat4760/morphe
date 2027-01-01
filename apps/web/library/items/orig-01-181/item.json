@@ -1,0 +1,17 @@
+{
+  "id": "ORIG-01-181",
+  "n": 641,
+  "name": "Lazy Susan table",
+  "kit": "ORIG-01",
+  "category": "3d",
+  "slots": ["menu", "gallery"],
+  "trigger": "click",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "component.css"],
+  "source": { "kind": "original", "inspiredBy": ["lazy Susan", "CSS perspective", "momentum and snap"] },
+  "licence": "MIT",
+  "goodFor": "A compact sharing-menu or dish gallery where drag momentum settles one circular dish at the front.",
+  "changes": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-183",
+  "n": 645,
+  "name": "Dumbwaiter to top",
+  "kit": "ORIG-01",
+  "category": "nav",
+  "slots": ["nav", "footer"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "dumbwaiter-to-top.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "back to top link",
+      "dumbwaiter"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A long menu or footer rail where a small lift shows reading progress and rings back to the top.",
+  "changes": []
+}

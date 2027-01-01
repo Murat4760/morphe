@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-204",
+  "n": 684,
+  "name": "Stitched linen heading",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["text", "hero"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "stitched-linen-heading.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["running stitch", "stroke-dasharray"]
+  },
+  "licence": "MIT",
+  "goodFor": "A short craft-led restaurant heading where the letters should feel sewn into the page.",
+  "changes": []
+}

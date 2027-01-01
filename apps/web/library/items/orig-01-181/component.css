@@ -1,0 +1,116 @@
+.lazy-susan-demo {
+  container-type: inline-size;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding-bottom: 56px;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+.lazy-susan-card {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 2cqw;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.lazy-susan-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+.lazy-susan-title {
+  font-size: 4cqw;
+  font-weight: 650;
+  line-height: 1;
+}
+.lazy-susan-sample {
+  font-family: var(--font-mono);
+  font-size: 3cqw;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-steel);
+}
+.lazy-susan-scene {
+  position: relative;
+  min-height: 0;
+  flex: 1;
+  margin-top: 0.5cqw;
+  perspective: 90cqw;
+  touch-action: none;
+  cursor: grab;
+  outline-offset: -2px;
+}
+.lazy-susan-scene:active {
+  cursor: grabbing;
+}
+.lazy-susan-tray {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: 38cqw;
+  height: 38cqw;
+  margin: -19cqw;
+  border-radius: 50%;
+  transform-style: preserve-3d;
+  background: radial-gradient(circle, var(--color-white) 0 56%, var(--color-paper) 57% 67%, var(--color-rail) 68% 70%, var(--color-white) 71%);
+  border: 0.45cqw solid var(--color-ink);
+  box-shadow: 0 2cqw 1cqw rgb(20 24 26 / 0.14);
+}
+.lazy-susan-dish {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10.5cqw;
+  height: 10.5cqw;
+  margin: -5.25cqw;
+  overflow: hidden;
+  border: 0.4cqw solid var(--color-ink);
+  border-radius: 50%;
+  background: var(--color-white);
+  padding: 0;
+  cursor: pointer;
+  box-shadow: 0 0.7cqw 0.8cqw rgb(20 24 26 / 0.18);
+}
+.lazy-susan-dish img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.lazy-susan-dish.is-front {
+  outline: 0.5cqw solid var(--color-ink);
+  outline-offset: 0.4cqw;
+}
+.lazy-susan-info {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 1.6cqw;
+  border-top: 1px solid var(--color-rail);
+  padding-top: 1.3cqw;
+}
+.lazy-susan-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 4.2cqw;
+  font-weight: 700;
+  line-height: 1.1;
+}
+.lazy-susan-price {
+  font-family: var(--font-mono);
+  font-size: 3.7cqw;
+  font-weight: 700;
+}
+.lazy-susan-hint {
+  color: var(--color-steel);
+  font-size: 3cqw;
+  line-height: 1;
+  white-space: nowrap;
+}

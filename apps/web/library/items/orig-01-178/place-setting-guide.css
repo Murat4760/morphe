@@ -1,0 +1,209 @@
+.psg,
+.psg *,
+.psg *::before,
+.psg *::after {
+  box-sizing: border-box;
+}
+
+.psg {
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+  overflow: hidden;
+  padding: 2%;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.psg-empty {
+  margin: 0;
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+.psg-card {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  padding: 1.2cqw 1.6cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+}
+
+.psg-drawing-wrap {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+}
+
+.psg-drawing {
+  display: block;
+  width: 96%;
+  height: auto;
+  max-height: 100%;
+  overflow: visible;
+}
+
+.psg-table {
+  fill: var(--color-paper, #eef0ec);
+  stroke: var(--color-rail, #c9cec8);
+  stroke-width: 2;
+}
+
+.psg-piece {
+  cursor: pointer;
+  opacity: 1;
+  outline: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition-property: transform, opacity, filter;
+  transition-duration: 240ms, 180ms, 180ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease-out, ease-out;
+}
+
+.psg-piece[data-used="false"] {
+  opacity: 0.25;
+}
+
+.psg-piece[data-active="true"] {
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+.psg-hit {
+  fill: transparent;
+  stroke: none;
+  pointer-events: all;
+}
+
+.psg-focus-ring {
+  fill: none;
+  opacity: 0;
+  stroke: var(--color-ink, #14181a);
+  stroke-dasharray: 5 4;
+  stroke-width: 2.5;
+  pointer-events: none;
+}
+
+.psg-piece:focus-visible .psg-focus-ring {
+  opacity: 1;
+}
+
+.psg-art {
+  pointer-events: none;
+}
+
+.psg-art > * {
+  fill: none;
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition-property: stroke, stroke-width, opacity;
+  transition-duration: 180ms;
+  transition-timing-function: ease-out;
+}
+
+.psg-piece[data-active="true"] .psg-art > * {
+  stroke-width: 5;
+}
+
+.psg-piece[data-used="false"] .psg-art > * {
+  stroke: var(--color-steel, #5c666b);
+}
+
+.psg-name {
+  min-height: 1.2em;
+  margin: 0.4cqw 0;
+  overflow: hidden;
+  font-size: max(10px, 3.15cqw);
+  font-weight: 740;
+  line-height: 1.15;
+  text-align: center;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.psg-courses {
+  display: grid;
+  flex: none;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8cqw;
+}
+
+.psg-course {
+  display: inline-flex;
+  min-width: 0;
+  min-height: max(44px, 7cqw);
+  align-items: center;
+  justify-content: center;
+  padding: 0 1cqw;
+  border: 1px solid var(--color-ink, #14181a);
+  border-radius: 0.9cqw;
+  background: var(--color-white, #ffffff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: max(10px, 3cqw);
+  font-weight: 760;
+  line-height: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  touch-action: manipulation;
+  transition-property: background-color, color, border-color;
+  transition-duration: 150ms;
+  transition-timing-function: ease-out;
+  white-space: nowrap;
+}
+
+.psg-course:hover {
+  background: var(--color-paper, #eef0ec);
+}
+
+.psg-course[data-selected="true"] {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.psg-course:focus-visible {
+  outline: 2px solid var(--color-ink, #14181a);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .psg-piece,
+  .psg-art > *,
+  .psg-course {
+    transition-property: none;
+    transition-duration: 0ms;
+  }
+
+  .psg-piece[data-active="true"] {
+    transform: none;
+  }
+
+  .psg-piece[data-active="true"] .psg-art > * {
+    stroke-width: 6;
+  }
+
+  [data-preview-item] .psg-piece {
+    transition-property: transform, opacity, filter !important;
+    transition-duration: 240ms, 180ms, 180ms !important;
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1), ease-out, ease-out !important;
+  }
+
+  [data-preview-item] .psg-piece[data-active="true"] {
+    transform: translateY(-4px);
+  }
+
+  [data-preview-item] .psg-piece[data-active="true"] .psg-art > * {
+    stroke-width: 5;
+  }
+}

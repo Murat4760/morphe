@@ -1,0 +1,113 @@
+.sch {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.sch *,
+.sch *::before,
+.sch *::after {
+  box-sizing: border-box;
+}
+
+.sch__board {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4% 4% 5%;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-bottom-width: 5px;
+  border-radius: clamp(8px, 1.8cqw, 12px);
+  background:
+    radial-gradient(circle at 9% 15%, rgba(20, 24, 26, 0.16) 0 0.45cqw, transparent 0.55cqw),
+    radial-gradient(circle at 91% 15%, rgba(20, 24, 26, 0.16) 0 0.45cqw, transparent 0.55cqw),
+    radial-gradient(circle at 9% 82%, rgba(20, 24, 26, 0.14) 0 0.45cqw, transparent 0.55cqw),
+    radial-gradient(circle at 91% 82%, rgba(20, 24, 26, 0.14) 0 0.45cqw, transparent 0.55cqw),
+    repeating-linear-gradient(90deg, rgba(20, 24, 26, 0.09) 0 1px, transparent 1px 25%),
+    repeating-linear-gradient(0deg, #f7f7f1 0 18%, #e7e9e2 18% 19%, #eef0ec 19% 37%, #dfe3dc 37% 38%, #f1f2ed 38% 58%, #e4e7e0 58% 59%, #f5f5ef 59% 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+}
+
+.sch__board::before,
+.sch__board::after {
+  position: absolute;
+  right: 0;
+  left: 0;
+  height: 7%;
+  border-top: 1px solid rgba(20, 24, 26, 0.18);
+  border-bottom: 1px solid rgba(20, 24, 26, 0.14);
+  background: rgba(20, 24, 26, 0.045);
+  content: "";
+  pointer-events: none;
+}
+
+.sch__board::before {
+  top: 0;
+}
+
+.sch__board::after {
+  bottom: 0;
+}
+
+.sch__svg {
+  display: block;
+  width: min(100%, 94cqw);
+  max-height: 68%;
+  flex: none;
+  overflow: visible;
+}
+
+.sch__paint,
+.sch__spray {
+  fill: currentColor;
+  font-family: var(--font-display, ui-sans-serif, system-ui, sans-serif);
+  font-size: 72px;
+  font-stretch: 118%;
+  font-weight: 850;
+  letter-spacing: -0.025em;
+}
+
+.sch__spray {
+  opacity: 0.24;
+}
+
+.sch__paint {
+  opacity: 0.96;
+}
+
+.sch__realtext {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.sch__note {
+  margin: 0.4cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: clamp(0.58rem, 3cqw, 0.86rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.15;
+  text-align: center;
+  text-wrap: balance;
+}
+
+@container (max-width: 320px) {
+  .sch__note {
+    max-width: 86cqw;
+  }
+}

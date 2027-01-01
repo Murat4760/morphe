@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-199",
+  "n": 673,
+  "name": "Flour dust surface",
+  "kit": "ORIG-01",
+  "category": "background",
+  "slots": ["background", "menu"],
+  "trigger": "hover",
+  "weight": "medium",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "flour-dust-surface.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["destination-out compositing", "particle settling"]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu or bread-service background where a pointer can wipe flour away from a short message.",
+  "changes": []
+}

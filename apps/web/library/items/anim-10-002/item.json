@@ -1,0 +1,40 @@
+{
+  "id": "ANIM-10-002",
+  "n": 679,
+  "name": "Refit and repair icons",
+  "kit": "ANIM-10",
+  "category": "status",
+  "slots": ["wrapper", "location"],
+  "trigger": "loop",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "use-preview-reduced-motion.ts",
+    "hammer-icon.tsx",
+    "ruler-icon.tsx",
+    "paint-bucket-icon.tsx",
+    "paintbrush-icon.tsx",
+    "house-plug-icon.tsx",
+    "house-cog-icon.tsx",
+    "warehouse-icon.tsx",
+    "truck-icon.tsx",
+    "shield-check-icon.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/Avijit07x/animateicons",
+    "commit": "06faab6a218c9d730862528989834a9e2cb867b4",
+    "path": "icons/lucide/wrench-icon.tsx"
+  },
+  "licence": "MIT + Lucide ISC",
+  "goodFor": "A short closure or maintenance notice where each repair line needs a small animated tool icon.",
+  "changes": [
+    "Added the AnimateIcons copyright notice and Lucide ISC notice to the copied files.",
+    "Made component.tsx the copied Wrench implementation and re-exported the sibling repair and building icon modules so the set resolves as one item.",
+    "Typed forwarded mouse events as required React mouse events instead of using upstream any casts.",
+    "Made the reduced-motion gate aware of the library preview so explicit Play can animate while standalone reduced-motion use stays still."
+  ]
+}

@@ -1,0 +1,163 @@
+.mpp {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.mpp *,
+.mpp *::before,
+.mpp *::after {
+  box-sizing: border-box;
+}
+
+.mpp-card {
+  display: flex;
+  width: 94cqw;
+  height: 53cqw;
+  align-items: stretch;
+  margin: 1.5cqw auto 0;
+  padding: 2.2cqw 2.8cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+  overflow: hidden;
+}
+
+.mpp-visual {
+  display: flex;
+  width: 36%;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid var(--color-rail, #c9cec8);
+  padding-right: 2cqw;
+}
+
+.mpp-svg {
+  display: block;
+  width: auto;
+  height: 46cqw;
+  max-width: 100%;
+  max-height: 100%;
+  overflow: visible;
+}
+
+.mpp-potBody,
+.mpp-potBand,
+.mpp-base {
+  fill: none;
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+}
+
+.mpp-potKnob {
+  fill: var(--color-ink, #14181a);
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+}
+
+.mpp-handle,
+.mpp-spout {
+  fill: none;
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 2.3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.mpp-stemTube {
+  fill: var(--color-paper, #eef0ec);
+  stroke: var(--color-rail, #c9cec8);
+  stroke-width: 0.8;
+}
+
+.mpp-water {
+  fill: var(--color-steel, #5c666b);
+  opacity: 0.34;
+}
+
+.mpp-coffee {
+  fill: var(--color-ink, #14181a);
+}
+
+.mpp-foam {
+  fill: var(--color-paper, #eef0ec);
+}
+
+.mpp-bubble {
+  fill: var(--color-white, #ffffff);
+}
+
+.mpp-heat {
+  fill: none;
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 1.4;
+  stroke-linecap: round;
+}
+
+.mpp-quarterMarks {
+  fill: none;
+  stroke: var(--color-paper, #eef0ec);
+  stroke-width: 1.1;
+  stroke-linecap: round;
+}
+
+.mpp-steam {
+  fill: none;
+  stroke: var(--color-steel, #5c666b);
+  stroke-width: 1.2;
+  stroke-linecap: round;
+}
+
+.mpp-copy {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 2.8cqw;
+}
+
+.mpp-kicker {
+  margin: 0;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.15cqw;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.mpp-state {
+  display: block;
+  margin-top: 0.8cqw;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 8.6cqw;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 0.92;
+  font-variant-numeric: tabular-nums;
+}
+
+.mpp-phase {
+  margin: 1cqw 0 0;
+  font-size: 4.15cqw;
+  font-weight: 750;
+  line-height: 1.05;
+}
+
+.mpp-detail {
+  margin: 1cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.7cqw;
+  font-weight: 600;
+  line-height: 1.18;
+}

@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-182",
+  "n": 643,
+  "name": "Repeat booking dates",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "repeat-booking-dates.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "recurrence rule",
+      "Intl.DateTimeFormat"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A booking form that turns a simple repeat rule into the next dates a guest can skip or restore.",
+  "changes": []
+}

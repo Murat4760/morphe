@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-201",
+  "n": 680,
+  "name": "Lost and found shelf",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["footer", "wrapper"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "lost-and-found-shelf.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["lost property log", "shelf display"]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact footer information panel that shows what the restaurant has found and how a guest can collect it.",
+  "changes": []
+}

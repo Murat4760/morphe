@@ -1,0 +1,33 @@
+{
+  "id": "UI-15-009",
+  "n": 672,
+  "name": "Four-photo regroup",
+  "kit": "UI-15",
+  "category": "gallery",
+  "slots": ["gallery", "hero"],
+  "trigger": "scroll",
+  "weight": "medium",
+  "heroEffect": true,
+  "deps": {
+    "framer-motion": "^14.14.0"
+  },
+  "files": ["component.tsx", "use-preview-reduced-motion.ts"],
+  "source": {
+    "repo": "https://github.com/harshjdhv/componentry",
+    "commit": "1e4625f21556d6a249b7bdee55e976dbcf2d13cd",
+    "path": "packages/ui/src/components/scroll-choreography.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant gallery or hero scroll sequence that gathers four food and room photographs into one feature image.",
+  "changes": [
+    "Rewrite the componentry workspace utility import to @/lib/utils.",
+    "Replace viewport units and the 300vh track with container query units inside a self-contained inner scroller.",
+    "Track the inner scroller with framer-motion's container option and make it keyboard-focusable.",
+    "Allow image entries to carry alt text and captions while keeping the upstream string form valid.",
+    "Add a reduced-motion still that shows the final photograph with the photo captions, with preview-aware explicit Play support.",
+    "Add a caption to the expanded final photograph and explicit image dimensions.",
+    "Render the scroll-driven implementation in a child only when the reduced-motion still is inactive, so useScroll never receives unmounted refs.",
+    "Reserve 58px at the bottom of the demo so preview controls do not cover resting photographs.",
+    "Let the self-running demo reach the final expanded photograph before reversing."
+  ]
+}

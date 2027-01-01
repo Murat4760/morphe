@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-200",
+  "n": 677,
+  "name": "Heat tolerance filter",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "heat-tolerance-filter.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["thermometer scale", "WAI-ARIA slider pattern"]
+  },
+  "licence": "MIT",
+  "goodFor": "A menu filter where a guest sets their heat limit and dishes above it step back.",
+  "changes": []
+}

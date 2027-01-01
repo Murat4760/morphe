@@ -1,0 +1,17 @@
+{
+  "id": "ORIG-01-180",
+  "n": 640,
+  "name": "Slide reel viewer",
+  "kit": "ORIG-01",
+  "category": "gallery",
+  "slots": ["gallery"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "component.css"],
+  "source": { "kind": "original", "inspiredBy": ["stereo slide reel", "stepped rotation"] },
+  "licence": "MIT",
+  "goodFor": "A compact food or room gallery where pressing a reel advances one framed photograph at a time.",
+  "changes": []
+}

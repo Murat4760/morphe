@@ -1,0 +1,106 @@
+.des-scope {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-width: 0;
+  touch-action: manipulation;
+}
+
+.des-layer {
+  min-width: 0;
+  background: var(--des-bg);
+  color: var(--des-fg);
+}
+
+.des-layer[data-theme="day"] {
+  color-scheme: light;
+  --des-bg: #eef0ec;
+  --des-fg: #14181a;
+  --des-muted: #5c666b;
+  --des-line: #c9cec8;
+  --des-card: #ffffff;
+}
+
+.des-layer[data-theme="evening"] {
+  color-scheme: dark;
+  --des-bg: #14181a;
+  --des-fg: #eef0ec;
+  --des-muted: #c9cec8;
+  --des-line: #5c666b;
+  --des-card: #000000;
+}
+
+.des-layer-base {
+  position: relative;
+  z-index: 1;
+  min-height: 100%;
+}
+
+.des-layer-reveal {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+  will-change: clip-path;
+}
+
+.des-content {
+  position: relative;
+  min-height: inherit;
+  height: 100%;
+  color: inherit;
+}
+
+.des-toggle {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1.5px solid currentColor;
+  border-radius: 999px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition-property: color, background-color, border-color, transform;
+  transition-duration: 150ms, 150ms, 150ms, 100ms;
+  transition-timing-function: ease, ease, ease, ease-out;
+}
+
+.des-scope[data-theme="day"] .des-toggle {
+  border-color: #14181a;
+  background: #14181a;
+  color: #eef0ec;
+}
+
+.des-scope[data-theme="evening"] .des-toggle {
+  border-color: #eef0ec;
+  background: #eef0ec;
+  color: #14181a;
+}
+
+.des-toggle:hover {
+  transform: scale(1.04);
+}
+
+.des-toggle:active {
+  transform: scale(0.96);
+  transition-duration: 100ms;
+}
+
+.des-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .des-toggle {
+    transition-duration: 1ms;
+  }
+}

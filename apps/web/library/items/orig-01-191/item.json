@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-191",
+  "n": 659,
+  "name": "Flexible evening grid",
+  "kit": "ORIG-01",
+  "category": "booking",
+  "slots": ["booking"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "flexible-evening-grid.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "availability matrix",
+      "WAI-ARIA grid pattern"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "Letting guests compare a week of evening sittings and choose a table time without opening a calendar.",
+  "changes": []
+}

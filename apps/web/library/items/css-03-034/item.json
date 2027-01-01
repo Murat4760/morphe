@@ -1,0 +1,29 @@
+{
+  "id": "CSS-03-034",
+  "n": 688,
+  "name": "Voice note player",
+  "kit": "CSS-03",
+  "category": "info",
+  "slots": ["wrapper", "reviews"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "voice-note.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/wave-voice-note/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A review or kitchen message bubble that shows a voice note as a scrubbable waveform even when no audio file is present.",
+  "changes": [
+    "Copied the upstream wave-voice-note stylesheet and added the two shared Motion Patterns token values it uses.",
+    "Ported the upstream wave-voice-note JavaScript to a React effect, keeping the seeded speech waveform, clipped played row, playhead, scrubbing, slider keyboard controls, playback-rate control and play, pause and ended events.",
+    "Added cleanup for generated rows, Web Animations, the animation-frame loop, pointer, keyboard and button listeners, timers and audio playback; the upstream animation-frame loop had no cleanup path.",
+    "Added optional src and peaks props. A supplied audio source follows the same waveform clock, while the no-source mode remains the upstream silent waveform.",
+    "Added an autoPlay prop for library demonstration and prevented automatic playback for standalone reduced motion; reduced playback still uses the upstream once-per-second stepped fill and no bar lift.",
+    "Enlarged the upstream play and speed controls to 44px touch targets.",
+    "Replaced the upstream tailoring chat content with invented restaurant sample copy and labelled the demo as a silent sample."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "CSS-03-033",
+  "n": 667,
+  "name": "Hinged answer flaps",
+  "kit": "CSS-03",
+  "category": "info",
+  "slots": ["wrapper", "footer"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "style.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/panel-faq-hinge/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "Two or three short booking questions whose answers should open in place with a physical flap motion.",
+  "changes": [
+    "Copied the upstream panel-faq-hinge stylesheet unchanged and preserved its hinge-list, hinge, question, region and flap markup pattern.",
+    "Ported the upstream panel-faq-hinge document-scanning JavaScript to a React effect scoped to this list, preserving the same open and close spring constants, projected-height calculation, aria-expanded handling, custom events and Arrow, Home and End keyboard movement.",
+    "Added cleanup for click and keyboard listeners, animation frames, inline heights and element methods on unmount.",
+    "Kept the upstream reduced-motion final-state branch, with the library preview exception so explicit Play can still demonstrate the hinge.",
+    "Added optional single, defaultOpenIndex and demoIndex props so React hosts and self-running previews can request a flap without synthetic DOM clicks; demoIndex closes the other flaps when single selection is enabled.",
+    "Wrote unique server-safe ids for each question and answer pair instead of relying on fixed document ids."
+  ]
+}

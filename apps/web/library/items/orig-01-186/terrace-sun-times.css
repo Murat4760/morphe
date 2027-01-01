@@ -1,0 +1,187 @@
+.tst {
+  container-type: inline-size;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+  font-family: var(--font-sans, ui-sans-serif, system-ui, sans-serif);
+}
+
+.tst *,
+.tst *::before,
+.tst *::after {
+  box-sizing: border-box;
+}
+
+.tst-card {
+  display: flex;
+  width: 94cqw;
+  height: 53cqw;
+  flex-direction: column;
+  margin: 1.5cqw auto 0;
+  padding: 2cqw 3cqw 1.6cqw;
+  border: 1px solid var(--color-rail, #c9cec8);
+  border-bottom-width: 0.65cqw;
+  border-radius: 1.8cqw;
+  background: var(--color-white, #ffffff);
+  overflow: hidden;
+}
+
+.tst-card--message {
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2cqw;
+  font-size: 4.6cqw;
+  line-height: 1.2;
+}
+
+.tst-card--message p {
+  margin: 0;
+}
+
+.tst-heading {
+  display: flex;
+  min-height: 7.3cqw;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 2cqw;
+}
+
+.tst-heading > div {
+  min-width: 0;
+}
+
+.tst-kicker {
+  margin: 0 0 0.55cqw;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.15cqw;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.tst-heading h2,
+.tst-title {
+  margin: 0;
+  font-family: var(--font-display, var(--font-sans, ui-sans-serif, system-ui, sans-serif));
+  font-size: 5.1cqw;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
+}
+
+.tst-heading > p {
+  margin: 0.3cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3.05cqw;
+  font-weight: 650;
+  line-height: 1.25;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.tst-arc {
+  display: block;
+  width: 100%;
+  height: 20.8cqw;
+  flex: none;
+  margin-top: 0.3cqw;
+  overflow: visible;
+}
+
+.tst-horizon {
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 0.75;
+  stroke-linecap: round;
+}
+
+.tst-horizonTick {
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 0.55;
+  stroke-linecap: round;
+}
+
+.tst-path {
+  fill: none;
+  stroke: var(--color-rail, #c9cec8);
+  stroke-width: 0.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tst-sunny {
+  fill: none;
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.tst-sunHalo {
+  fill: var(--color-plate, #f2c200);
+  opacity: 0.34;
+}
+
+.tst-sun {
+  fill: var(--color-plate, #f2c200);
+  stroke: var(--color-ink, #14181a);
+  stroke-width: 0.55;
+}
+
+.tst-facts {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 0.82fr 1.45fr 0.82fr;
+  gap: 1.3cqw;
+  align-items: center;
+  min-height: 0;
+  margin-top: 0.2cqw;
+  border-top: 1px solid var(--color-rail, #c9cec8);
+  padding-top: 1.15cqw;
+}
+
+.tst-facts > div {
+  min-width: 0;
+  text-align: center;
+}
+
+.tst-facts span {
+  display: block;
+  color: var(--color-steel, #5c666b);
+  font-family: var(--font-mono, ui-monospace, monospace);
+  font-size: 3cqw;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.tst-facts strong {
+  display: block;
+  margin-top: 0.45cqw;
+  overflow: hidden;
+  font-size: 4.15cqw;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.tst-factMain strong {
+  font-size: 4.45cqw;
+}
+
+.tst-note {
+  margin: 0.5cqw 0 0;
+  color: var(--color-steel, #5c666b);
+  font-size: 3.65cqw;
+  font-weight: 600;
+  line-height: 1.1;
+  text-align: center;
+}

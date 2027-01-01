@@ -1,0 +1,27 @@
+{
+  "id": "CSS-03-030",
+  "n": 636,
+  "name": "Slim-on-scroll header",
+  "kit": "CSS-03",
+  "category": "nav",
+  "slots": ["nav"],
+  "trigger": "scroll",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "slim-on-scroll-header.css"],
+  "source": {
+    "repo": "https://github.com/rujilabs/motion-patterns",
+    "commit": "9165e0b97a392ff8915ab797f0363b209fca44c9",
+    "path": "patterns/sticky-header/style.css"
+  },
+  "licence": "MIT",
+  "goodFor": "A restaurant page header that slims while reading and returns as soon as the guest scrolls back.",
+  "changes": [
+    "Port the upstream sticky-header markup, stylesheet and scroll script into a typed React component while keeping the sticky-header, sticky-row and sticky-logo class contract.",
+    "Watch a caller-supplied inner scroller instead of window, as required for framed and embedded use.",
+    "Copy the upstream CSS rules unchanged apart from defining the shared motion token values on the component root and adding a preview-only reduced-motion transition override.",
+    "Add React effect cleanup for scroll, focus and media-query listeners.",
+    "Keep the upstream reduced-motion behaviour outside an explicitly playing library preview: the header slims without motion and never hides."
+  ]
+}

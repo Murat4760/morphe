@@ -1,0 +1,144 @@
+.omc {
+  width: 100%;
+  color: var(--color-ink, #14181a);
+  container-type: inline-size;
+  font-size: 1em;
+}
+
+.omc-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.62em;
+  min-width: 0;
+}
+
+.omc-dot {
+  width: 0.72em;
+  height: 0.72em;
+  margin-top: 0.24em;
+  border: 2px solid var(--color-steel, #5c666b);
+  border-radius: 999px;
+  background: transparent;
+  flex: none;
+}
+
+.omc-dot-kept {
+  border-color: var(--color-ink, #14181a);
+  background: var(--color-ink, #14181a);
+  box-shadow: inset 0 0 0 0.14em var(--color-white, #fff);
+}
+
+.omc-text {
+  display: grid;
+  min-width: 0;
+  gap: 0.22em;
+}
+
+.omc-title {
+  display: block;
+  overflow-wrap: break-word;
+  font-size: 0.9em;
+  font-weight: 780;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+.omc-detail {
+  display: block;
+  overflow-wrap: break-word;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.68em;
+  font-weight: 650;
+  line-height: 1.2;
+}
+
+.omc-progress {
+  min-height: 1.55em;
+  margin-top: 0.55em;
+}
+
+.omc-progress-track {
+  display: block;
+  height: 0.42em;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--color-rail, #c9cec8);
+  transform: translateZ(0);
+}
+
+.omc-progress-sweep {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-ink, #14181a);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+.omc-progress-label {
+  display: block;
+  margin-top: 0.3em;
+  color: var(--color-steel, #5c666b);
+  font-size: 0.6em;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.omc-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.45em;
+  margin-top: 0.4em;
+}
+
+.omc-button {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.2em 0.45em;
+  border: 1.5px solid var(--color-ink, #14181a);
+  border-radius: 999px;
+  background: var(--color-white, #fff);
+  color: var(--color-ink, #14181a);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.68em;
+  font-weight: 780;
+  line-height: 1;
+  touch-action: manipulation;
+  transition: background-color 140ms ease-out, color 140ms ease-out, opacity 140ms ease-out, transform 100ms ease-out;
+}
+
+.omc-button-primary {
+  background: var(--color-ink, #14181a);
+  color: var(--color-paper, #eef0ec);
+}
+
+.omc-button:hover:not(:disabled) {
+  background: var(--color-paper, #eef0ec);
+  color: var(--color-ink, #14181a);
+}
+
+.omc-button-primary:hover:not(:disabled) {
+  background: var(--color-ink, #14181a);
+  color: var(--color-white, #fff);
+}
+
+.omc-button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.omc-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.38;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .omc-button {
+    transition-duration: 1ms;
+  }
+
+  .omc-button:active:not(:disabled) {
+    transform: none;
+  }
+}

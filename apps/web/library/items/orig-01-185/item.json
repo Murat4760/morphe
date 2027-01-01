@@ -1,0 +1,23 @@
+{
+  "id": "ORIG-01-185",
+  "n": 647,
+  "name": "Hanging menu strips",
+  "kit": "ORIG-01",
+  "category": "text",
+  "slots": ["menu", "text"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "hanging-menu-strips.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": [
+      "vertical writing mode",
+      "hanging paper menus"
+    ]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact menu feature where each dish can reveal its price like a hanging paper tag.",
+  "changes": []
+}

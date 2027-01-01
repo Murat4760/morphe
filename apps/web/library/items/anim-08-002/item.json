@@ -1,0 +1,38 @@
+{
+  "id": "ANIM-08-002",
+  "n": 675,
+  "name": "Media control icons",
+  "kit": "ANIM-08",
+  "category": "gallery",
+  "slots": ["gallery", "button"],
+  "trigger": "hover",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {
+    "motion": "^14.14.0"
+  },
+  "files": [
+    "component.tsx",
+    "use-icon-animation.ts",
+    "use-preview-reduced-motion.ts",
+    "pause.tsx",
+    "volume-off.tsx",
+    "volume-low.tsx",
+    "volume-high.tsx",
+    "music-note-01.tsx",
+    "video-01.tsx"
+  ],
+  "source": {
+    "repo": "https://github.com/enesgules/hugeicons-animated",
+    "commit": "97395edd0fcef1db3032f3a54fe90de414436578",
+    "path": "icons/play.tsx"
+  },
+  "licence": "MIT",
+  "goodFor": "A small sound or media panel on a venue page where each control gets a short hover animation.",
+  "changes": [
+    "Added the Hugeicons Animated and Hugeicons copyright and permission notices to the copied files.",
+    "Copied lib/use-icon-animation.ts beside the icons and pointed its imports at ./use-icon-animation instead of the kit's @/lib path.",
+    "Copied the sibling pause, volume, music and video icon modules and re-exported them from component.tsx so the set resolves as one item.",
+    "Made the reduced-motion gate aware of the library preview so explicit Play can animate while standalone reduced-motion use stays still."
+  ]
+}

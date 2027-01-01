@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-197",
+  "n": 669,
+  "name": "What changed on the menu",
+  "kit": "ORIG-01",
+  "category": "menu",
+  "slots": ["menu"],
+  "trigger": "load",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "what-changed-menu.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["changelog", "ins and del elements"]
+  },
+  "licence": "MIT",
+  "goodFor": "A compact menu-page note that tells returning guests which dishes are new, back or gone, with an optional struck-through view of the old menu.",
+  "changes": []
+}

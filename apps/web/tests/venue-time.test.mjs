@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { formatVenueTime } from "../library/items/orig-01-221/venue-time.ts";
+import { formatVenueTime } from "../library/items/orig-01-295/venue-time.ts";
 
 test("venue and visitor clocks keep the same deadline across calendar dates", () => {
   const instant = Date.UTC(2027, 0, 15, 6, 30);

@@ -6,7 +6,7 @@ Only kits licensed MIT, ISC, Apache-2.0, CC0 or original work are included. Kits
 
 ## Kits whose components are included
 
-34 kits, 598 items.
+34 kits, 599 items.
 
 | Kit ID | Kit | Licence | Items | Upstream repository and commit |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Only kits licensed MIT, ISC, Apache-2.0, CC0 or original work are included. Kits
 | ICON-03 | Phosphor Icons core | MIT | 1 | [phosphor-icons/core](https://github.com/phosphor-icons/core) `2b75f3ad12b420c9504ef05df8d2564a28f8500e` |
 | ICON-04 | Matita icons | MIT | 1 | [matita-dev/icons](https://github.com/matita-dev/icons) `58f19645ac0e08534eb846ca159b813b4b688baa` |
 | ICON-05 | Oreo Doodle Icons | MIT | 4 | [oreo-design/doodle-icons](https://github.com/oreo-design/doodle-icons) `deb03773adde7207c17f4dc58c901e230dd98018` |
-| ORIG-01 | Morphe originals | MIT | 220 | Original work, no upstream |
+| ORIG-01 | Morphe originals | MIT | 221 | Original work, no upstream |
 | UI-01 | Motion Primitives | MIT | 21 | [ibelick/motion-primitives](https://github.com/ibelick/motion-primitives) `120f64f6ca60348e251f929e9c81f11ccbe45eda` |
 | UI-03 | Kokonut UI | MIT | 37 | [kokonut-labs/kokonutui](https://github.com/kokonut-labs/kokonutui) `0a991d4f5c3f642b1427e81b37b56cd106c41a08` |
 | UI-06 | VengeanceUI | MIT | 7 | [Ashutoshx7/VengeanceUI](https://github.com/Ashutoshx7/VengeanceUI) `bef59e3bc95ee6f4bc17376152e7ff9a567e567b` |

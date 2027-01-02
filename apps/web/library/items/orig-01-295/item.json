@@ -1,0 +1,20 @@
+{
+  "id": "ORIG-01-295",
+  "n": 789,
+  "name": "Venue time translator",
+  "kit": "ORIG-01",
+  "category": "info",
+  "slots": ["booking", "location"],
+  "trigger": "click",
+  "weight": "light",
+  "heroEffect": false,
+  "deps": {},
+  "files": ["component.tsx", "venue-time.ts", "venue-time.css"],
+  "source": {
+    "kind": "original",
+    "inspiredBy": ["IANA time zones", "side-by-side time comparison"]
+  },
+  "licence": "MIT",
+  "goodFor": "Helping visitors read a venue deadline in their own time zone without missing a calendar-day change.",
+  "changes": []
+}

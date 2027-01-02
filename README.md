@@ -4,7 +4,7 @@ Morphe is an open source library of interface components for restaurant and smal
 
 **Docs: https://murat4760.github.io/morphe/**
 
-598 components from 34 kits, each with its upstream licence and a record of where it came from and what was changed.
+599 components from 34 kits, each with its upstream licence and a record of where it came from and what was changed.
 
 ## Run it
 

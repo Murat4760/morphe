@@ -1,6 +1,6 @@
 {
   "note": "Append only. n and id are permanent.",
-  "count": 598,
+  "count": 599,
   "items": [
     {
       "n": 12,
@@ -6442,6 +6442,20 @@
       "category": "gallery",
       "upstream": "icons-animated/flower.svg",
       "added": "2026-12-25"
+    },
+    {
+      "n": 715,
+      "id": "ORIG-01-221",
+      "name": "Venue time translator",
+      "kit": "ORIG-01",
+      "category": "info",
+      "upstream": "",
+      "added": "2027-01-02",
+      "inspiredBy": [
+        "IANA time zones",
+        "side-by-side time comparison"
+      ],
+      "note": "Compare a venue deadline and a visitor-selected time zone with both dates, times and UTC offsets visible. No motion."
     }
   ]
 }
